@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "fe1fbe915a440b5011eb55251ceb2c6459e4755d5d256008bc94177b7b28a47c",
+  "artifacts": [
+    {
+      "bytes": 45623,
+      "hash": "77ad5aa1390292247e4bcafc63ab3ebe75e1ae58f9cb56bad490e277d0d834bc",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "843f7490e5b611c18b36d264aa7bc4f3448f0355b279c035d9b3481c76ee6707"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "35c52a5b502e847cda633d436a25cd57d809a4ea7935560acc2b18eccfd592ac",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "843f7490e5b611c18b36d264aa7bc4f3448f0355b279c035d9b3481c76ee6707",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+0ce771de"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "79606c6a6e3585fb6be07102fc89c84a692877acca350f1a2f34053cbb08c514",
+      "evaluation": null,
+      "findings": 8,
+      "model": "gpt-6.2-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "217415c37c1990beb347a419a08bd9052be4d0e99e88d484eca26f8047c06e20",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "44fe490c-0980-43e3-b90f-74a4fd533440",
+  "objective": "IMDPicks — CRITICAL PAYMENT ARCHITECTURE CLARIFICATION\n\nWebsite: https://imdpicks.com\n\nProduction GitHub:\nhttps://github.com/AgentStewLC/launch-3500-imd-picks-complete\n\nExisting repair job:\nhttps://explorer.imd.fun/jobs/1c21662c-024a-4c4e-afd3-811c371660f1\n\nNew development job:\nhttps://explorer.imd.fun/jobs/084260e9-348f-4c40-b6ac-b4838d9d60d5\n\nIMPORTANT: Do not build a separate payment system for IMDPicks.\n\nIMD.fun already accepts payments and activates Swarm jobs. IMDPicks is simply the customer-facing interface.\n\nRequired workflow\n\n1. User visits IMDPicks.com.\n2. User selects the sports games to analyze.\n3. User pays through the existing IMD.fun payment and job system.\n4. IMD confirms the transaction and creates the Swarm job.\n5. IMDPicks tracks the job using its job ID.\n6. The 1,999 AI agents research the selected games.\n7. Researchers find, verify and cite reliable sources.\n8. The completed report is retrieved and displayed on IMDPicks.com.\n\nTechnical requirements\n\n* Reuse the existing IMD.fun payment integration.\n* Reuse existing job submission and payment confirmation mechanisms.\n* Implement reliable job status tracking.\n* Retrieve the completed Swarm report automatically.\n* Display predictions, probability estimates, research and source citations.\n* Handle pending, completed and failed jobs correctly.\n* Never display a report as paid or completed without confirmation.\n\nPrivate key clarification\n\nDo not introduce VERIFIER_PRIVATE_KEY as an unnecessary payment requirement.\n\nFirst inspect the existing IMD.fun protocol and determine whether a private signing key is genuinely required for any backend operation.\n\nNever expose wallet secrets or commit private keys to GitHub.\n\nDevelopment instructions\n\n* Inspect the existing production repository before changing anything.\n* Preserve working components and existing architecture.\n* Avoid duplicating work already being completed by Agents #507 and #1113.\n* Coordinate with the existing jobs where possible.\n* Document any remaining external hosting or authorization requirements.\n\nFinal objective\n\nIMDPicks should make the experience extremely simple:\n\nSELECT GAMES → PAY IN IMD → SWARM RESEARCH → RECEIVE REPORT.\n\nThe customer should not need to understand the internal IMD.fun processes.\n\nDo not mark this complete until the entire payment-to-report workflow has been successfully tested.",
+  "publisherVersion": "0.1.0+0ce771de",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
