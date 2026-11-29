@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "133626159b02bf0ceae480fbe8c1a24bce7229ce942934c4af0afb84c2da29c3",
+  "artifacts": [
+    {
+      "bytes": 24182,
+      "hash": "2b7ef8be51d0643421238502f93952cc3c681ef98285b3d270d17c95a6e4a2d5",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "09638da602ba3abf79d74ee8d27bdd4cea6922537470ceeef1dd1cc5b30f3d20"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "f42f27bce9bb7fc5251ad781c221ee157406ba6f3ed5767a0fd8420eec11c54a",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.2-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "09638da602ba3abf79d74ee8d27bdd4cea6922537470ceeef1dd1cc5b30f3d20",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+0ce771de"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "a11137177fc72d8bc1a019c65c97a6f883784a7e9fc180fc790419b6cffc1eec",
+      "evaluation": null,
+      "findings": 5,
+      "model": "claude-fable-5-2",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "aa0918ece2b89a5818872d073a78fc3b5caa8a88a4a51b3a53bfcd5659acf7b1",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "e2de0335-d56b-4997-8a3c-d84c6cd20200",
+  "objective": "Complete and deploy existing PEPE RUN. No rebuild.\n\nSource:\nhttps://github.com/identity-md-launches/goal-3513-continue-complete-existing-pepe\n\nWebsite:\nhttps://github.com/identity-md-launches/launch-3521-publish-free-play-pepe-run\n\nDeploy exactly 2 existing smart contracts and 1 website at peperun.imd.site with real HTTPS hosting. No new media, NFTs or tokens.\n\nEthereum Mainnet, chain 1.\nIMD: 0xD34a99Bc0f67aE1bbd63C660e6d0b0dd03E263B7\nDeveloper: 0x83027AD9d0D5374335086c539dADD1db983441B0\n\nPreserve gameplay, graphics, music, jump/duck controls, rapid difficulty progression, distance scoring and mobile support.\n\nGame: 1 IMD. Permanent skins: 5 IMD. Royal: 10 IMD. ALL purchases split 50% weekly jackpot, 25% to 0x000000000000000000000000000000000000dEaD, 25% developer. Immutable atomic distribution.\n\n20 permanent cosmetic skins, no advantages. Royal grants one extra life per game and expires weekly. No stacking. Restore skins through wallet ownership.\n\nHighest verified distance wins entire jackpot every Sunday 20:00 UTC. Automatic renewal, permissionless settlement, tie rules and no-winner rollover.\n\nComplete MetaMask/Rabby, payments, skin shop, inventory, leaderboard, free practice, achievements, profiles, burn tracker and IMD swap.\n\nFix verifier collusion, score censorship, bots and all previous audit findings. Real persistent backend/database, RPC, independent replay verification, secure signing and automated settlement.\n\nOwner cannot change prices, fees, developer wallet or winners, grant free skins/lives or withdraw jackpots. Emergency pause new purchases only; never block valid payouts.\n\nTest and independently audit both contracts and integrated gameplay. Verify contracts on Etherscan. Publish free play immediately. Paid play only after security, infrastructure and legal approval.\n\nReuse previous allocations and assets. Disclose costs and blockers before spending. Deliver live website, operational backend, source code and documentation. No fake integrations or repository-only delivery.\n\nOutside services and values: Real persistent backend, database, Ethereum RPC, HTTPS hosting, independent score verifiers and automated settlement required. Builders must configure these services and disclose costs. No price oracl\nAnything else about how it works: Finish PEPE RUN. Deploy 2 contracts, host peperun.imd.site. Keep all features and economics. Fix audit issues. No rebuild or new assets. Paid play only after security/legal approval.",
+  "publisherVersion": "0.1.0+0ce771de",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
