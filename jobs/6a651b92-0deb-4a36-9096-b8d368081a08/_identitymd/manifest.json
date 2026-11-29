@@ -1,0 +1,42 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "28eff37f723fbd64ccca0b9f957c83468cdaf391f687a6eb2fbc0b95249066ba",
+  "artifacts": [
+    {
+      "bytes": 16382,
+      "hash": "7e0aec2880356620a4e518e4942fb716850444bea91e077503d85492c92be925",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/report.md",
+      "publishedPath": "files/artifacts/report.md",
+      "submissionHash": "742cbc9f2e96493e155c82cad556da981ef139d2cef459b53df6fbb0c6db8bfe"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "21173e2f9a010d0b8c1897c3e682e2b167e9fd0c5393000f631c929fd48efc94",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6-luna",
+      "nodeKey": "research_report",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "742cbc9f2e96493e155c82cad556da981ef139d2cef459b53df6fbb0c6db8bfe",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+0ce771de"
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "6a651b92-0deb-4a36-9096-b8d368081a08",
+  "objective": "IMD PICKS slip of 7 events. Research each event independently before it starts and reach your own evidence-based conclusion. Estimate your own probabilities; never copy or anchor on bookmaker odds, and never follow a single statistic blindly.\nUse independent specialist agents per sport, a statistical model, an advocate for each side, a critical reviewer who attacks the leading view, and a mandatory final consensus that states where the agents disagreed. Scale the depth of research to the budget of this job and say what was not checked.\nInvestigate playing styles, momentum, recent performances, injuries and health, opponent quality, competition level, experience, tactics, fatigue, recovery and schedule density, coaching, motivation, travel, weather, news and overlooked contextual factors.\nUFC: evaluate striking, wrestling, grappling, cardio, durability, fight IQ, defensive weaknesses, stylistic compatibility and each fighter's paths to victory. Veterans sometimes beat undefeated prospects and exceptional newcomers can dominate veterans; never favour either automatically. Apply equally careful contextual reasoning to every sport.\nSport-specific: NHL starting goalies, special teams, back-to-backs and travel; NFL quarterback health, offensive and defensive line matchups, weather and rest; NBA rest, back-to-backs, rotation minutes and pace; MLB starting pitchers, bullpen usage, park and weather; tennis surface, serve and return, fatigue from earlier rounds and retirements; football (soccer) expected lineups, rotation, xG trends, home advantage and fixture congestion.\nMarkets: do not stop at the winner. Research every market with a reliable price: UFC winner, rounds, totals, KO/TKO, submission, decision, goes the distance; NHL winner, puck line, goals, scorers, assists, shots, saves; NBA winner, spread, totals, points, rebounds, assists, three-pointers; NFL winner, spread, totals, touchdowns, passing/rushing/receiving yards; MLB winner, run line, totals, hits, strikeouts, home runs; football winner, draw, goals, BTTS, scorers, assists, corners; tennis winner, sets, games, handicaps, aces, double faults. Skip a market rather than invent a price or statistic. For each, give your probability, the bookmaker's implied probability at the price you observed and the expected value. Name separately the selection with the highest probability and the one with the best value; they are often different. Compare risk, uncertainty and data quality, and flag correlated selections.\nCalibrate: compare your probabilities with how similar past calls resolved, without hindsight or information published after this request. For each event name the most probable winner when the evidence permits, separately from statistical value against the bookmaker. Say \"insufficient evidence\" instead of inventing certainty. For every event, always state one primary evidence-supported prediction in report.md, even if the wagering verdict is no-pick. Identify its market, selection, estimated probability, confidence and reasoning, and distinguish highest probability from best estimated value. In report.json identify the corresponding outcome using the existing mostLikely and bestValue fields where supported; keep the wagering verdict separate and never mark an unsupported wager as pick. If evidence is genuinely insufficient, explain why rather than inventing a prediction. For multiple events, summarize one primary prediction per event and give a combined success probability only when supported by a defensible joint model. Never guarantee a result. Cite every source with URL and access time.\nFunding: tier 2 (5-9 events), customer paid 1.5 IMD; this job is funded with 0.5 IMD, the full Intake price for one complete job. Research depth extended: run the sport specialists, the market model and an independent critical review for each event. Never pad a report to look deeper than the evidence allows.\nReport the agents that actually took part, by role; never state a count that did not run. Never favour favourites, underdogs, veterans or newcomers by default.\nDeliver report.md and report.json in schema imd-picks.report/3 (one report per event): {schema:\"imd-picks.report/3\", briefVersion:\"imd-picks-brief/5.0.0\", reports:[{schema:\"imd-picks.report/3\", reportId, modelVersion, createdAt, event:{id:\"<sport>:espn:<espn id>\", sport, name, start, participants:[{id:\"<sport>:espn:<espn participant id>\", name}]}, markets:[{id, kind:\"moneyline\"|\"1x2\"|\"spread\"|\"total\"|\"team-total\"|\"btts\"|\"method\"|\"round\"|\"distance\"|\"player\"|\"other\", label, line, settlement:\"<exact settlement rule>\", outcomes:[{id (participant id, \"draw\", \"over\", \"under\" or a stable id), label, p, interval:[low, high], price:{decimal, book, observedAt}}], mostLikely, bestValue, confidence:\"low\"|\"medium\"|\"high\", evidenceQuality:\"weak\"|\"moderate\"|\"strong\", verdict:\"pick\"|\"lean\"|\"no-pick\"|\"probability-only\", supporting[], opposing[], risks[]}], sources:[{url, fetchedAt, kind}], agents:[{role, model, participated, summary}], timing:\"pre-event\", disclaimer}]}. List EVERY outcome of each market so its probabilities sum to 1; give a price only when observed (never invent one); a pick needs a priced outcome with positive EV and at least moderate evidence. The site and the keeper recompute break-even (1/decimal), same-market no-vig, EV (p*decimal-1) and edge, and validate the report against the on-chain delivery time.\nEvents:\n1. [NHL] Vancouver Canucks at Boston Bruins | starts 2026-11-29T22:00:00.000Z | espn hockey/nhl 401892824 | book DraftKings: away +240 home -298 | BOS -298 | total 6.5\n2. [NHL] Carolina Hurricanes at New York Rangers | starts 2026-12-01T00:00:00.000Z | espn hockey/nhl 401892826 | book DraftKings: away -205 home +170 | CAR -205 | total 6.5\n3. [NHL] Chicago Blackhawks at Winnipeg Jets | starts 2026-12-01T00:30:00.000Z | espn hockey/nhl 401892829 | book DraftKings: away +240 home -298 | WPG -298 | total 6.5\n4. [NFL] Washington Commanders at Arizona Cardinals | starts 2026-11-29T21:25:00.000Z | espn football/nfl 401873092 | book DraftKings: away -313 home +254 | WSH -6.5 | total 42.5\n5. [NFL] New England Patriots at Los Angeles Chargers | starts 2026-11-29T21:05:00.000Z | espn football/nfl 401873093 | book DraftKings: away -178 home +150 | NE -3 | total 36.5\n6. [NBA] Los Angeles Lakers at Memphis Grizzlies | starts 2026-11-29T21:00:00.000Z | espn basketball/nba 401910051 | book DraftKings: away -203 home +169 | LAL -4.5 | total 230.5\n7. [NBA] Boston Celtics at San Antonio Spurs | starts 2026-11-29T21:00:00.000Z | espn basketball/nba 401910052 | book DraftKings: away +154 home -183 | SA -4.5 | total 214.5",
+  "publisherVersion": "0.1.0+0ce771de",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
