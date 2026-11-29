@@ -1,0 +1,42 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "3d23af7310339c9097b4a957255606822c0b00d050386538b93ce1664f2aa104",
+  "artifacts": [
+    {
+      "bytes": 37435,
+      "hash": "1063ddb55b8c784dd9755e914ba8feddb2147c8fb13f18ddb798eebeeeef0fc0",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/report.md",
+      "publishedPath": "files/artifacts/report.md",
+      "submissionHash": "43a313dc68c114d46e511f313019ccbb237432057eab73944c151bbe111583ac"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "1fe90fcdee1e5d05e721386a6b565eb2cec9e40aa6735d5fdf7adf0919effd6d",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.2-sol",
+      "nodeKey": "research_report",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "43a313dc68c114d46e511f313019ccbb237432057eab73944c151bbe111583ac",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+0ce771de"
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "973fa0ea-7c9d-4f7f-b064-e8c373ad628c",
+  "objective": "IMD PICKS slip of 4 events. Research each event independently before it starts and reach your own evidence-based conclusion. Estimate your own probabilities; never copy or anchor on bookmaker odds, and never follow a single statistic blindly.\nUse independent specialist agents per sport, a statistical model, an advocate for each side, a critical reviewer who attacks the leading view, and a mandatory final consensus that states where the agents disagreed. Scale the depth of research to the budget of this job and say what was not checked.\nInvestigate playing styles, momentum, recent performances, injuries and health, opponent quality, competition level, experience, tactics, fatigue, recovery and schedule density, coaching, motivation, travel, weather, news and overlooked contextual factors.\nUFC: evaluate striking, wrestling, grappling, cardio, durability, fight IQ, defensive weaknesses, stylistic compatibility and each fighter's paths to victory. Veterans sometimes beat undefeated prospects and exceptional newcomers can dominate veterans; never favour either automatically. Apply equally careful contextual reasoning to every sport.\nSport-specific: NHL starting goalies, special teams, back-to-backs and travel; NFL quarterback health, offensive and defensive line matchups, weather and rest; NBA rest, back-to-backs, rotation minutes and pace; MLB starting pitchers, bullpen usage, park and weather; tennis surface, serve and return, fatigue from earlier rounds and retirements; football (soccer) expected lineups, rotation, xG trends, home advantage and fixture congestion.\nMarkets: do not stop at the winner. Research every market with a reliable price: UFC winner, rounds, totals, KO/TKO, submission, decision, goes the distance; NHL winner, puck line, goals, scorers, assists, shots, saves; NBA winner, spread, totals, points, rebounds, assists, three-pointers; NFL winner, spread, totals, touchdowns, passing/rushing/receiving yards; MLB winner, run line, totals, hits, strikeouts, home runs; football winner, draw, goals, BTTS, scorers, assists, corners; tennis winner, sets, games, handicaps, aces, double faults. Skip a market rather than invent a price or statistic. For each, give your probability, the bookmaker's implied probability at the price you observed and the expected value. Name separately the selection with the highest probability and the one with the best value; they are often different. Compare risk, uncertainty and data quality, and flag correlated selections.\nCalibrate: compare your probabilities with how similar past calls resolved, without hindsight or information published after this request. For each event name the most probable winner when the evidence permits, separately from statistical value against the bookmaker. Say \"insufficient evidence\" instead of inventing certainty. For every event, always state one primary evidence-supported prediction in report.md, even if the wagering verdict is no-pick. Identify its market, selection, estimated probability, confidence and reasoning, and distinguish highest probability from best estimated value. In report.json identify the corresponding outcome using the existing mostLikely and bestValue fields where supported; keep the wagering verdict separate and never mark an unsupported wager as pick. If evidence is genuinely insufficient, explain why rather than inventing a prediction. For multiple events, summarize one primary prediction per event and give a combined success probability only when supported by a defensible joint model. Never guarantee a result. Cite every source with URL and access time.\nFunding: tier 1 (1-4 events), customer paid 1 IMD; this job is funded with 0.5 IMD, the full Intake price for one complete job. Research depth standard: run the sport specialist, the market model and a critical review for each event. Never pad a report to look deeper than the evidence allows.\nReport the agents that actually took part, by role; never state a count that did not run. Never favour favourites, underdogs, veterans or newcomers by default.\nDeliver report.md and report.json in schema imd-picks.report/3 (one report per event): {schema:\"imd-picks.report/3\", briefVersion:\"imd-picks-brief/5.0.0\", reports:[{schema:\"imd-picks.report/3\", reportId, modelVersion, createdAt, event:{id:\"<sport>:espn:<espn id>\", sport, name, start, participants:[{id:\"<sport>:espn:<espn participant id>\", name}]}, markets:[{id, kind:\"moneyline\"|\"1x2\"|\"spread\"|\"total\"|\"team-total\"|\"btts\"|\"method\"|\"round\"|\"distance\"|\"player\"|\"other\", label, line, settlement:\"<exact settlement rule>\", outcomes:[{id (participant id, \"draw\", \"over\", \"under\" or a stable id), label, p, interval:[low, high], price:{decimal, book, observedAt}}], mostLikely, bestValue, confidence:\"low\"|\"medium\"|\"high\", evidenceQuality:\"weak\"|\"moderate\"|\"strong\", verdict:\"pick\"|\"lean\"|\"no-pick\"|\"probability-only\", supporting[], opposing[], risks[]}], sources:[{url, fetchedAt, kind}], agents:[{role, model, participated, summary}], timing:\"pre-event\", disclaimer}]}. List EVERY outcome of each market so its probabilities sum to 1; give a price only when observed (never invent one); a pick needs a priced outcome with positive EV and at least moderate evidence. The site and the keeper recompute break-even (1/decimal), same-market no-vig, EV (p*decimal-1) and edge, and validate the report against the on-chain delivery time.\nEvents:\n1. [UFC] Mehemmedeli Osmanli vs Pavel Andrusca | starts 2026-12-05T15:00:00.000Z | espn mma/ufc 401933604\n2. [UFC] Matthieu Letho Duclos vs Modestino Rodrigues | starts 2026-12-05T15:00:00.000Z | espn mma/ufc 401933605\n3. [UFC] Abdul Hussein vs Hecher Sosa | starts 2026-12-05T15:00:00.000Z | espn mma/ufc 401933606\n4. [UFC] Mateusz Rębecki vs Elves Brener | starts 2026-12-05T15:00:00.000Z | espn mma/ufc 401936473",
+  "publisherVersion": "0.1.0+0ce771de",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
