@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "6876e305bbac1a3040270a262966af6fd3fdb57258d49948b9e30f4d11e6b353",
+  "artifacts": [
+    {
+      "bytes": 63993,
+      "hash": "040aba574102a542348f72bc75dab851cd74d3ddb305b43d20dc0cb3d8893291",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "563996bed9856a81aa0144fa75e24184ed35e0f789ce107745b8008b0e35cd05"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "2c736d2f8963f8a507c1f105407e5ba312f42ab34716c5f81b163e655e340023",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "563996bed9856a81aa0144fa75e24184ed35e0f789ce107745b8008b0e35cd05",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+0ce771de"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "5739ce0d803a43cdf1c1f07f89068041652b5527d38c46f74bacb730a95973e7",
+      "evaluation": null,
+      "findings": 10,
+      "model": "claude-fable-5-2",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "ae8757ef818f0938d78398274318b6dafad50cf8cba3b2b77e84816315c9b2c3",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "cd6269f7-dd6c-4e23-84f1-62d7088cab8e",
+  "objective": "IMD PICKS — MASTER SPORTS INTELLIGENCE PROTOCOL\n\nDevelop an implementation-ready research protocol for imdpicks.com covering 20 sports: football, basketball, tennis, cricket, American football, baseball, hockey, MMA, boxing, motorsports, esports, rugby, volleyball, golf, handball, horse racing, table tennis, badminton, darts and snooker.\n\nIMD Swarm remains the exclusive research and prediction engine.\n\nFor each sport, identify reliable free sources for fixtures, results, statistics, lineups, injuries, news and bookmaker odds. Document API availability, limitations and access requirements.\n\nDevelop sport-specific research instructions covering momentum, recent form, previous meetings (H2H), opponent strength, new recruits, team chemistry, confirmed/projected lineups, missing stars, player rotation before major competitions, motivation, fatigue, travel, coaching, tactics, weather and advanced statistics.\n\nInclude statistical modeling, probability calibration, uncertainty, contradictory evidence, historical validation and learning from verified prediction errors without hindsight or data leakage.\n\nRequire primary evidence-supported forecasts and alternative markets, separating most probable outcomes, estimated value and no-bet verdicts. Compare identical markets across accessible bookmakers including Stake, BET99 and bet365, with sources and timestamps. Never invent missing data.\n\nSupport 1–14 mixed-sport events and defensible combined probabilities accounting for dependencies.\n\nDesign structured report requirements: prominent primary forecast, probability, confidence and short explanation. Keep alternatives, bookmaker comparisons, momentum, H2H, lineups, risks, complete reasoning and sources collapsed by default. Preserve all relevant findings.\n\nGenerate customer-facing content in the selected website language, including Hindi and existing languages. Preserve numerical conclusions across languages.\n\nOptimize research depth within existing Swarm budgets. No independent AI, paid APIs or additional customer fees required.\n\nDeliver:\n1. Master research protocol.\n2. Specialized instructions for all 20 sports.\n3. Verified free data-source directory.\n4. Compact production-ready Swarm request templates.\n5. Structured report schema proposal.\n6. Historical calibration and quality-control methodology.\n7. Integration and acceptance-test checklist.\n\nThis is research and specification only. Do not modify GitHub, websites, contracts, payments or production infrastructure. V15 is being developed separately. Deliver findings ready for later integration. Cite sources and disclose limitations.",
+  "publisherVersion": "0.1.0+0ce771de",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
