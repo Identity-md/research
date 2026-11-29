@@ -1,0 +1,56 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "2ec36d464b950d8641db29bbdfca498a62a02c5a817561923417ad6c052fb0ce",
+  "artifacts": [
+    {
+      "bytes": 26176,
+      "hash": "9ed45bcd584e4d2f6f7d3b477825f2a94623b048bc875e4c7afdfa93dd8c60a9",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/report.md",
+      "publishedPath": "files/artifacts/report.md",
+      "submissionHash": "30f32ca44bf8acd2d9b98542a619fd0170a19896821f7a27cfdcdcc8f5d8e982"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": "ba7fcb300314325de253b24894fc5a2f2b268120c30be75a61b2fb3a7811398f",
+      "changedPaths": [
+        "README.md",
+        "report.json",
+        "report.md",
+        "research/build_report.py",
+        "research/chronological-backtest.json",
+        "research/espn-observation.json",
+        "research/model-output.json",
+        "research/model.py",
+        "research/results-2425.json",
+        "research/results-2526.json",
+        "research/results-2627.json",
+        "research/web-sources.json",
+        "validation.json"
+      ],
+      "deviceKey": "1fa852531dbead0a7495c94abb396610c81588e915294b6eb60e97bb726c765b",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6-astra",
+      "nodeKey": "research_report",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "30f32ca44bf8acd2d9b98542a619fd0170a19896821f7a27cfdcdcc8f5d8e982",
+      "treeHash": "a164f4c86959d20fe53276f270c1b35844db5b4e",
+      "verifiedTreeHash": "a164f4c86959d20fe53276f270c1b35844db5b4e",
+      "verifierVersion": "0.1.0+0ce771de"
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "21599c1c-2999-4b7d-a347-ec6a83d8464e",
+  "objective": "IMD PICKS slip of 1 event. Research each event independently before it starts and reach your own evidence-based conclusion. Estimate your own probabilities; never copy or anchor on bookmaker odds, and never follow a single statistic blindly.\nUse independent specialist agents per sport, a statistical model, an advocate for each side, a critical reviewer who attacks the leading view, and a mandatory final consensus that states where the agents disagreed. Scale the depth of research to the budget of this job and say what was not checked.\nInvestigate playing styles, momentum, recent performances, injuries and health, opponent quality, competition level, experience, tactics, fatigue, recovery and schedule density, coaching, motivation, travel, weather, news and overlooked contextual factors.\nUFC: evaluate striking, wrestling, grappling, cardio, durability, fight IQ, defensive weaknesses, stylistic compatibility and each fighter's paths to victory. Veterans sometimes beat undefeated prospects and exceptional newcomers can dominate veterans; never favour either automatically. Apply equally careful contextual reasoning to every sport.\nSport-specific: NHL starting goalies, special teams, back-to-backs and travel; NFL quarterback health, offensive and defensive line matchups, weather and rest; NBA rest, back-to-backs, rotation minutes and pace; MLB starting pitchers, bullpen usage, park and weather; tennis surface, serve and return, fatigue from earlier rounds and retirements; football (soccer) expected lineups, rotation, xG trends, home advantage and fixture congestion.\nMarkets: do not stop at the winner. Research every market with a reliable price: UFC winner, rounds, totals, KO/TKO, submission, decision, goes the distance; NHL winner, puck line, goals, scorers, assists, shots, saves; NBA winner, spread, totals, points, rebounds, assists, three-pointers; NFL winner, spread, totals, touchdowns, passing/rushing/receiving yards; MLB winner, run line, totals, hits, strikeouts, home runs; football winner, draw, goals, BTTS, scorers, assists, corners; tennis winner, sets, games, handicaps, aces, double faults. Skip a market rather than invent a price or statistic. For each, give your probability, the bookmaker's implied probability at the price you observed and the expected value. Name separately the selection with the highest probability and the one with the best value; they are often different. Compare risk, uncertainty and data quality, and flag correlated selections.\nCalibrate: compare your probabilities with how similar past calls resolved, without hindsight or information published after this request. For each event name the most probable winner when the evidence permits, separately from statistical value against the bookmaker. Say \"insufficient evidence\" instead of inventing certainty. Pick nothing when there is no edge. Never guarantee a result. Cite every source with URL and access time.\nFunding: tier 1 (1-4 events), customer paid 1 IMD; this job is funded with 0.5 IMD, the full Intake price for one complete job. Research depth standard: run the sport specialist, the market model and a critical review for each event. Never pad a report to look deeper than the evidence allows.\nReport the agents that actually took part, by role; never state a count that did not run. Never favour favourites, underdogs, veterans or newcomers by default.\nDeliver report.md and report.json in schema imd-picks.report/3 (one report per event): {schema:\"imd-picks.report/3\", briefVersion:\"imd-picks-brief/5.0.0\", reports:[{schema:\"imd-picks.report/3\", reportId, modelVersion, createdAt, event:{id:\"<sport>:espn:<espn id>\", sport, name, start, participants:[{id:\"<sport>:espn:<espn participant id>\", name}]}, markets:[{id, kind:\"moneyline\"|\"1x2\"|\"spread\"|\"total\"|\"team-total\"|\"btts\"|\"method\"|\"round\"|\"distance\"|\"player\"|\"other\", label, line, settlement:\"<exact settlement rule>\", outcomes:[{id (participant id, \"draw\", \"over\", \"under\" or a stable id), label, p, interval:[low, high], price:{decimal, book, observedAt}}], mostLikely, bestValue, confidence:\"low\"|\"medium\"|\"high\", evidenceQuality:\"weak\"|\"moderate\"|\"strong\", verdict:\"pick\"|\"lean\"|\"no-pick\"|\"probability-only\", supporting[], opposing[], risks[]}], sources:[{url, fetchedAt, kind}], agents:[{role, model, participated, summary}], timing:\"pre-event\", disclaimer}]}. List EVERY outcome of each market so its probabilities sum to 1; give a price only when observed (never invent one); a pick needs a priced outcome with positive EV and at least moderate evidence. The site and the keeper recompute break-even (1/decimal), same-market no-vig, EV (p*decimal-1) and edge, and validate the report against the on-chain delivery time.\nEvents:\n1. [Premier League] Manchester City at Arsenal | starts 2026-11-29T16:30:00.000Z | espn soccer/eng.1 401878753 | book DraftKings: away +265 home +100 draw +270 | ARS +100 | total 2.5",
+  "publisherVersion": "0.1.0+0ce771de",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
