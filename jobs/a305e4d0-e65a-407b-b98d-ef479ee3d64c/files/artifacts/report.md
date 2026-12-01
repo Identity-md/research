@@ -1,0 +1,56 @@
+# Australian Economy and Property Market
+**1 December 2026, 22:00 AEDT (Sydney)** · Coverage from 29 November, 22:00 AEDT. Dates without a time reflect the source’s published precision. Older figures are marked as context.
+
+## Key Themes
+
+- **Housing weakness broadened.** National dwelling values fell 1.7% in November, all five major capitals declined, and preliminary capital-city auction clearance fell to 41.1%. [Cotality home values](https://discover.cotality.com/hubfs/Article-Reports/COTALITY%20HVI%20DEC%202026%20FINAL.pdf#page=1) · [Cotality auctions](https://www.cotality.com/au/press-releases/preliminary-auction-clearance-rate-slumps-to-41-1-lowest-since-april-2020)
+- **The RBA faces competing signals.** Above-target inflation argues for restraint, while weaker employment and an expected drag from net trade point to softer growth. A December hold was consistent with Westpac’s morning market snapshot. [ABS CPI](https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/oct-2026) · [ABS labour force](https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026) · [ABS balance of payments](https://www.abs.gov.au/statistics/economy/international-trade/balance-payments-and-international-investment-position-australia/latest-release) · [Westpac markets](https://library.westpaciq.com.au/content/dam/public/westpaciq/secure/economics/documents/aus/2026/12/WBC_MorningReport1Dec2026.pdf)
+- **Housing credit continued to grow as approvals slipped.** Outstanding housing credit rose 0.4% in October and 6.7% over the year. National dwelling approvals fell 1.1% in October, while rental vacancies rose to 2.5% in November. [RBA credit](https://www.rba.gov.au/statistics/frequency/fin-agg/2026/fin-agg-1026.html) · [ABS approvals](https://www.abs.gov.au/media-centre/media-releases/total-dwelling-approvals-fall-11-october) · [Cotality rentals](https://discover.cotality.com/hubfs/Article-Reports/COTALITY%20HVI%20DEC%202026%20FINAL.pdf#page=3)
+
+## Top 5 Verified Updates
+
+### 1. National dwelling values fell 1.7% in November
+
+**1 December, 00:01 AEDT (Cotality embargo lift).** National values were down 5.8% year on year and 8.5% below their peak. Combined capital values fell 1.9% in the month. National rents rose 0.1% month on month, seasonally adjusted, while vacancies rose to 2.5% from 1.7% a year earlier. [Cotality Home Value Index](https://discover.cotality.com/hubfs/Article-Reports/COTALITY%20HVI%20DEC%202026%20FINAL.pdf)
+
+### 2. Capital-city auction clearance hit its lowest preliminary reading since April 2020
+
+**30 November (publication date), week ended 29 November.** The combined preliminary clearance rate fell from 46.9% to 41.1%. Auction volumes were down 48.6% year on year to 1,761. Preliminary figures can change as more results arrive. Perth’s estimate is based on 11 reported results from 20 auctions. [Cotality auction release](https://www.cotality.com/au/press-releases/preliminary-auction-clearance-rate-slumps-to-41-1-lowest-since-april-2020)
+
+| Capital | November dwelling values, month on month | November dwelling values, year on year | Preliminary auction clearance |
+| --- | ---: | ---: | ---: |
+| Sydney | −2.0% | −11.7% | 43.6% |
+| Melbourne | −0.9% | −8.6% | 46.8% |
+| Brisbane | −3.0% | −5.1% | 29.2% |
+| Perth | −2.5% | −2.6% | 45.5% |
+| Adelaide | −1.6% | +0.6% | 32.2% |
+
+City figures come from the November index and the latest preliminary auction release. [Cotality dwelling values](https://discover.cotality.com/hubfs/Article-Reports/COTALITY%20HVI%20DEC%202026%20FINAL.pdf#page=1) · [Cotality auction results](https://www.cotality.com/au/press-releases/preliminary-auction-clearance-rate-slumps-to-41-1-lowest-since-april-2020)
+
+### 3. Net trade weighed on the GDP outlook as the ASX rallied
+
+**1 December, 11:30 AEDT (ABS).** September-quarter net exports are expected to subtract 0.9 percentage points from quarterly real GDP growth. General government consumption is expected to add 0.2 points, and the general government net operating balance fell A$24.0bn to −A$24.9bn. June-quarter GDP rose 0.4% quarter on quarter. September-quarter GDP is due **2 December, 11:30 AEDT**. The ABS’s **30 November, 11:30 AEDT** release showed October nominal household spending rising 0.1%, down from 0.5% in September. [ABS external accounts](https://www.abs.gov.au/statistics/economy/international-trade/balance-payments-and-international-investment-position-australia/latest-release) · [ABS government finance](https://www.abs.gov.au/statistics/economy/government/government-finance-statistics-australia/sep-2026) · [ABS national accounts](https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product) · [ABS household spending](https://www.abs.gov.au/statistics/economy/finance/monthly-household-spending-indicator/oct-2026)
+
+**1 December, Sydney market close and 16:00 AEDT FX fix.** The S&P/ASX 200 rose 0.78% to 8,998.20. The RBA recorded AUD/USD at 0.6640, down from 0.6643 on 30 November. Westpac flagged an overnight US technology rebound, broad US dollar strength and expectations of further Fed tightening as the global backdrop. These are plausible drivers of the local moves, with their individual contributions uncertain. [ASX close](https://www.asx.com.au/.2.) · [RBA exchange rates](https://www.rba.gov.au/statistics/frequency/exchange-rates.html) · [Westpac markets](https://library.westpaciq.com.au/content/dam/public/westpaciq/secure/economics/documents/aus/2026/12/WBC_MorningReport1Dec2026.pdf)
+
+### 4. Credit growth slowed overall, with APRA settings steady
+
+**30 November, 11:30 AEDT (RBA scheduled release).** October total credit rose 0.4% month on month, down from 0.6% in September, and 8.1% year on year. Housing credit rose 0.4% for a second month and 6.7% year on year. APRA published its October bank statistics the same day. [RBA financial aggregates](https://www.rba.gov.au/statistics/frequency/fin-agg/2026/fin-agg-1026.html) · [RBA release schedule](https://www.rba.gov.au/schedules-events/frequency-statistical-releases.html) · [APRA monthly bank data](https://www.apra.gov.au/news-and-publications/monthly-authorised-deposit-taking-institution-statistics)
+
+**Older context, 25 November.** APRA retained its 3 percentage point mortgage serviceability buffer, its 20% cap applied separately to new owner-occupier and investor loans with debt of at least six times income, and its 1% countercyclical capital buffer. APRA cited non-performing housing loans at around 1% of outstanding loans and an RBA estimate that about 2% of variable-rate owner-occupier borrowers faced a cash-flow shortfall. No fresh national mortgage-stress reading was verified in the window. [APRA macroprudential update](https://www.apra.gov.au/news-and-publications/update-apras-macroprudential-settings-november-2026)
+
+### 5. Dwelling approvals softened as NSW changed apartment insurance rules
+
+**1 December, 11:30 AEDT (ABS), and 1 December (NSW effective date).** Seasonally adjusted dwelling approvals fell 1.1% in October to 17,336, with private house approvals down 2.5%. NSW moved eligible new low-rise apartment projects with more than two units from Home Building Compensation insurance to a strata building bond or decennial liability insurance. The state aims to reduce development costs. The effect on starts and completions is uncertain. [ABS building approvals](https://www.abs.gov.au/media-centre/media-releases/total-dwelling-approvals-fall-11-october) · [ABS key indicators](https://www.abs.gov.au/statistics/economy/key-indicators) · [Building Commission NSW](https://www.nsw.gov.au/departments-and-agencies/building-commission/industry-changes/changes-to-insurance-requirements-for-low-rise-class-2-buildings)
+
+**30 November (WA announcement).** Construction began on the Neerabup prefabrication plant with A$20m in WA support and up to A$120m in federal loan financing. The operator targets first production in 2028 and capacity for components for more than 3,000 homes a year. Actual completions remain uncertain. [WA Government](https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/Neerabup-facility-to-support-the-delivery-of-thousands-of-homes-20261130) · [Built Living](https://www.built.com.au/news/built-living-breaks-ground-on-new-advanced-manufacturing-facility/)
+
+**Federal tax context, May budget.** The budget announced restrictions on negative gearing for established homes from 1 July 2027, with grandfathering for pre-budget holdings, and proposed changes to capital gains taxation. No fresh federal housing-tax change was verified in the window. [Federal Budget 2026–27](https://budget.gov.au/content/04-tax-reform.htm)
+
+## Overall Market Sentiment
+
+**Cautious on the economy, negative on near-term housing, and firmer in equities for the session.** Falling values and low auction clearance suggest buyers have more negotiating power. Higher vacancies offer some relief for renters, though Cotality’s national rents were still up 4.7% over the year. [Cotality home values and rents](https://discover.cotality.com/hubfs/Article-Reports/COTALITY%20HVI%20DEC%202026%20FINAL.pdf) · [Cotality auctions](https://www.cotality.com/au/press-releases/preliminary-auction-clearance-rate-slumps-to-41-1-lowest-since-april-2020) · [ASX close](https://www.asx.com.au/.2.)
+
+**Rates outlook.** The cash rate remains **4.85%** after the RBA’s 25 basis point hike on 3 November. The latest published October CPI was **4.9% year on year** (25 November), with trimmed mean inflation at **3.8%**. October employment fell **43,500** and unemployment reached **4.9%** (19 November). September-quarter wages rose **1.1% quarterly and 3.5% annually** (18 November). Westpac’s 1 December morning snapshot indicated December pricing was consistent with a hold. The next decision is **8 December, 14:30 AEDT**. [RBA decision](https://www.rba.gov.au/media-releases/2026/mr-26-30.html) · [ABS CPI](https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/oct-2026) · [ABS employment](https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026) · [ABS wages](https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/wage-price-index-australia/sep-2026) · [Westpac markets](https://library.westpaciq.com.au/content/dam/public/westpaciq/secure/economics/documents/aus/2026/12/WBC_MorningReport1Dec2026.pdf) · [RBA calendar](https://www.rba.gov.au/schedules-events/calendar/)
+
+**Open questions.** How much did domestic demand offset the September-quarter trade drag, and will declining housing turnover translate into higher arrears? The RBA listed Governor Bullock’s 1 December fireside chat for 19:15 AEDT. Its remarks could not be verified against a primary record by the cutoff. [ABS GDP calendar](https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product) · [APRA risk assessment](https://www.apra.gov.au/news-and-publications/update-apras-macroprudential-settings-november-2026) · [RBA event listing](https://www.rba.gov.au/media/)

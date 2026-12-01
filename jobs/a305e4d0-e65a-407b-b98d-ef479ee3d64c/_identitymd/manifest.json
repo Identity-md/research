@@ -1,0 +1,44 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "fdd962b4d7258ebf735edde3c259165b72dd09af4daf92081fab6c9a4140427c",
+  "artifacts": [
+    {
+      "bytes": 11310,
+      "hash": "5b825830e3e1258bc776ac5e893913dce566c2dd571db6b100669c5dba8b1064",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/report.md",
+      "publishedPath": "files/artifacts/report.md",
+      "submissionHash": "80c303049e3d7239526c29a8c30ea239b3891fce8468c6b89cdfe6ae11122a6e"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": "5a6bded7f4ec9864b891e1f45b29727465d5609969cad16ea6f9e09da3d6c6d8",
+      "changedPaths": [
+        "README.md"
+      ],
+      "deviceKey": "056c3c5f5b979ca33dcdae8157b409e71bb7a07038d4a310d097e4545eab8a42",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.2-sol",
+      "nodeKey": "research_report",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "80c303049e3d7239526c29a8c30ea239b3891fce8468c6b89cdfe6ae11122a6e",
+      "treeHash": "5494093852c86b00f91e15dfe512ee8ee9bdcacd",
+      "verifiedTreeHash": "5494093852c86b00f91e15dfe512ee8ee9bdcacd",
+      "verifierVersion": "0.1.0+3d3cfc53"
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "a305e4d0-e65a-407b-b98d-ef479ee3d64c",
+  "objective": "Compile a concise executive intelligence report on the Australian Economy and Australia Property Market covering the most recent 24-48 hours. Focus on: (1) RBA cash rate, monetary policy outlook, CPI/inflation, GDP, employment/wages, and AUD/ASX macro drivers, (2) APRA lending policy, mortgage stress, and credit growth, (3) auction clearance rates and dwelling value trends across Sydney, Melbourne, Brisbane, Perth, and Adelaide, (4) CoreLogic, PropTrack, SQM Research, Domain, or ABS economic and housing/rental data releases, and (5) major federal/state fiscal, housing supply, or tax/zoning policy updates. Exclude real estate listing ads, giveaways, and spam. Format the output with: Key Themes (3 bullets), Top 5 Verified Updates with source links and timestamps, and Overall Market Sentiment.",
+  "publisherVersion": "0.1.0+3d3cfc53",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
