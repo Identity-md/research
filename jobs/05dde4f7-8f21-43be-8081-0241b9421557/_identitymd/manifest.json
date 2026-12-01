@@ -1,0 +1,106 @@
+{
+  "acceptanceNote": "The judge's accepted audit report. Publication is not a guarantee that the audited code has no other defects.",
+  "artifactSetHash": "0119e6c306d11fde83059bc063e5dece69288f57f782622ee03a8ad322d6001c",
+  "artifacts": [
+    {
+      "bytes": 21423,
+      "hash": "f1a8126bc91086306d234ab70eba95892d9fa1177a2d2ea57baf4fec2357c54b",
+      "mediaType": "text/markdown",
+      "name": "audit_report",
+      "path": "AUDIT.md",
+      "publishedPath": "files/AUDIT.md",
+      "submissionHash": "8a55d3051114b8025a19f9504266d9681fafaa28996358a1b85eaa5569a76fe1"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "e9049e5b12ba53ba62ebd9359ce6c19c46f1dcc77e1a9276ecde087bd5ce9153",
+      "evaluation": null,
+      "findings": 7,
+      "model": "claude-opus-5-5",
+      "nodeKey": "audit_judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "8a55d3051114b8025a19f9504266d9681fafaa28996358a1b85eaa5569a76fe1",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "af4be7a5238dbcbf7302ca643c8bde33a5fdec9fa89dfdfb5941a78fa75153ad",
+      "evaluation": null,
+      "findings": 3,
+      "model": "claude-opus-5-5",
+      "nodeKey": "audit_flow",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "558b88dc92be017dd9fc9fceb574dec6d97c9e6baf24ee4efa9c6aaaafc9b722",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "e6de8d4c6cf9755159db0f1186e45380731977af9ac6ac182deeacfba39d97ee",
+      "evaluation": null,
+      "findings": 6,
+      "model": "claude-fable-5-2",
+      "nodeKey": "audit_economics",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "5e0a975ba070b44f605daf142d6a7f1d028eba05a87048ab51bf1a1ef3eb636e",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "78d8eb9b16352a1818b45163a221b7d9058c3037be7afef732c817815027e5b1",
+      "evaluation": null,
+      "findings": 7,
+      "model": "claude-fable-5-2",
+      "nodeKey": "audit_permissions",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "09168d1e369968bf1366236422d5647506b01af31cb4d5f4c294ca5f71eeb3d2",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "6ef494db85781eec11af6ed42b4e455faba3a2395fa3fe3ca47b4b5fc8708369",
+      "evaluation": null,
+      "findings": 9,
+      "model": "claude-fable-5-2",
+      "nodeKey": "audit_math",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "3044d5921116c66def7fb3d557d8855155885692201690d61622ee50b840c25e",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "05dde4f7-8f21-43be-8081-0241b9421557",
+  "objective": "Audit github.com/MirakoolDev/ham-maze, branch robinhood-score-nft, commit 878818eb6cdae704023e81db9ba28de043a919a1. Only the contracts/ folder (Foundry).\n\nIn scope (contracts/src/): HamRobinhood.sol, HamPoints.sol, HamScoreArt.sol, HamPfp.sol, HamPowerUps.sol, HamPassArt.sol.\nOut of scope: HamDailyRun.sol, HamPowerUp.sol (old hackathon build), and everything in contracts/lib (OpenSea SeaDrop and other libraries).\n\nThis is the final audit before mainnet. The last audit was job d63373cb; its fixes are in cdaf6e2. What changed since then:\n- The game stays on Robinhood Chain and the NFTs move to Ethereum. HamRobinhood no longer reads NFTs. Our server (the referee) signs a point boost (boostBps, capped on chain at 5000) and a pass id for free runs. playRun refuses a non-zero pass. playFreeRun allows one free run per pass per day.\n- New HamPowerUps.recordRuns: an allowed keeper posts run and kill tallies per gun.\n- New HamPfp: a 1,024-piece ERC721SeaDrop collection. The trait table is stored in chunks and checked against a hash fixed at deploy. The reveal uses a block hash.\n\nLook hardest at:\n1. HamPfp reveal: can the owner, a minter or anyone else influence which traits a token gets? Is the table check sound across chunk boundaries (_slice, _store, _load)?\n2. HamRobinhood signatures: can a signed pass or boostBps be reused across days, wallets, or paid and free runs?\n3. recordRuns and what the keeper can do.\n\nKnown points we'd like a view on: if nobody calls reveal() within 256 blocks, the owner can call requestReveal() again and get a new roll. The weekly free-run limit is enforced by our server, not on chain.",
+  "publisherVersion": "0.1.0+38cf7475",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "9115af9fc9778d81d7bbbbe4256ddd73cae06192",
+    "repoUrl": "https://github.com/MirakoolDev/ham-maze.git"
+  }
+}
