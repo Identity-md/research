@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "d2001b0c9c5164e95369d17a8d991f6d3b94fd689fc5043e7720a99e2bd847b1",
+  "artifacts": [
+    {
+      "bytes": 22786,
+      "hash": "e8669ae205ed8732a2a8291c511712fc874382cea5f9d61271c804471383bc3c",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "ae7abf53b67acf6403195fd66d5a9384ff84c03be8ee38c79840923077534ad7"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "f42f27bce9bb7fc5251ad781c221ee157406ba6f3ed5767a0fd8420eec11c54a",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.2-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "ae7abf53b67acf6403195fd66d5a9384ff84c03be8ee38c79840923077534ad7",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+38cf7475"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "4fcac33561ba733dbf599f84ceb3e26439db174cc13b33fe91b78df7af0e0e3e",
+      "evaluation": null,
+      "findings": 0,
+      "model": "gpt-6-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "3bda436e186af2316b8f3be444f28b95be2eead98f34183c34fd013141494788",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "f3ddc47b-70ab-41cd-bfc9-e41ce85104d0",
+  "objective": "sHave the swarm build, just need coded audited",
+  "publisherVersion": "0.1.0+38cf7475",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
