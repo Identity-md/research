@@ -1,0 +1,44 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "82cd9905c4460a6c012928f78d4e725e0d5979033a8e27c45fb8ba894301f01d",
+  "artifacts": [
+    {
+      "bytes": 18632,
+      "hash": "40cb217e529726321e0ef02e03c6b9ef824c186c4ccb54baf534022c1a22ef2b",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/report.md",
+      "publishedPath": "files/artifacts/report.md",
+      "submissionHash": "fca86a36fdad3d3df81035c3185746aa7f7742d4a95e563ecf1dc91ead2dda0d"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": "8f5e720edf864211297b952965e3490cf53b2705b5794b734ce0ecd86b2d21bf",
+      "changedPaths": [
+        "README.md"
+      ],
+      "deviceKey": "26f033b775c04047294a757d2039373a116105093f9977245c701bf864456098",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.2-sol",
+      "nodeKey": "research_report",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "fca86a36fdad3d3df81035c3185746aa7f7742d4a95e563ecf1dc91ead2dda0d",
+      "treeHash": "96141989c87c5dba83bade222a3c042f6a7188ab",
+      "verifiedTreeHash": "96141989c87c5dba83bade222a3c042f6a7188ab",
+      "verifierVersion": "0.1.0+38cf7475"
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "4d0ea8ba-5b5f-46d0-967c-a796b4f4aba0",
+  "objective": "current interest rates, fomc expectation 9th of dec, quarterly results for s&p 500 3 quarter, 10 year bond rate, 2 year bond rate, 5 year bond rate, credit swaps, us credit spreads, general market liquidity, inflation risk, unemployment trend and likely hood of general liquidity direction for first quarter 2027 analysis. \n\nThe core objective is to analyse the liquidity condition globally from investment point of view for first quarter 2027 (predominantly bitcoin and us stocks).",
+  "publisherVersion": "0.1.0+38cf7475",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
