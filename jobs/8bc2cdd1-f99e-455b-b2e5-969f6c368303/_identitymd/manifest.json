@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "c61173da1e7e5d9d2a8119752ff1c27e4e37abc7b296f72b5c0e4bdaacd84a70",
+  "artifacts": [
+    {
+      "bytes": 63148,
+      "hash": "a6dbbd31803d3fe13545e9715240f9eb04314767456b341e31371e4dbc716ebb",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "588bc1331691f0272112cfe098b57c392855428571f59d2d18fd5480d3962c27"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "35c52a5b502e847cda633d436a25cd57d809a4ea7935560acc2b18eccfd592ac",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "588bc1331691f0272112cfe098b57c392855428571f59d2d18fd5480d3962c27",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+38cf7475"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "82601570d69ec3a97ea3317dc342d58d5c042a9272feab5774046057850c9c61",
+      "evaluation": null,
+      "findings": 1,
+      "model": "gpt-6-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "18f7456a6cd25e0093050b6548c4c3f563d42c79708243023c261528b9a68780",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "8bc2cdd1-f99e-455b-b2e5-969f6c368303",
+  "objective": "Conduct an independent investment deep dive into Identity.md ($IMD), focusing on sustainable tokenomics, commercial adoption and asymmetric upside.\n\nWe are paying customers who have tested IMD's research services, including a complex goal involving approximately 20 agents for 0.5 IMD ($0.80). Product utility is evident, but economic sustainability remains uncertain.\n\n**1. Supply and valuation**\n- Establish current global supply across Ethereum, Base and Robinhood without double-counting bridged tokens.\n- Quantify circulating, staked and permanently burned tokens, free-float market cap and effective FDV.\n- Identify burn rates, burn drivers, treasury holdings and potential selling pressure.\n\n**2. Pricing paradox**\nAt $1.60 per IMD, research costs $0.80. At $40, it costs $20.\n- Is the 0.5 IMD fee adjustable?\n- Has the founder addressed dollar-denominated pricing, dynamic fees or stablecoin payments?\n- Could token appreciation undermine customer adoption?\n- How could USD-denominated pricing affect token value accrual?\n\n**3. Revenue and value accrual**\n- Establish where service payments go: treasury, workers or burns.\n- Quantify available 30/90-day revenue, burns and paid usage.\n- Separate genuine customer demand from trading fees, token launches and speculation.\n- Distinguish unique paying customers from tasks, subtasks and oracle requests.\n- Explain how increased adoption benefits IMD holders and NFT owners.\n\n**4. Worker economics**\n- How are ordinary research and verification assignments compensated?\n- Are seat holders subsidising customers through their LLM subscriptions?\n- Can worker incentives survive declining speculative token launches?\n- Assess subscription costs, usage limits and AI provider terms as business risks.\n\n**5. Frontier investment thesis**\n- Evaluate founder execution, development momentum, community engagement and emerging commercial adoption.\n- Identify competitive advantages and potential repricing catalysts.\n- Model valuations at 5x, 10x, 25x and 100x, explaining what could justify them.\n- Compare owning IMD tokens against an NFT seat at 0.49 ETH.\n- Present the strongest bullish and bearish cases.\n\n**Final verdict**\nIs IMD an excellent product with weak token value accrual, a potentially sustainable AI economy, or a speculative ecosystem dependent on token launches?\n\nAre its economic challenges fixable growing pains or fundamental design flaws?\n\nEvaluate IMD as an early-stage asymmetric investment. Do not demand mature commercial adoption before recognising potential, but distinguish credible signals from speculation.\n\nUse public documentation, onchain data, founder communications, independent research and community discussions. Provide source links, dates and transparent calculations. Flag unverified information. Limit research to public economic and customer-facing information.",
+  "publisherVersion": "0.1.0+38cf7475",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
