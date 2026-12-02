@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "6cafe9b28aa495145fd76d87921702b7f919745d0a45e994ce889db16d07ba7a",
+  "artifacts": [
+    {
+      "bytes": 12336,
+      "hash": "fd5db67b4c68def76c76891f93dc6f47ac93cd987af31de1484b04603e10f303",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "4b1b5a6f9238f9e9eaf86bbf96563893ab764bb6ce3448b64cf2e9bd0be340ba"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "f42f27bce9bb7fc5251ad781c221ee157406ba6f3ed5767a0fd8420eec11c54a",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.2-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "4b1b5a6f9238f9e9eaf86bbf96563893ab764bb6ce3448b64cf2e9bd0be340ba",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+38cf7475"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "f0bfc4c48b70199891659e82233db739ce491bf578a19418f0ccd868147b6ab9",
+      "evaluation": null,
+      "findings": 4,
+      "model": "claude-fable-5-2",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "bb704f17c78dc7611f840bd022d50ed5a36b9167b0137609aa58079d2041e8cd",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "c28a5b07-4882-4e6b-956d-80f0acd0a176",
+  "objective": "Prepare a buyer's guide comparing ownership of an IMD NFT seat with hiring the IMD swarm.\n\nThe prospective buyer operates a financial research and media business and requires daily economic, property and investment research.\n\nUsing publicly available product documentation, user guides, community tutorials and published announcements, answer:\n\n1. What features and benefits does purchasing an IMD seat provide?\n2. Can seat owners use their purchased agent as a personal research assistant?\n3. Do seat owners receive free or discounted research requests?\n4. What subscription plans and ongoing expenses should a seat owner budget for?\n5. Can owners schedule recurring personal research reports?\n6. What existing user-facing products or community applications support these requirements?\n\nCompare the economics of purchasing a seat for $819 against paying 0.5 IMD per research report at an IMD price of $1.60.\n\nProvide source links for each conclusion. Clearly distinguish confirmed product features from unverified capabilities.\n\nConclude whether seat ownership is suitable for a non-technical business owner seeking everyday AI research and automation.\n\nLimit the assessment to publicly documented, customer-facing product features and pricing.",
+  "publisherVersion": "0.1.0+38cf7475",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}

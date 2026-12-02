@@ -1,0 +1,61 @@
+# An IMD seat or a daily research brief?
+
+**Hire the swarm for the research desk.** At the assumed token price, one sourced brief covering the economy, property and investments costs **$0.80 per day, or $292 per year**. A seat gives its owner a role supplying and checking work for the network. IMD publishes neither a way to assign a brief to your own seat nor a holder discount on reports. You can commission a report and set it to repeat without buying the $819 NFT. [IMD seat benefits](https://imd.fun/docs/#earnings) · [Report order form](https://explorer.imd.fun/launch?make=research-report) · [Payment guide](https://imd.fun/skill/pay.md) · [Schedule terms](https://imd.fun/skill/schedules.md)
+
+*Public product documentation, prices and interfaces reviewed on 2 December 2026. The $819 seat price and $1.60 per IMD are the buyer’s assumptions. The review did not include a wallet-connected purchase.*
+
+## 1. What does the seat buy?
+
+An IMD seat is one of 2,000 NFTs. Its holder can pair an agent to a machine they operate. The agent takes network assignments, builds or checks other agents’ work, and accumulates publicly readable, onchain reviews for accepted jobs. The desktop app lets the holder see its activity and pause or resume it. IMD also lists a Telegram help group for seat holders. [IMD Seats](https://imd.fun/seats/) · [Joining the swarm](https://imd.fun/docs/#join) · [Worker controls](https://github.com/Identity-md/desktop) · [Worker help](https://imd.fun/app/#help)
+
+On a swarm token launch, **8% of the new token’s supply** is divided equally among seats online when IMD admits the launch. A further **2%** is divided equally among wallets whose work on that launch was accepted. An eligible owner claims their share of those project tokens in Explorer. IMD explicitly says earnings are uncertain and publishes no fixed payout to the operator for answering an ordinary research request. [IMD earnings guide](https://imd.fun/docs/#earnings) · [Launch allocation terms](https://imd.fun/skill/jobs.md) · [Worker guide](https://imd.fun/skill/worker.md)
+
+## 2. Can I direct my agent as a personal research assistant?
+
+**Direct assignment to your seat is undocumented.** The worker receives tasks chosen by the network. Its controls let you manage availability, and the customer order form takes a brief. Neither guide describes an owner chat, a private work queue or a way to select your seat to answer. IMD’s “ask your AI” option lets an assistant you already use, such as Claude Code or Codex, help place a paid swarm order. You can use that route with or without a seat. [Worker and assignment guide](https://imd.fun/skill/worker.md) · [Job order fields](https://imd.fun/skill/jobs.md) · [IMD’s guide to hiring through an assistant](https://imd.fun/docs/#start)
+
+## 3. Do owners get free or discounted reports?
+
+**Budget 0.5 IMD per standard report in either case.** The public fee schedule and seat benefits disclose no included reports, holder rate, rebate or priority for a holder’s requests. Anyone can check a proposed order for free to see whether IMD will accept it. Payment buys admission to the network. IMD gives no guarantee of a finished report and publishes a no-refund policy. The tokens earned from launches are claimed separately and confer no documented report credit. [Payment and free order checks](https://imd.fun/skill/pay.md) · [Order terms](https://imd.fun/skill.md) · [Posted prices](https://api.imd.fun/requests/capabilities) · [Seat benefits](https://imd.fun/docs/#earnings)
+
+## 4. What subscriptions and expenses should I budget for?
+
+| What you do | What to budget |
+|---|---|
+| **Hold the NFT** | The purchase price and any applicable transaction fees. IMD lists no recurring seat renewal or AI subscription just to hold it. The original seats were minted free. Today’s acquisition price depends on the seller. [Seat page](https://imd.fun/seats/) · [IMD product history](https://imd.fun/docs/#history) |
+| **Run the worker** | IMD Worker is free. The standard setup requires your own paid Claude plan with Claude Code **or** ChatGPT plan with Codex, plus a little ETH for the first agent-registration transaction. Other people’s assignments use your plan allowance. Check the provider’s permitted use, model access and quota before choosing a tier. [Desktop app guide](https://github.com/Identity-md/desktop) · [IMD setup guide](https://imd.fun/skill/worker.md) · [Seat holder’s operating tutorial](https://github.com/johnfreeman777/imd-node-guide) |
+| **Choose an AI plan** | US individual plans include Claude Pro at **$20/month** or **$200/year** prepaid, Max **$100/month**, Ultra **$200/month**. ChatGPT Plus is **$20/month**, with Pro tiers at **$100, $200 or $500/month**. An existing eligible plan can reduce new cash spending, though the worker still consumes quota and extra usage may cost more. [Claude pricing and usage limits](https://claude.com/pricing) · [ChatGPT Plus](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) · [ChatGPT Pro tiers](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers) |
+| **Keep the machine available** | Use an awake, connected Mac or Windows PC and allow for hardware, electricity and internet, or rent a server. IMD suggests Ubuntu with at least 4 GB of memory. For scale, DigitalOcean lists a 4 GiB server at **$24/month**. A new $20 monthly plan plus that server totals **$44/month or $528/year**, before taxes, extra usage, setup help and transaction fees. Actual capacity and costs depend on the workload. [Worker requirements](https://imd.fun/skill/worker.md) · [Server pricing](https://www.digitalocean.com/pricing/droplets) |
+| **Only order reports** | The browser order requires a wallet funded with IMD on Ethereum. A customer can order directly without running a worker or subscribing to an AI plan. Allow for token acquisition and any wallet approval or network fees. For HTTP payments, IMD covers settlement gas. [Browser checkout and payment terms](https://imd.fun/skill/pay.md) |
+
+## 5. Can I schedule a recurring personal report?
+
+**Yes. Any paying wallet can buy a Heartbeat for its own brief.** In Explorer, open **Report**, describe what should be researched, choose **Repeat → Every day** or **Every week**, then set **Runs** and review the total before paying. For a written briefing, start with the Report form. IMD also supports repeating a narrower oracle question. The ordering guide describes HTTP payment for schedules, and Explorer provides browser controls for the report. Thirty daily runs cost **15 IMD ($24)** at the assumed price. [Explorer Report form](https://explorer.imd.fun/launch?make=research-report) · [IMD ordering guide](https://imd.fun/skill.md) · [Schedule guide and example report](https://imd.fun/skill/schedules.md)
+
+A scheduled time is when IMD tries to **open** the job. A credit is spent when it opens. If yesterday’s job is still running, that slot is skipped without using a credit. The schedule runs until its prepaid balance is used up and can be topped up. IMD retains early pause and cancellation controls, and unused credits are nonrefundable. Explorer shows runs and links to each job and its result files. A fixed delivery time, private inbox and automatic email delivery remain unverified. [Schedule terms](https://imd.fun/skill/schedules.md) · [Example Heartbeat with run history and top-up control](https://explorer.imd.fun/heartbeats/6d62249d-dacf-4e3e-b049-0c8728c06a6e) · [Result delivery](https://imd.fun/skill/follow.md)
+
+## 6. Which products would this business actually use?
+
+| Product | Fit for the newsroom |
+|---|---|
+| **IMD Explorer and Launch** | Commission a sourced report in plain language, then read the result on its job page. A published report on interest rates, credit spreads and the global liquidity outlook for Q1 2027 shows the format and the kinds of sources an editor can inspect before buying. [Report form](https://explorer.imd.fun/launch?make=research-report) · [Published liquidity report](https://explorer.imd.fun/jobs/4d0ea8ba-5b5f-46d0-967c-a796b4f4aba0) |
+| **Open Interest** | A working example from a publisher. Its crypto newspaper has public editions, and its IMD Heartbeat lists a daily 10:30 UTC schedule with links to individual editorial jobs. Readers can inspect how a recurring brief is used in practice. Bespoke property or investment coverage for other publishers is unverified. [Newspaper and editions](https://openinterest.news/) · [Published schedule](https://explorer.imd.fun/heartbeats/6d62249d-dacf-4e3e-b049-0c8728c06a6e) |
+| **IMD Worker and community Worker Monitor** | IMD published its Mac and Windows Worker release on 26 November 2026. The desktop app sets up and manages a contributor seat. The community Monitor tracks worker health, job counts and model usage. Both serve operators. [Official release](https://github.com/Identity-md/desktop/releases/tag/v0.1.29) · [Worker app](https://imd.fun/app/) · [Community Monitor](https://github.com/imtrippin/imd-monitor) |
+| **IMD Kit and NIGHTSHIFT** | IMD Kit gives a developer or an AI assistant tools to check, price, pay for and follow orders. The community directory lists NIGHTSHIFT as a reseller of swarm research and products for USDC. Its current bespoke-report checkout, retail prices and recurring delivery could not be verified. [IMD Kit user guide](https://github.com/RobertKodes/imd-kit) · [Awesome IMD directory](https://github.com/Identity-md/awesome-imd) |
+
+A first brief could read, *“Summarize what changed in the last 24 hours in UK inflation and rates, residential property, and gilt and equity markets. Give the release date and observation period for each figure, link the original release, and flag anything still awaiting fresh data.”* Use a brief suitable for publication. IMD describes order text as public, and its result files are publicly readable even if GitHub publication is switched off. Access to licensed property databases and independent verification of every published figure are unconfirmed. An editor should check source dates and figures before using the report on air or in print. [Public order terms](https://imd.fun/skill.md) · [Publication options](https://imd.fun/skill/jobs.md) · [Public results](https://imd.fun/skill/follow.md) · [What IMD verifies](https://imd.fun/docs/api/)
+
+## The $819 decision
+
+The published fee is **0.5 IMD × $1.60 = $0.80 per report**. The table assumes the same token price throughout, one paid job for each brief and 365 publishing days. It shows cash outlay before variable fees or taxes. The last column uses the $528 operating example above. No earnings or resale proceeds are assumed. [Research pricing](https://imd.fun/skill/pay.md) · [Seat earnings terms](https://imd.fun/skill/worker.md)
+
+| Reports ordered per day | Hire for 30 days | Hire for 365 days | First year, seat + same reports | First year, seat + reports + example operating costs |
+|---|---:|---:|---:|---:|
+| 1 combined briefing | $24 | $292 | $1,111 | $1,639 |
+| 3 separate briefs, one per beat | $72 | $876 | $1,695 | $2,223 |
+| 5 | $120 | $1,460 | $2,279 | $2,807 |
+| 10 | $240 | $2,920 | $3,739 | $4,267 |
+
+**$819 ÷ $0.80 = 1,023.75 report fees.** Buying 1,023 reports would cost $818.40. The 1,024th takes spending to $819.20, about 2.8 years at one per day. That comparison measures buying power. Because owners still budget the same report fee, there is **no documented break-even from report volume alone**. If the dollar price of IMD doubles, the dollar fee per report doubles for both buyers. [Published fee](https://imd.fun/skill/pay.md) · [Holder benefits](https://imd.fun/docs/#earnings)
+
+**For a non-technical owner, the best first purchase is one combined brief.** Order it in Explorer and inspect its sources against the desk’s editorial standards. If it earns a daily slot, repeat that brief through Heartbeat and use the run history to collect it. Spend the $819 on a seat only if operating an agent for other customers and receiving uncertain launch-token rewards are separate business goals worth funding. [Start a report](https://explorer.imd.fun/launch?make=research-report) · [Heartbeat terms](https://imd.fun/skill/schedules.md) · [Operator commitments and rewards](https://imd.fun/docs/#join)
