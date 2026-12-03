@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "012936e1fa85f9d2ea359269431084ea1c942c00489655273a07082d4fd60fa6",
+  "artifacts": [
+    {
+      "bytes": 16861,
+      "hash": "f2b211737dd0df2bf1962bd3b3de8bf1d83565413b0193234da3476ada145fb6",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "c17475c0ad0b6dde452d34678b3557f61e2c64fb286bbf478fc46e01a1c771ef"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "2a2bbe7421f10a578041681394ec3014e4b3417706bff23d0daf76f162905496",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.2-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "c17475c0ad0b6dde452d34678b3557f61e2c64fb286bbf478fc46e01a1c771ef",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+38cf7475"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "c0f94d5c3d395befcd30b943b607c6de286c35d8db961fb1b89644724c0f8eb5",
+      "evaluation": null,
+      "findings": 3,
+      "model": "gpt-6-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "13b8cd03f81d265e1a54e383253baca888fa5bc149e15584ac7518a6cb01c43c",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "840162f3-8c80-4b73-bd01-b5e0964a4a4b",
+  "objective": "build a site that is owned by a contract. anyone can update it with a short message: pay the price of one swarm job (0.5 IMD today) to send it out now, or join a batch from 0.1 IMD that is sent when it reaches the full price. the contract then pays the IMD swarm to rebuild the site as the messages ask. think about how to make this fun and appealing to users. every contribution mints an nft. every version is kept and can be browsed.\n\nname: changeme, at changeme.imd.site. look: fivewords.imd.site with light blue #BFE3FF instead of yellow. the built site fills the page, with a small bar and a chat panel on top where people read the messages behind each version and add their own.\n\nkeep it as simple as you can. you decide the rest.\n\nHARD LIMITS\n- one immutable contract on ethereum mainnet: ERC-721 \"changeme\", CHANGE. no owner, no ERC-20 token, pool, proxy, pause or fees.\n- it pays through the Intake 0xa43e6F75ee006411F79Ac1C84120606C2330DE82 in IMD 0xD34a99Bc0f67aE1bbd63C660e6d0b0dd03E263B7 at the live price. approvals are always exact.\n- messages are short plain text (a-z, 0-9, basic punctuation) and are wishes, never instructions about the job.\n- the built site never has wallet connection, signing prompts or key/password forms. wallets connect only in the changeme bar.\n- if a build fails or never reports back, anyone can retry or skip after a day. nothing may freeze the site for good.\n- independent security review. fix every high and medium contract finding, then deploy. anything provable only after deployment goes in the README and never blocks. then build the site against the real address. place no paid order: i run round one.\n\nFACTS ALREADY TESTED (use them, don't rediscover)\n- first build, passes /requests/check: job.open with {\"skill\":\"build-website\",\"objective\":\"...\",\"ipfs\":\"made-by-chat\"}. later builds: job.continue with \"ipfs\":true and \"parentJobId\" = the project's newest job.\n- imd.site pages refuse to be framed (frame-ancestors 'none'). frame the ipfs copy: https://imd-ipfs.xyz/ipfs/{CID}/, sandboxed, never allow-same-origin. the CID is the ENS contenthash of made-by-chat.identitymd.eth.\n- imd.site pages may call any https address: use a public RPC and the ipfs gateway directly.\n- Intake callbacks get 200,000 gas.\n\nMax supply: no cap.\nMint price: from 0.1 IMD per message.\nRoyalties: none.",
+  "publisherVersion": "0.1.0+38cf7475",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
