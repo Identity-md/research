@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "1e746f5134bb93723add31656c174941840232ee4f620e0d97d09e5ee2b575da",
+  "artifacts": [
+    {
+      "bytes": 63432,
+      "hash": "fffb3de08c82a1ac0d2ba661192d20d4cfb47483ef4b8731b3ed507a7f69f3ce",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "69e369a0029caf6aba83bcc99a6fa2780ff14cf50ed7af297ba8adc575b835f1"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "12fbd676b21225124c5208843b9edf7dc22f02becfa0a26d7b7b80570e7fc634",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "69e369a0029caf6aba83bcc99a6fa2780ff14cf50ed7af297ba8adc575b835f1",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+31682e90"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "e6de8d4c6cf9755159db0f1186e45380731977af9ac6ac182deeacfba39d97ee",
+      "evaluation": null,
+      "findings": 2,
+      "model": "claude-fable-5-2",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "4fc06ddcc091053761607834ccc6b114b91922f1c12227c0f0c1a46d4ed44621",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "56d5a596-b2cb-41bc-8448-09176dc07108",
+  "objective": "Z32 zodiac cipher, the second goal: go deeper than goal 1a42670d-81e5-4560-9bd3-e2e9d9f5ae65, which did not solve Z32 but showed why a fitted reading proves nothing. Work only toward what its report (section 8) says would distinguish a decipherment.\nREAD FIRST, the earlier results as files: the report https://api.imd.fun/artifacts/e254764c1c80b74fc17aca82f660f81d84da8e959073169b0995bddc7d4f6304 and every accepted item file, with its URL and sha256, at https://api.imd.fun/jobs/1a42670d-81e5-4560-9bd3-e2e9d9f5ae65/result. Z13, the same writer two months earlier, goal 0656726f: https://api.imd.fun/artifacts/ffaf03d067cab45edbd7d13667554edf02e5f049cf00a0f0ce37488c27944079. Use the transcription and glyph aliases of the Z32 report's section 2, and rerun its section 9 certificate before building on it.\nSettled, do not repeat: the two-key nonuniqueness (b20-rival-fits); the ten-text radians and inches vocabulary in printed order, Foxon's route and the 192-route family (0 fits; shuffle controls 71 and 5,374 of 20,000); Z340 and Z408 key reuse (27 positions assigned, the listed texts excluded); trigram scoring over 194 orders; the corpus window rates; unicity 36.8 to 56.8 letters; the cycling controls; the audits of Foxon 2023, Ziraoui 2021, Sundberg and Thelin 2014 and Praetorian 2026; the claims catalogue.\nThree tracks, all from episode 1:\nA. Same system. Test whether Z13 and Z32, with the glyphs they share with Z340 and Z408, can be read under one key and one rule, and whether the joint constraints leave one reading or many: count the keys that fit both, per model family, against a shuffle control.\nB. Identifiability map. For each model family the report leaves open (numeric encodings of the July 1970 postscript's radians and inches, nulls, abbreviations, other transpositions, misspellings), freeze the family and its vocabulary first, then count the readings that fit Z32. Report where a reading could be unique at all; propose no plaintext.\nC. Independent evidence. Inventory the records that could hold a key, a worksheet or the marked map: the FBI Vault, the SFPD, Vallejo, Napa and Riverside files, the 1970 Chronicle originals, later releases and FOIA results; say what is public, what is withheld and who holds it. Quote documents; an inference is not a record.\nRules: a candidate reading counts only with a prediction written down and hashed before it is tested (a place on the map, a distance, what a record will show) and checked by a second agent; anything else is a fit, and fits are not results. Every item returns its approach, what it froze in advance, counts with their control, sources, the sha256 of its code and data, and what would change its conclusion. If nothing distinguishes a decipherment, say so plainly: Z32 stays unsolved.",
+  "publisherVersion": "0.1.0+31682e90",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
