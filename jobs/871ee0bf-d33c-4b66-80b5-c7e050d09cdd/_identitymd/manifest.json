@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "4f3f7c2db3f5ea5f6c3a23a6b92b1ae4f317b7c86a7ac4c92f709f09133ab075",
+  "artifacts": [
+    {
+      "bytes": 25243,
+      "hash": "3a2be633259c6e91e393f960f947c8bd48ed2ce5c898d6bfbd466c0b73739432",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "6caf54dbe73f89b2f1059d95cf2318d851359d63db74786a06678db2ac0fb1fb"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "0eca5d6d7ad6ddb47e81e2e533a069b9ec3a436b27ba5c360a4dda3013256c32",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-fable-5-2",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "6caf54dbe73f89b2f1059d95cf2318d851359d63db74786a06678db2ac0fb1fb",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+31682e90"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "bfdff1f539aaa982de2cc384732f1e75f34e1d7f54c171d2fc075b898fca3de4",
+      "evaluation": null,
+      "findings": 5,
+      "model": "claude-fable-5-2",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "45ec47b01ecde9e5cd95f0d008fa871b5014278cc6be07c7619c5bb1eef72958",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "871ee0bf-d33c-4b66-80b5-c7e050d09cdd",
+  "objective": "Build Season Roster for Meme and Community Economies on Base mainnet 8453: one immutable SeasonRoster contract and one static website on its live address. Builders register Stocks Maxxing entries, prove an owner/admin interface, and receive endorsements weighted by current stock holdings. No token, hook, oracle, server, keeper, custody or trading.\nconstructor(owner,stocks): owner supplied by the IMD launch; stocks: 1-500 unique Coinbase stock-token addresses on Base from api.coinbase.com/v1/tokenized-stocks, frozen forever. Reject zero addresses; require decimals()==8. No fees or fee recipient; all functions nonpayable; callers pay ETH gas.\nregister(name,repoURL,demoXURL,track): name 1-64 bytes, URLs 1-200 bytes, track 0=Community/1=Agentic/2=Programmable; sender becomes entry admin. Admin: update (same bounds), proposeAdmin(nonzero); nominee: acceptAdmin.\nclaim(id,target,kind): entry admin only; target has code; kind 0: target.owner()==caller; kind 1: target.hasRole(bytes32(0),caller). Staticcalls capped at 30,000 gas and 32 return bytes. Max 20 targets/entry; one entry/target; valid new proof replaces old. Store proof kind and claim block. unclaim: entry admin only. No CREATE proof.\nendorse(id,tokenIndex): sender's balance of stocks[tokenIndex] >0; one endorsement/entry/wallet, max 3 entries/wallet. unendorse(id).\nOwner: pause(s), 1-604800 seconds, only while unpaused; lifetime sum <=604800; unpause never restores budget. Pause blocks register, claim and endorse only. Owner: unpause, proposeOwner(nonzero); nominee: acceptOwner. No owner editing of entries; no funds held.\nViews: owner, entryCount, entry, contractsOf, entryOf, endorsementsOf, endorsersOf(id,offset,limit<=200), stockTokens, pausedUntil, pauseBudgetUsed. Events for every write.\nSite: browser RPC at one safe block; wallet flows for every write. List entries; per claimed contract show listed-stock balances and, on request, Transfer logs of the latest 100,000 blocks (1,000-block chunks, halve on error). Recheck control live; label stale proofs. Endorsement weight = balanceOfUI, divided among that wallet's endorsements for that token; show per-token totals, never add unlike stocks or multiply by NAV. No approvals or swaps. Disclose: unofficial, Sybils, issuer pause/seizure, eligibility unverified.\nAudit; test proofs, takeover, pause, weights; verify on 8453. Target: 1 independent builder claim by 2026-12-12 23:59 UTC, self-funded; no paid or faked use; report zero if none.",
+  "publisherVersion": "0.1.0+31682e90",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
