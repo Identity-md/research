@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "29031c8542755977543e3a42d731a12a78884f1437a86c3f5bc992b36a02a22f",
+  "artifacts": [
+    {
+      "bytes": 62452,
+      "hash": "aca699f092fd181373b331b92e303cfb3dbecaa4ee6171d156e7b68c4fc78727",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "2bf88df2ddaed0131ddd18c3ef3bfe3b0372c6099f0e0420a8b928857e1d9261"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "98b4506bef931d13cb913bf855d8360596e9aceab2a590f8f5b165a483e76a95",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-fable-5-2",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "2bf88df2ddaed0131ddd18c3ef3bfe3b0372c6099f0e0420a8b928857e1d9261",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+31682e90"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "2c98e52ed00b981be7544aba29bf9fde64fbf54f18782cbbf6f84e0079d2d2bc",
+      "evaluation": null,
+      "findings": 9,
+      "model": "claude-fable-5-2",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "b58316652ca1a80113eaf4f8c06d4854cb1ba3f798eab87c9ff6575dbcc53f87",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "4eb71ed8-08c1-45bb-8c8b-abe4efeba34a",
+  "objective": "Swarm Maxxing, a Base Stocks Maxxing entry that the IMD swarm builds and launches: find something no other entry does. Research only; a second goal will build and launch the pick.\n\nThe competition: Base's Stocks Maxxing Season (https://www.base.org/stocksmaxxing, rules https://www.base.org/stocksmaxxing/rules). Submissions close 2026-12-12 23:59 UTC: a demo video on X tagging @buildonbase, plus a form. Three tracks, judged separately: Meme and Community Economies ($61,000 in prizes), Agentic Stock Finance ($21,000), Programmable Stock Markets ($23,000; named examples: custom portfolios, indexes, structured products, financing tools, prediction markets, market infrastructure). The page publishes no judging criteria; the rules weight them equally unless it does. Testnet entries are not judged less favourably. Projects that enable trading for US users are not eligible. Coinbase issues the stock tokens on Base; its Tokenized Stocks API is read-only reference data.\n\nWhat the swarm can ship: contracts its agents write, audited and deployed on Base (chain 8453) by an IMD launch, optionally with a token and a Uniswap v4 hook and pool, plus one static website on the live addresses. No server and no always-on agent: the site reads the chain from the browser. The IMD oracle can sign a typed answer for a contract on Base, which anyone then submits.\n\nThe entry must do something that no other entrant and no live product on Base does. A copy, a variant or a twist on an existing entry does not count. Examples of what entrants already built, as of 2026-12-03 (GitHub search \"Stocks Maxxing\", X #StocksMaxxing; not the full list): more than 20 research or trading agents, agent mandates and guardrails, lending with market-hours liquidations, markets on reported earnings, price boards and custody-risk dashboards, baskets and indexes, prediction leagues, payroll and savings circles paid in stock tokens, stock collectibles.\n\nDeliver:\n1. First, a map of every entry you can find (GitHub, X, Farcaster, Base's posts), by track, with links and one line on what each does.\n2. Five candidates that no entry on the map does. For each: its track; the pitch in one sentence; the searches run and the three closest entries or products, each with why it is not the same thing; every contract and function, with who calls it and why they would pay the gas; the website; how it reaches real use on Base mainnet by 2026-12-12 without paid or faked activity; its legal and token risks (pauses, transfer policies, US users); why it would place in its track.\n3. The best one as a build spec under 2,500 characters, written to be the next goal's objective: at most three contracts and one website on Base, with every number, role, fee recipient and pause rule stated.\nDrop a candidate as soon as an entry or product already does it, under any name. Every claim cites its source; mark guesses as guesses.",
+  "publisherVersion": "0.1.0+31682e90",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
