@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "14f79bbf0d383244c02c49b312384587bbdecaa784a54baa96012e4617205af9",
+  "artifacts": [
+    {
+      "bytes": 60871,
+      "hash": "0b83b9a0d798e75110b8eef21d305f8f2a22a134f611e826e41a459732a31211",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "145f1efe2a215ab3f605d01a40f42190fb8ddbee6f801bd85af95b5b888ef769"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "468e82a89b9bfe188ef46b055e2ea554bde626cc162630c20effb0fcc7e13fed",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-fable-5-2",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "145f1efe2a215ab3f605d01a40f42190fb8ddbee6f801bd85af95b5b888ef769",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+38cf7475"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "01695e9524859621d565a88bf81e3cad0c00f508b537e748fb9a27f026a57774",
+      "evaluation": null,
+      "findings": 12,
+      "model": "claude-fable-5-2",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "8269dd56a7089be14dc4591f9f6ef90560c6e27a4920c86f576eb2df6981e03f",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "24962e17-4956-4288-9f5b-0bf577dddd3a",
+  "objective": "Using https://pet.game https://api.pet.game and https://frentpet.xyz/docs as references, design 50 ideas for a new \"Monster Hunt\" limited-time mode to be added to the game where the goal is for players to use their pets both indivially and as a game-wide team to do fun things in-game over a 2 week period to unlock 5 new Monsters for the game.\n\nSubmit each design like you are a dev at a game studio and the team lead will be reviewing them to choose the best to present at a big meeting; so it should cover both the mechanical/visual/gameplay/etc components and things like why it will appeal to players and work well within the current game without violating any of the rules listed below. Only describe why an aspect is good; don't mention following the rules or say \"this and that was not included\" etc. Don't include warnings or caveats. \n\nInclude visuals only when they can be created without incurring another job fee.\n\nRules-\n\n-Keep the gameplay, visuals, themes, style, vibe, etc in-line with the current game; a simple pixel-based tamagotchi virtual pet game where you raise a pet and battle other pets to earn rewards. Very slightly competative but mostly chill/fun.\n\n-Keep any rewards or prizes beyond discovering the monsters to off-chain, non-crypto, in-game only types that are created wholly new for the event\n\n-Player resources that can be used to engage with the event are: Carrots, Explorer Points(ep), Attacking Wins gained during the event, and nothing else\n\n-Players of all levels must be able to feel like they are included and have ample opportunities for engaging with the event and that their actions make a difference even if very strong players are highly active in the event\n\n-Use current game actions (bonks/attacks, staking/upgrades, wheel spins, training camps, message system, Explorer points/quest claiming, etc as much as possible but also create new types of in-game only off-chain actions players could do or even tiny minigames that are one part of the bigger event\n\n-have some sort of progress tracking that players will see for each of their pets wrt the pet's individual progress/contributions/upcoming as well as a global tracker for event wide progress at unlocking all the monsters \n\n-the event should integrate smoothly and avoid disrupting normal gameplay",
+  "publisherVersion": "0.1.0+38cf7475",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
