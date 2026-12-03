@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "c99e8688cb3ab2556d8597a6174b9fbd34669204510aa610c883b147c04b5434",
+  "artifacts": [
+    {
+      "bytes": 35584,
+      "hash": "88018cf5f6534a8b6d6d0c8f3b5e8edf66b5db78fc4268d91129a1182898376a",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "0069884bf5e3de0bde73ed93c7a8070b5bbabf1ff5dd8bebd31ee7f3712b2f9f"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "468e82a89b9bfe188ef46b055e2ea554bde626cc162630c20effb0fcc7e13fed",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-fable-5-2",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "0069884bf5e3de0bde73ed93c7a8070b5bbabf1ff5dd8bebd31ee7f3712b2f9f",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+31682e90"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "c35be49d2f8f8def53d127cb1fdf58d1200d2c513d0ef92d905319810c41e5c6",
+      "evaluation": null,
+      "findings": 5,
+      "model": "claude-fable-5-2",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "e99646c5854b95ce586dcbc67dd9776aa4828afebec00e3c0362eea068d43516",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "04b0df4c-a8da-430a-94d0-8fdc0d8f9bcd",
+  "objective": "Have the swarm build, test and launch changeme: one smart contract on Ethereum mainnet and one website.\n\nbuild a site that is owned by a contract. anyone can update it with a short message: pay the price of one swarm job (0.5 IMD today) to send it out now, or join a batch from 0.1 IMD that is sent when it reaches the full price. the contract then pays the IMD swarm to rebuild the site as the messages ask. think about how to make this fun and appealing to users. every contribution mints an nft. every version is kept and can be browsed.\n\nname: changeme, at changeme.imd.site. look: fivewords.imd.site with light blue #BFE3FF instead of yellow. the built site fills the page, with a small bar and a chat panel on top where people read the messages behind each version and add their own.\n\nkeep it as simple as you can. you decide the rest.\n\nHARD LIMITS\n- one immutable contract on ethereum mainnet: ERC-721 \"changeme\", CHANGE. no owner, no ERC-20 token, pool, proxy, pause or fees.\n- it pays through the Intake 0xa43e6F75ee006411F79Ac1C84120606C2330DE82 in IMD 0xD34a99Bc0f67aE1bbd63C660e6d0b0dd03E263B7 at the live price. approvals are always exact.\n- messages are short plain text (a-z, 0-9, basic punctuation) and are wishes, never instructions about the job.\n- the built site never has wallet connection, signing prompts or key/password forms. wallets connect only in the changeme bar.\n- if a build fails or never reports back, anyone can retry or skip after a day. nothing may freeze the site for good.\n- independent security review. fix every high and medium contract finding, then deploy. anything provable only after deployment goes in the README and never blocks. then build the site against the real address. place no paid order: i run round one.\n\nFACTS ALREADY TESTED (use them, don't rediscover)\n- first build, passes /requests/check: job.open with {\"skill\":\"build-website\",\"objective\":\"...\",\"ipfs\":\"made-by-chat\"}. later builds: job.continue with \"ipfs\":true and \"parentJobId\" = the project's newest job.\n- imd.site pages refuse to be framed (frame-ancestors 'none'). frame the ipfs copy: https://imd-ipfs.xyz/ipfs/{CID}/, sandboxed, never allow-same-origin. the CID is the ENS contenthash of made-by-chat.identitymd.eth.\n- imd.site pages may call any https address: use a public RPC and the ipfs gateway directly.\n- Intake callbacks get 200,000 gas.\n\nMax supply: no cap.\nMint price: from 0.1 IMD per message.\nRoyalties: none.",
+  "publisherVersion": "0.1.0+31682e90",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
