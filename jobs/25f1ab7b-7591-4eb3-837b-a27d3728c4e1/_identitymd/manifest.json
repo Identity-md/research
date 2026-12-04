@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "e57f28dd9ed10c2ec3e4d66b6ad1aa97b8774ef6e18df6820ec8d16a6b649c88",
+  "artifacts": [
+    {
+      "bytes": 63722,
+      "hash": "ab747aeac65df284a2ed77ea444aa2646d18877ac58a7eca8737ccef02ba008f",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "6d2d6eda58fed5d416139f668d67f9bae2c8369f3610b49bca056bd9add89810"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "a11a2548561202060d91f2958eb777cf289a47192203ea2c941beffa898f0242",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.2-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "6d2d6eda58fed5d416139f668d67f9bae2c8369f3610b49bca056bd9add89810",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+0f5f194e"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "7f1dec5ffcbde1d88ca607ac38ef7545b0eda84f10878188e9ed8c9138392f4c",
+      "evaluation": null,
+      "findings": 10,
+      "model": "claude-fable-5-2",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "8451dcbf40a1f2865fad442db8fa43d163690ce66769ac3a1a37058c5eb39635",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "25f1ab7b-7591-4eb3-837b-a27d3728c4e1",
+  "objective": "D.S.I, a field guide for tracing crypto assets, for an investigator who must follow funds from a starting address or transaction to where they end up and show every link in a chart someone else can check.\n\nCover what a trace meets in 2025-2026 on Ethereum and its L2s, Bitcoin, Tron and Solana:\n- Transfers of every kind: native coins, tokens, internal transactions, approvals and transferFrom, contract wallets and multisigs, batch and dust transfers, address-poisoning lookalikes; Bitcoin inputs, outputs and change; Solana token accounts; Tron TRC-20.\n- Laundering patterns: peel chains, splits, consolidation, round amounts, timing, fresh wallets, shared gas funders as links.\n- Services: DEX and aggregator swaps, exchange deposit addresses and hot wallets, instant exchanges and swap services, mixers and privacy pools (Tornado Cash, Railgun, CoinJoin), OTC desks, payment processors, NFT marketplaces, stablecoin blacklists and freezes, and cross-chain bridges as one service type (a later goal covers bridges in depth).\n\nFor each:\n1. Recognise it on chain: addresses or labels from cited sources, events, function selectors, patterns. Say how reliable each free label source is.\n2. Follow the funds through or past it, or say where the trail ends and what to state instead (an exchange deposit is an endpoint; the deposit address and its hot wallet are the evidence).\n3. The common mistakes: a router, relayer or hot wallet taken for the next hop, a swap counted as a transfer, a lookalike address followed.\n4. One worked example checked live: small ordinary public transactions, hashes cited. Name no person.\n\nThen the method: where to start, which branch to follow first when funds split, when dust can be dropped, how to log every step with hashes and UTC times, how to state the confidence of each link (proven by the chain, by a service's own data, or by a heuristic), and when to stop.\n\nLast, charting: which free tools draw a flow chart across addresses and chains and share it by a link that opens without a login (Arkham, Breadcrumbs, MetaSleuth and others), what each can and cannot show, and the conventions a reviewer expects: labelled entity and service nodes, amounts and tokens on edges, tx hashes, UTC times, the endpoint of each branch, confidence, a legend.\n\nDeliver one report: a quick-start procedure for a new trace; a section per pattern and service with a recognition table (chain, address or label source, event or selector, example hashes, date checked); the method; the charting section with a one-page checklist. Every address, label, event and URL is cited from the project's own docs, repository or a verified explorer page; test each lookup live; label every inference as one.",
+  "publisherVersion": "0.1.0+0f5f194e",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
