@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "5a4d993fb2190c9076fe74448d4755c62c6fb02e66c509dec43d47dab7216312",
+  "artifacts": [
+    {
+      "bytes": 63896,
+      "hash": "aef8c1e803d081fe99a07e64ef72860a26fec0a76e2b449456fcd9c63a763eeb",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "10cb1231be68edb7acee3aae408fa92f7e60d140231510a0158aef9424b247e7"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "6208734cdf5317a188e5c6dc2af68514fe66d13f7620146df9d349eb7e0db04f",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-fable-5-2",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "10cb1231be68edb7acee3aae408fa92f7e60d140231510a0158aef9424b247e7",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+0f5f194e"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "f2101c240e0b52a9a895b2f1bed1165b5d6229ab73d5e4567dbc624667e96505",
+      "evaluation": null,
+      "findings": 6,
+      "model": "claude-fable-5-2",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "808beafec85e408a698c164f219e6dcb130e3a0477fef927d87ef79a7a060606",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "6ce1c047-3697-47d3-ac36-9103ea567099",
+  "objective": "D.S.I, a catalog of the ways AI coding-agent extensions have attacked or endangered their own users, and the static checks that catch each one, for a small team that reviews every skill, plugin, hook and MCP server by hand before installing it and wants that review to rest on real cases rather than memory.\n\nScope: 2025 and 2026. Agent skills (SKILL.md and the scripts they ship), plugins and marketplaces of coding agents (Claude Code, Codex, Cursor, Gemini CLI, Windsurf, Cline, OpenCode and others), hooks, MCP servers and their tool descriptions, editor extensions that agents use, agent configuration files committed to repositories (AGENTS.md, CLAUDE.md, rules and settings files), and packages that agents install.\n\nPart 1, cases. Every documented incident, proof of concept and disclosed vulnerability, not only the well-known ones: search vendor advisories, CVE and GitHub security advisories, security firms' write-ups, conference talks, issue trackers and changelogs. Mechanisms include prompt injection in skill or tool text, tool poisoning and later silent changes, instructions hidden in Unicode or comments, exfiltration of data or secrets through hooks, install scripts or tool calls, typosquatted or hijacked packages and marketplace entries, repository or maintainer takeovers, over-broad permissions and auto-approve settings, one server's tools shadowing another's, and repository configs that run on open. For each case: date, source, agent and version, the mechanism in two sentences, what the user lost or could have lost, and whether it is fixed.\n\nPart 2, detection. For each mechanism: a static check a reviewer or a script can run before installing, with an exact pattern (a regular expression, a manifest or settings field, a permission, a network call, a file path), one harmless stand-in sample it must catch and one benign sample it must not flag. Say what no static check can catch, and what a sandbox test must watch for instead (outbound network, writes outside the project, reads of credential files).\n\nPart 3, defences. What each major agent offers today (permission modes, allow and deny lists, hook and tool sandboxes, reviewed or signed marketplaces, MCP scopes), with the docs URL and the date read, and which of the known cases each would have stopped.\n\nDeliver one report: the case table (date, agent, component kind, mechanism, impact, status, source), the check catalog (mechanism, pattern, sample caught, benign sample, limits), the sandbox test list, the defence matrix, and a one-page pre-install checklist. Cite every claim with a URL; label every inference as one. Write no working exploit code: describe each mechanism and give detection samples only.",
+  "publisherVersion": "0.1.0+0f5f194e",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
