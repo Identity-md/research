@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "c06b91b9daf14e4c52f5600f282b01d3a6247cab827f0b0ef9d9eeeed04fdab6",
+  "artifacts": [
+    {
+      "bytes": 63877,
+      "hash": "0f78aa7fd242e13f73b09dc602d99edc5cda892ead0407d58195442437a0c5b2",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "1f87c34f4d62049571d9ee67c1c4b91475a6e2c88262d9a4e037083f9ebd7f72"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "0eca5d6d7ad6ddb47e81e2e533a069b9ec3a436b27ba5c360a4dda3013256c32",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-fable-5-2",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "1f87c34f4d62049571d9ee67c1c4b91475a6e2c88262d9a4e037083f9ebd7f72",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+0f5f194e"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "5278e52f0f1704f6a6142f2efa12037c80c13e6e9a5927a995555492c03e7d72",
+      "evaluation": null,
+      "findings": 11,
+      "model": "claude-fable-5-2",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "53960b3c85a1e5b28d83b5d439f375775ac4cf9604088515498375bbf8cd6385",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "a013aa0b-d8d7-481e-92df-0c122f6e9b92",
+  "objective": "D.S.I, a field guide for tracing funds through cross-chain bridges, for an investigator who must follow one transfer from its source chain to where the money lands and show every link in a chart someone else can check. It extends the earlier D.S.I field guide to tracing crypto assets (https://github.com/Identity-md/research/blob/24fd230f909a436eff88e26cf08d3cbab66d2d48/jobs/25f1ab7b-7591-4eb3-837b-a27d3728c4e1/files/artifacts/goal/writeup/report.md): use its evidence key (C chain, S service data, H inference), its ledger and chart conventions and its Across case; do not repeat them.\n\nCover the other bridges and routes seen in 2025-2026: native rollup bridges (Arbitrum, OP Stack incl. Base, zkSync, Linea, Scroll, Polygon PoS), Circle CCTP, LayerZero (Stargate, OFT tokens incl. USDT0), Wormhole (Portal, Mayan), deBridge DLN, Relay, Synapse, Hop, Celer cBridge, Axelar and Squid, Chainlink CCIP, Hyperlane, Orbiter and similar maker bridges, THORChain, Maya and Chainflip (native BTC), Allbridge, Symbiosis, Meson, Rhino.fi, and the aggregators that route through them (LI.FI/Jumper, Socket/Bungee, Rango). Include legs to and from Solana, Tron and Bitcoin.\n\nFor each bridge:\n1. Recognise the deposit: contract or program addresses per chain from the project's own docs or deployment list, the event and the field that identifies the transfer (deposit id, nonce, GUID, message hash, order id, memo), and the selectors and event topics that give the bridge away in an unlabelled transaction.\n2. Find the matching release on the destination chain from the source tx hash alone: the public explorer page or API route, its exact URL pattern, and whether it needs a key.\n3. Read the release correctly: who sends it (relayer, solver, filler, vault), which is never the next hop; how refunds, partial fills, swaps on arrival and a recipient other than the depositor show up.\n4. One worked example checked live: a small ordinary public transfer, both tx hashes, linked by the documented field, with the lookup that proves it. Name no person.\n\nThen the cases no API answers: bridges without a public link (matching by amount net of the fee schedule and by a time window: which tolerances hold and how often a match is ambiguous), funds split across several bridges or hops, round trips, swaps before and after the bridge, and bridges reached through an aggregator. For each method say whether the link is C, S or H.\n\nLast, charting across a bridge: which free tools follow a bridge by themselves when importing a source transaction, for which bridges, and how to draw the bridge edge by hand when they do not.\n\nDeliver one report: a quick-start procedure for an unknown bridge transaction; a table per bridge (chains, addresses, event and link field, lookup URL, example hashes, date checked); the no-API methods; the charting notes. Cite every address, event and URL from the project's docs, repository or a verified explorer page; test each lookup route live; label every inference as one.",
+  "publisherVersion": "0.1.0+0f5f194e",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
