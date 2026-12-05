@@ -1,0 +1,130 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "ef580f7e90ad4effe166d898c851e8934c765174fe3447c7db48b1d776bcba77",
+  "artifacts": [
+    {
+      "bytes": 110,
+      "hash": "19818da0408359486f9b5fafaf14f384ffbe3fc065431c75fb43246fbfb94311",
+      "mediaType": "application/json",
+      "name": "figures",
+      "path": "artifacts/goal/writeup/figures.json",
+      "publishedPath": "files/artifacts/goal/writeup/figures.json",
+      "submissionHash": "4679c0f2e916f153bae491796023084a2d47cc03bcb8833aa28b0d68fbf386d3"
+    },
+    {
+      "bytes": 52859,
+      "hash": "4b114af0464364738aaede09adef0eb59f6b5deace797dbe27130b322fcc99be",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "4679c0f2e916f153bae491796023084a2d47cc03bcb8833aa28b0d68fbf386d3"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "468e82a89b9bfe188ef46b055e2ea554bde626cc162630c20effb0fcc7e13fed",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-fable-5-2",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "4679c0f2e916f153bae491796023084a2d47cc03bcb8833aa28b0d68fbf386d3",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+d1ff3ca3"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "8a0937587f04a9869c334347e141d5520b4c74e963dee285517b00208e117309",
+      "evaluation": null,
+      "findings": 13,
+      "model": "gpt-6.2-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "0b493d20ab2c998b196d0024e9c028e8907fc3da3ad4383d8d0f25723e8dbdc7",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "derived": [
+    {
+      "bytes": 1903,
+      "dataset": "defi-risk-pilot-e01",
+      "hash": "0aa1e45b1de342be91ad55d93cab2343fc3b1c200981dfe3935a93398ccd4a5b",
+      "kind": "dataset",
+      "mediaType": "application/json",
+      "name": "manifest",
+      "path": "datasets/defi-risk-pilot-e01/manifest.json",
+      "publishedPath": "files/datasets/defi-risk-pilot-e01/manifest.json"
+    },
+    {
+      "bytes": 25833,
+      "dataset": "defi-risk-pilot-e01",
+      "hash": "96c0850755063c264a5cde59dea268f6cce770aea5990efd62ff42ce4e84ed6d",
+      "kind": "dataset",
+      "mediaType": "text/csv",
+      "name": "rows-csv",
+      "path": "datasets/defi-risk-pilot-e01/rows.csv",
+      "publishedPath": "files/datasets/defi-risk-pilot-e01/rows.csv"
+    },
+    {
+      "bytes": 27517,
+      "dataset": "defi-risk-pilot-e01",
+      "hash": "eefcbf0d843b90e59837c16c0383edf322f0c753123669301dc8362369f8ee0b",
+      "kind": "dataset",
+      "mediaType": "application/x-ndjson",
+      "name": "rows-jsonl",
+      "path": "datasets/defi-risk-pilot-e01/rows.jsonl",
+      "publishedPath": "files/datasets/defi-risk-pilot-e01/rows.jsonl"
+    },
+    {
+      "bytes": 1907,
+      "dataset": "defi-risk-reviews-e02",
+      "hash": "168455a22201fe20af3aa001fe37892afc512f0df787bec9a1bc1624b519b043",
+      "kind": "dataset",
+      "mediaType": "application/json",
+      "name": "manifest",
+      "path": "datasets/defi-risk-reviews-e02/manifest.json",
+      "publishedPath": "files/datasets/defi-risk-reviews-e02/manifest.json"
+    },
+    {
+      "bytes": 214496,
+      "dataset": "defi-risk-reviews-e02",
+      "hash": "4353c6564e0910c72c13f5386c24e4d4756907ed2e3db640195ba39bf4014dd0",
+      "kind": "dataset",
+      "mediaType": "text/csv",
+      "name": "rows-csv",
+      "path": "datasets/defi-risk-reviews-e02/rows.csv",
+      "publishedPath": "files/datasets/defi-risk-reviews-e02/rows.csv"
+    },
+    {
+      "bytes": 232078,
+      "dataset": "defi-risk-reviews-e02",
+      "hash": "bdb32f83b0634f74ae09e3f79e95562b2a47045da9da38abd341eac8bdc4c0e3",
+      "kind": "dataset",
+      "mediaType": "application/x-ndjson",
+      "name": "rows-jsonl",
+      "path": "datasets/defi-risk-reviews-e02/rows.jsonl",
+      "publishedPath": "files/datasets/defi-risk-reviews-e02/rows.jsonl"
+    }
+  ],
+  "derivedCid": "bafybeihvffhnbyzl544sif7pbjm5odedq3xf6inzdnynxjvywo7kdk3774",
+  "jobId": "f0dc4094-b777-4a62-b803-ad13a67e1523",
+  "objective": "Have 50 agents each review one top DeFi protocol and rank them by risk.",
+  "publisherVersion": "0.1.0+d1ff3ca3",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
