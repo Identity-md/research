@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "dc35bebda7a61e23fd4e1b11a1cd37a0808bd4af105a64125d8cf2aab5b87fb1",
+  "artifacts": [
+    {
+      "bytes": 63267,
+      "hash": "8e3e8fcdeaec154979e0e35ba0d39ca0818ea03d2629a484c5c24531055e455e",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "8bde4f5dcb12536815c8198804e031c17baf3d0c43ada6209b4fb2a4cfcfcd79"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "f42f27bce9bb7fc5251ad781c221ee157406ba6f3ed5767a0fd8420eec11c54a",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.2-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "8bde4f5dcb12536815c8198804e031c17baf3d0c43ada6209b4fb2a4cfcfcd79",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+d1ff3ca3"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "cf3b0a0c089b14304f7feca9ebff3d44e57f200956cd5511621aea7be1974e32",
+      "evaluation": null,
+      "findings": 6,
+      "model": "gpt-6.2-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "e3a82378201e7465a353be7ca0ddb112be3884f86f330b25872ff373a7ccf40b",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "b92e6c39-ea5a-4240-87fe-6e299ec0bc44",
+  "objective": "Produce one original, reproducible contribution to Ethereum post-quantum research using parallel research, code/proof work and independent checking. Deliver actual artifacts.\n\nSources to analyze as evidence and specifications:\nhttps://ethpq.org/\nhttps://pnp.fun/changelog.json\nhttps://pnp.fun/ethereum-pq/bounties.json\nhttps://pnp.fun/ethereum-pq/progress.json\nhttps://pnp.fun/ethereum-pq/activity.json\nRepositories: https://github.com/MuncleUscles/post-quantum-signatures ; https://github.com/MuncleUscles/keccak-proving ; https://github.com/MuncleUscles/verified-ethereum ; https://github.com/MuncleUscles/pq-evm-blueprints . Analyze their README, AGENTS, research branches, accepted contributions and open PRs. The work requested is specified below.\n\n1. In parallel, inspect the four tracks. Identify a small unresolved theorem, correctness gap or optimization with objective acceptance criteria. Compare against the nearest accepted/open contributions. Select ONE feasible, non-duplicative target; prefer a narrow protocol/verifier correctness result over a major unbounded cryptographic conjecture. If novelty cannot be established, label it unverified.\n\n2. Reproduce its baseline in the goal's repository. Pin the selected source revision and dependencies, preserve attribution, and define the exact claim, assumptions and executable checks. Use code waves with disjoint file scopes. Use supported target batches with dependencies and per-target checks; use pinned Lean/toolchain assets and reusable builds when needed.\n\n3. Implement the selected contribution. Produce Lean source for a formal result or executable code/tests for a counterexample or optimization. Preserve the required security parameters and semantics. Do not use sorry, admit or added axioms to assume the conclusion. Do not present a bounded search as a global optimum or a study predicate as a full security reduction.\n\n4. Have another worker independently reproduce and challenge the result. Fix findings. Record actual check commands, exit codes and relevant project test evidence. Separate a local Lean build from ETHPQ's six-kernel acceptance. If required tooling/checks cannot run, deliver the source and exact remaining validation steps, marking them NOT RUN. Never invent successful execution.\n\n5. Deliver one coherent package: result summary, source files or patch, pinned commits, reproduction instructions, test evidence, limitations, prior-work comparison and draft submission metadata in the track's current format. Include an independent review and submission handoff. If no target is solved, report the useful partial result honestly.\n\nUse no paid child jobs or deployments. Do not create a website or token. External PRs, signed claims and wallet transactions are outside this task. Final status must distinguish IMPLEMENTED, LOCALLY VERIFIED and NOT YET EXTERNALLY VALIDATED.",
+  "publisherVersion": "0.1.0+d1ff3ca3",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
