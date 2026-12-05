@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "f1f35cc73ccb43be777e1fd06ea4b35876285f7b2f798c5c090a3929ca5f4af8",
+  "artifacts": [
+    {
+      "bytes": 63462,
+      "hash": "a2d22f65caf1c31e522b0873ea8beaa59892072758e8bf8049d48c2af0de5124",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "5d2ec81268e7c78b20395ab7025be0bd1faa41e24aba1a82e077a756ef209a64"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "4ba44f3d5ab7b010895a775f74901bfc7f9cae8f3ed681e13f9731833d860428",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.2-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "5d2ec81268e7c78b20395ab7025be0bd1faa41e24aba1a82e077a756ef209a64",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+0f5f194e"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "97c4e9eb9244090fb7bc268caa088f0cc3d6834c065c8cf81f1c9f2a9b649c10",
+      "evaluation": null,
+      "findings": 3,
+      "model": "gpt-6.2-sol",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "7a090381debfbc65fa9d01fc466ea3c4eafb75c034fc1d414570781210cb8ef4",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "d6e3aaf9-b4e8-49c1-9722-aa74c6e1a8a2",
+  "objective": "D.S.I, a measured guide to reading onchain data without paid API keys, for a small team that runs read-only dashboards, watchers and tracing scripts on Ethereum, Base, Arbitrum, Optimism, Robinhood Chain (chain id 4663) and Sepolia, and must know which free source answers which question, how hard it can be used, and when to move to an indexer.\n\nPart 1, public endpoints. Per chain: the public JSON-RPC endpoints named by the chain's own docs and by ChainList, the explorer APIs (Etherscan's free tier, Blockscout, Routescan where present), Sourcify, and the free data APIs dashboards lean on (DexScreener, DefiLlama, GeckoTerminal, the Safe transaction service). For each endpoint:\n1. Published limits, with the source: requests per second and per day, batch size, eth_getLogs block-range and result caps, response size.\n2. Measured today, one small spaced probe per claim (no load tests): eth_getLogs over 10,000 and 100,000 blocks on a busy contract, a 50-call batch, a state read 1,000,000 blocks back, debug_traceTransaction and trace_*. Give the exact request, the UTC time and the answer or error text.\n3. CORS for a static browser page, archive depth, trace support, operator, known outages in 2025-2026.\nThen name the cheapest reliable combination per chain for: current state (Multicall3), events of the last 24 hours, the full event history of one contract, token prices, verified source.\n\nPart 2, indexers. Compare what a team can run free or on one small VPS (2 vCPU, 4 GB RAM): Ponder, rindexer, Envio HyperIndex and HyperSync, the Subsquid SDK, Goldsky's free tier, The Graph (Studio for testing, metered network queries), and any other current option. For each: chains supported (state Robinhood Chain 4663 explicitly), whether a backfill needs a paid RPC and how many requests one contract with 500,000 events takes, storage, reorg handling, how it feeds a static site (a JSON file, GraphQL, SQL), licence, upkeep. One timed worked example per serious candidate on a public contract with a long event history, with its config.\n\nPart 3, decisions. When a log scan at request time is acceptable, when a daily backfill into a JSON file is enough, when an indexer is required; the failure modes seen in Part 1 (silently truncated results, 429s, more than 1,000 logs per page, stale explorer heads) and how a script detects each one.\n\nDeliver one report: a per-chain endpoint table (endpoint, operator, limits published and measured, CORS, archive, trace, date checked), the indexer comparison with the worked examples, the decision table, and a one-page checklist for a new read-only tool. Cite every limit from the provider's own docs or a measured probe; label every inference as one.",
+  "publisherVersion": "0.1.0+0f5f194e",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
