@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "a9ae5d2dcd3835a83d9c11443964e2e8c5d48d45c1349ad97df509b380e33e9c",
+  "artifacts": [
+    {
+      "bytes": 63431,
+      "hash": "2c237562fe5876d03d6c511c2d359fcd80fff372249066b05da826cd04314fee",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "3f08364e8cb25b5d351251d368f39a9a35b9a4bc9da038d81c08dc06b9865b57"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "3f6a9bdd601cb99f6ed43e548c54969af8f5a70edeae432aa541d955a4078cdf",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "3f08364e8cb25b5d351251d368f39a9a35b9a4bc9da038d81c08dc06b9865b57",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+0f5f194e"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "1091c186c92b376fe8e7c9664a19eb0e7999a991559d29e48d84742811d7788c",
+      "evaluation": null,
+      "findings": 1,
+      "model": "gpt-6-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "47740b18b544b47613997e5f23953fb7084bc8fcf2876b6578a39d1739104848",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "ae992889-0ce7-4b97-a2b9-e3901b1cb989",
+  "objective": "Independently audit https://quantumrace.net/ and its published claims about Bitcoin, Ethereum, Solana, BNB Chain and Hyperliquid.\n\nCheck cards, field notes, algorithms, proposals, milestones, timelines, Briefing items and sources. Open current primary sources and look for later corrections. The website and previous audits are not evidence.\n\nDistinguish research, proposals, testnets and mainnet activation; accounts, consensus and data availability; announced targets and approved dates; official positions and personal opinions.\n\nPrioritize Ethereum’s end-2027 target versus earlier 2028/2029 dates and Ethlabs PQAI27; Bitcoin BIP360/BIP361 and freeze/rescue claims; Solana’s 2027 targets; BNB’s testnet window; Hyperliquid’s Q1 2027 proposal.\n\nCheck X attribution, duplicates, chronology, classifications, Briefing accuracy and UTC timestamps. Check anonymous access, HTTPS, www redirects, links, filters and mobile usability.\n\nDo not modify anything, bypass access controls, trigger refresh/write endpoints, spend API credits or schedule tasks.\n\nReport in English: claim, primary source URL/date, verdict, reasoning, severity and proposed correction. Include audit time in UTC, prioritized findings and verification limits. Never mark unperformed checks as passed.",
+  "publisherVersion": "0.1.0+0f5f194e",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
