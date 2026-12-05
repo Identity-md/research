@@ -1,0 +1,31 @@
+_item,network_key,rank,name,network_kind,tvl_usd,observed_at_utc,ranking_url,official_url,identity_evidence_url
+top-thirty,anubis,19,Anubis,unknown,419276813.81,2026-12-04T22:46:45.230Z,https://defillama.com/chains,,https://defillama.com/chains
+top-thirty,arbitrum,9,Arbitrum,rollup,1720782959.46,2026-12-04T22:46:45.230Z,https://defillama.com/chains,https://arbitrum.io,https://arbitrum.io
+top-thirty,arc,14,Arc,unknown,738025638.24,2026-12-04T22:46:45.230Z,https://defillama.com/chains,,https://defillama.com/chains
+top-thirty,avalanche,13,Avalanche,chain,959485967.93,2026-12-04T22:46:45.230Z,https://defillama.com/chains,https://www.avax.network,https://www.avax.network
+top-thirty,base,4,Base,rollup,6178606788.18,2026-12-04T22:46:45.230Z,https://defillama.com/chains,https://base.org,https://base.org
+top-thirty,binance,5,Binance,chain,5185794385.94,2026-12-04T22:46:45.230Z,https://defillama.com/chains,https://www.binance.com/en/bnb,https://www.binance.com/en/bnb
+top-thirty,bitcoin,7,Bitcoin,chain,2326054254.18,2026-12-04T22:46:45.230Z,https://defillama.com/chains,https://bitcoin.org,https://bitcoin.org
+top-thirty,bittensor,23,Bittensor,chain,302253235.22,2026-12-04T22:46:45.230Z,https://defillama.com/chains,https://www.bittensor.com,https://www.bittensor.com
+top-thirty,ethereum,1,Ethereum,chain,72440419702.66,2026-12-04T22:46:45.230Z,https://defillama.com/chains,https://ethereum.org,https://ethereum.org
+top-thirty,flare,25,Flare,chain,215181894.13,2026-12-04T22:46:45.230Z,https://defillama.com/chains,https://flare.network,https://flare.network
+top-thirty,hyperliquid-l1,6,Hyperliquid L1,chain,3138491378.46,2026-12-04T22:46:45.230Z,https://defillama.com/chains,https://hyperliquid.com,https://hyperliquid.com
+top-thirty,ink,8,Ink,rollup,1829019406.33,2026-12-04T22:46:45.230Z,https://defillama.com/chains,https://inkonchain.com,https://inkonchain.com
+top-thirty,mantle,29,Mantle,rollup,177511506.74,2026-12-04T22:46:45.230Z,https://defillama.com/chains,https://www.mantle.xyz,https://www.mantle.xyz
+top-thirty,monad,11,Monad,chain,1287685378.28,2026-12-04T22:46:45.230Z,https://defillama.com/chains,https://monad.xyz,https://monad.xyz
+top-thirty,near,22,Near,chain,316013743.64,2026-12-04T22:46:45.230Z,https://defillama.com/chains,https://near.org,https://near.org
+top-thirty,optimism,12,Optimism,rollup,1027356352.73,2026-12-04T22:46:45.230Z,https://defillama.com/chains,https://optimism.io,https://optimism.io
+top-thirty,pharos,26,Pharos,chain,189984664.49,2026-12-04T22:46:45.230Z,https://defillama.com/chains,https://pharosnetwork.com,https://defillama.com/chains
+top-thirty,plasma,16,Plasma,unknown,489872873.54,2026-12-04T22:46:45.230Z,https://defillama.com/chains,,https://defillama.com/chains
+top-thirty,polygon,15,Polygon,chain,578126631.82,2026-12-04T22:46:45.230Z,https://defillama.com/chains,https://polygon.technology,https://polygon.technology
+top-thirty,provenance,27,Provenance,chain,186455951.09,2026-12-04T22:46:45.230Z,https://defillama.com/chains,https://www.pb.io,https://www.pb.io
+top-thirty,ripple,24,Ripple,chain,226731164.08,2026-12-04T22:46:45.230Z,https://defillama.com/chains,https://xrpl.org,https://xrpl.org
+top-thirty,robinhood-chain,10,Robinhood Chain,rollup,1562603477.64,2026-12-04T22:46:45.230Z,https://defillama.com/chains,https://www.robinhood.com/crypto,https://www.robinhood.com/crypto
+top-thirty,solana,2,Solana,chain,8964707034.32,2026-12-04T22:46:45.230Z,https://defillama.com/chains,https://solana.com,https://solana.com
+top-thirty,stable,21,Stable,unknown,319364073.11,2026-12-04T22:46:45.230Z,https://defillama.com/chains,,https://defillama.com/chains
+top-thirty,stellar,20,Stellar,chain,405847543.86,2026-12-04T22:46:45.230Z,https://defillama.com/chains,https://stellar.org,https://stellar.org
+top-thirty,sui,18,Sui,chain,444741727.23,2026-12-04T22:46:45.230Z,https://defillama.com/chains,https://sui.io,https://sui.io
+top-thirty,ton,28,TON,chain,178881342.16,2026-12-04T22:46:45.230Z,https://defillama.com/chains,https://ton.org,https://ton.org
+top-thirty,tron,3,Tron,chain,6631570188.88,2026-12-04T22:46:45.230Z,https://defillama.com/chains,https://tron.network,https://tron.network
+top-thirty,x-layer,17,X Layer,chain,468630603.27,2026-12-04T22:46:45.230Z,https://defillama.com/chains,https://www.xlayer.tech,https://www.xlayer.tech
+top-thirty,xdai,30,xDai,chain,123567277.59,2026-12-04T22:46:45.230Z,https://defillama.com/chains,https://gnosischain.com,https://gnosischain.com

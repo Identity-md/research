@@ -1,0 +1,100 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "a96a5c816e6c4590d801ca5f9d11072778f555f73ec33978f314b0aa35f178c0",
+  "artifacts": [
+    {
+      "bytes": 62,
+      "hash": "c067b22979564363bcf061a982290578ed54ef5556134beeffeeac3d8013b9fb",
+      "mediaType": "application/json",
+      "name": "figures",
+      "path": "artifacts/goal/writeup/figures.json",
+      "publishedPath": "files/artifacts/goal/writeup/figures.json",
+      "submissionHash": "2cb2dcb884b352daa498c5e7c858b0e953cc2f4d4ef33f91f9d573658c6f4953"
+    },
+    {
+      "bytes": 63817,
+      "hash": "5e0317f520b1ca7604e4e6a3d4c942778b0e50c17989130735802df2d8db1b03",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "2cb2dcb884b352daa498c5e7c858b0e953cc2f4d4ef33f91f9d573658c6f4953"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "98b4506bef931d13cb913bf855d8360596e9aceab2a590f8f5b165a483e76a95",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-fable-5-2",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "2cb2dcb884b352daa498c5e7c858b0e953cc2f4d4ef33f91f9d573658c6f4953",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+0f5f194e"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "3f02755d8661ddf1a9c28d968bb7280c29744d8553d96508058186ff21ac00b3",
+      "evaluation": null,
+      "findings": 3,
+      "model": "gpt-6-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "a2bdf9ef5bc941f10020fc2f365877d7e0b5597047dcd1b321a21909a9a4ebe4",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "derived": [
+    {
+      "bytes": 1064,
+      "dataset": "dsi-e01-chain-roster",
+      "hash": "bd0ca568cc448cbe8f6995283391cbc16a8c41685622b4c700be0983a5b197d3",
+      "kind": "dataset",
+      "mediaType": "application/json",
+      "name": "manifest",
+      "path": "datasets/dsi-e01-chain-roster/manifest.json",
+      "publishedPath": "files/datasets/dsi-e01-chain-roster/manifest.json"
+    },
+    {
+      "bytes": 4449,
+      "dataset": "dsi-e01-chain-roster",
+      "hash": "76e7ed0d2abb7fa773277fb9b8c6f73f9b0a147027b7bf69a8a80e028abb99a5",
+      "kind": "dataset",
+      "mediaType": "text/csv",
+      "name": "rows-csv",
+      "path": "datasets/dsi-e01-chain-roster/rows.csv",
+      "publishedPath": "files/datasets/dsi-e01-chain-roster/rows.csv"
+    },
+    {
+      "bytes": 8965,
+      "dataset": "dsi-e01-chain-roster",
+      "hash": "9ccba698ebdc48ea0b7baf15546be8451ac3a0eebc06c8e8d7486ece5392d0c0",
+      "kind": "dataset",
+      "mediaType": "application/x-ndjson",
+      "name": "rows-jsonl",
+      "path": "datasets/dsi-e01-chain-roster/rows.jsonl",
+      "publishedPath": "files/datasets/dsi-e01-chain-roster/rows.jsonl"
+    }
+  ],
+  "derivedCid": "bafybeihr3apmhj4qcuvmunnzz4w2t2jogn6ywn64cnrlrgj76wljpqi6ne",
+  "jobId": "906d86a8-683e-435f-a4d7-8f255bd7ce51",
+  "objective": "D.S.I, a machine-readable map of where hackathons and coding contests are announced, for a small team that wants a calendar of open contests built automatically every day without depending on social media posts, and that must not miss hosts nobody on the team has heard of.\n\nScope: hackathons and buildathons (online and in person), smart-contract audit contests, bug-bounty competitions, CTFs, AI and agent challenges, and grant rounds run as competitions; web3, AI and general software.\n\nPart 1, known sources. Start from, but do not stop at: ETHGlobal, Devfolio, DoraHacks, Devpost, Encode Club, Gitcoin, Colosseum, Code4rena, Sherlock, Cantina, CodeHawks, Immunefi, HackenProof, CTFtime, Kaggle, lablab.ai, MLH, Luma.\n\nPart 2, discovery. At least half of the work goes to hosts that are not on that list. Find them through (a) every aggregator and calendar that lists contests from many hosts; (b) the builder, grant and event pages of the 30 largest chains and rollups, of AI labs and of developer-tool companies; (c) snowballing: for each contest found, check its sponsors, co-hosts and the judges' organisations for contests of their own; (d) contest announcements of the last 90 days on public pages, posts and newsletters. A new host counts when it ran or announced at least one contest in the last 12 months; give the URL that proves it. In the last round, measure coverage: take every contest announced in the last 30 days that at least two independent aggregators list, and report what share the final source set would have caught and which hosts it missed.\n\nPart 3, per source:\n1. How a machine reads it: public API (endpoint, auth, rate limit), RSS or Atom, iCal, JSON embedded in the page, sitemap, newsletter only, or nothing; its terms on automated access, quoted.\n2. One live request, with the exact request, the UTC time and what came back.\n3. The fields it gives: title, host, kind, start, submission deadline with time zone, judging date, prize pool and currency, online or location, eligibility (countries, age, KYC, team size), chain or ecosystem, and its rules on AI tools, agents and outside services.\n4. Volume (contests per year, contests open today) and its overlap with other sources.\n\nDeliver one report: the source table (source, kind, number of hosts, access method, live check, fields, terms, date checked), the new hosts with proof, the coverage figure with the contests it missed, the smallest set of sources that covers at least 90 % of what was found, and a snapshot of the contests open on the day of the report with their deadlines in UTC. Cite every claim with a URL; label every inference as one.",
+  "publisherVersion": "0.1.0+0f5f194e",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
