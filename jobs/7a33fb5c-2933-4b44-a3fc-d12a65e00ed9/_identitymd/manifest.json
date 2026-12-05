@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "3544b27800ed05f83c89f4e5fbe1e9a996f4e00865be15eae92d844f07696f20",
+  "artifacts": [
+    {
+      "bytes": 63321,
+      "hash": "55f2f711ceec4e1fef252b93a8c39a562415ddfd697e0e5715d30587fce363d6",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "b59e9af598294020c7f060f964f41e6b4e70769bd35bcf7d47e1a99d8c8c05ce"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "468e82a89b9bfe188ef46b055e2ea554bde626cc162630c20effb0fcc7e13fed",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-fable-5-2",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "b59e9af598294020c7f060f964f41e6b4e70769bd35bcf7d47e1a99d8c8c05ce",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+0f5f194e"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "2b4e97bb63195f54628ff1d91d9f0b5b38be52d7f2f7d53d69e0cd3a46e36bbf",
+      "evaluation": null,
+      "findings": 5,
+      "model": "gpt-6.2-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "060a7ad2a37151381a96410f595d741a678a4c61408173af7063c956e447335b",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "7a33fb5c-2933-4b44-a3fc-d12a65e00ed9",
+  "objective": "GOAL: Produce a verified, reproducible parameter search for ethpq.org Track 1 (post-quantum-signatures, Challenge III-C). Report only: do NOT submit, do NOT open PRs, do NOT create wallets.\n\nRead: https://raw.githubusercontent.com/MuncleUscles/post-quantum-signatures/main/README.md , .../AGENTS.md (same repo), https://pnp.fun/ethereum-pq/progress.json . Model: github.com/nconsigny/EVM-SPHINCs-Parameters @00d42449 (costs.sage, security.sage), ethresear.ch/t/25165.\n\nTarget: a SPHINCS- set (FORS+C, WOTS+C or PORS+FP, any d>=1, d|h) inside the box (signing_hashes <= 10,000,000; verifier_hashes <= 450; study's 128-bit predicate) that beats the ledger:\n- q_s=2^16: < 2,920 bytes, or EIP-7623 gas < 148,750\n- q_s=2^20: < 3,096 bytes, or gas < 160,228\nGas = max(16*B + round(36117.58 + 194.204*H), 40*B).\n\nThe goal is COMPLETE when all of this is delivered:\n1) A script that reproduces the existing records 2,920 B (PORS+FP, 2^16) and 3,204 B (FORS+C, 2^16) exactly. Without this, nothing else counts.\n2) An exhaustive or clearly bounded search with the script, search space stated.\n3) Verdict: \"NEW RECORD\" with the full 5-tuple (sig_bytes, verifier_hashes, gas, signing_hashes, q_s) and parameters, OR \"NO IMPROVEMENT\" with the closest set found. Both outcomes are success; a record not reproducible by the script is a failure.\n4) The script source.\n5) If a record: a draft Lean 4 theorem stating the arithmetic witness.\nEvery number must come from the script. No estimates.",
+  "publisherVersion": "0.1.0+0f5f194e",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
