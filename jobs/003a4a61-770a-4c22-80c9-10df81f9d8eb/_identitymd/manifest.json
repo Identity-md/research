@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "1bcfc484daa5e805b01f89ea1bd563d79acccd0274c8c51010d24c02b4dac16d",
+  "artifacts": [
+    {
+      "bytes": 198575,
+      "hash": "4f83850d8b9186d37471e8628c8b519a9267546f7df0c44591e179909a9f1407",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "823778f3c15677ddb1a3dcfbd4d9121c41be75b0adc350cb7482f907b5df7558"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "72f4924b4ed4a148b59f9821e2682543f4ed104ceb0f3f6c785972634547833e",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-opus-5-5",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "823778f3c15677ddb1a3dcfbd4d9121c41be75b0adc350cb7482f907b5df7558",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+d2ffebf1"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "f47f953f8e35921edd8ad15f032f1bad0d020522e57a1e043a63fdcd8639f678",
+      "evaluation": null,
+      "findings": 4,
+      "model": "claude-fable-5-2",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "5aa9f2d9629f8c9bc4fc4465f9f5ce0be5723df57e0f3174695c87eb20cb8f10",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "003a4a61-770a-4c22-80c9-10df81f9d8eb",
+  "objective": "Verify that imdUSD v2 day 1 keeps its stated properties: no route loses, locks or mis-mints money. imdUSD is a CDP stablecoin on Ethereum, Robinhood Chain (4663) and Base: a hub of capped minters (core Ledgers, stable module, IMD house, fixed loans, Morpho lender for 4663 stocks) and an own LayerZero bridge. Code: https://github.com/imdusd/imdusd-v2-audit at commit 619ffff1b095732d5cb81692b61b02e5eeea7ae8 (public; README 'Goal-audit fixes', 'Known issues after the goal audit'). Goal 1 (job 92cb2435-fd3a-425b-a14f-87b2d077932f) audited ff1c192; this goal audits what changed since (git diff ff1c192 619ffff) and where mechanisms meet. Each mechanism has three items, one per lens; cross items take two mechanisms and their shared state.\n\nMethod: git clone the repository into .cache/audit in your workspace and check out the commit (.cache is never submitted; write nothing outside artifacts/goal/). Your sheet, audit/goal2/<sheet>.md at the commit, is audited material: FILES, WRITERS AND READERS, EXISTING TESTS, PROPERTIES (P<n>), CLAIMS TO CHECK (C<n>, falsifiable), KNOWN, PROOF STANDARD. Follow every caller to where money moves. Orderings: several transactions per block, consecutive blocks, hour, UTC-day and window edges, a matured proposal applied by any account before any act, the deployer before seal. A known issue with a worse consequence than written is a finding. [fork]/[data] claims: say RAN (block, RPC) or NOT RUN.\n\nThreat model: actors and what each controls. Any account (order, gas limit, call depth, donations, full repays, applying any matured proposal), block builders and the 4663 sequencer, keepers, LayerZero DVNs (any verified payload), Chainlink feeds (spike, stall, phase change, death), token issuers (pause, blocklist, freeze, multiplier), a pool mover with no key, the swarm attester key (any signed value within each leaf's per-epoch cap: ACCEPTED), the stocks operator hot key, the Morpho allocator, a spoke that misbehaves, the deployer until seal. The 2-of-3 Safe is ACCEPTED within its rules. Properties must hold against any coalition of these.\n\nNot findings: README known issues the sheet names, as written (quote the line; one written for code that changed covers nothing); test/ and mocks; a PLACEHOLDER's size unless a property fails at a value governance may set.\n\nA finding needs a failing Foundry test you ran: paste source and result. Output JSON: {\"item\",\"lens\",\"commit\",\"toolchain\":{\"forge\",\"solar\",\"pinned\",\"verified\"},\"verdict\":\"findings|holds\",\"findings\":[{\"id\",\"severity\":\"high|medium|low|info\",\"title\",\"property\",\"claim\",\"files\":[\"path:line\"],\"sequence\",\"expected\",\"actual\",\"reachableAtDeploy\",\"fix\",\"test\":{\"source\",\"ran\",\"result\"}}],\"claims\":[{\"id\",\"result\":\"refuted|holds|not-checked\",\"evidence\"}],\"holds\":[{\"property\",\"test\",\"runs\",\"reach\",\"orderings\"}],\"notRun\":[]}. Earlier findings: GET https://api.imd.fun/jobs/<id>/submissions.",
+  "publisherVersion": "0.1.0+d1ff3ca3",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
