@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "d900032e7791221281d6604223713e127b114e5f2f905ce6d1031a3f21d4e998",
+  "artifacts": [
+    {
+      "bytes": 63483,
+      "hash": "e3944457286705dd46453a2240a1fdfcb85d38ad4706db0a52312badf73ff7a8",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "362555c834bf65bd02fe58f4cf9961b301bf056c87fc08b36006d565f95453dc"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "98b4506bef931d13cb913bf855d8360596e9aceab2a590f8f5b165a483e76a95",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-fable-5-2",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "362555c834bf65bd02fe58f4cf9961b301bf056c87fc08b36006d565f95453dc",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+0f5f194e"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "484ad28edc4bdd21e838e62af2f71765f1e268c2882be2fe618efcfb2fc27f58",
+      "evaluation": null,
+      "findings": 16,
+      "model": "claude-fable-5-2",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "09b5a0555a11c0219451e48a4b0c08e7103fbdfc99bd73bf5cab7d98f0810291",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "e0f973ad-c194-44df-9b08-1cac3be5f5c7",
+  "objective": "D.S.I, a field guide for checking a freshly launched token before buying it, for a buyer or a watcher script that must decide within minutes of trading opening whether the token can be sold again, who can change it, and whether its liquidity can be pulled.\n\nCover ERC-20 tokens on Uniswap v2, v3 and v4 pools and on Aerodrome, on Ethereum and Base, as launched in 2025-2026 (launchpads, factory launches, hand-deployed contracts). For each trap:\n1. What it is and how it blocks or skims a sale: sell-only reverts, a transfer tax raised after launch, blocklists and pause switches, max-transaction or max-wallet limits, trading-enabled flags, owner mint or balance edits, upgradeable proxies with an EOA admin, owner powers left behind a renounced-looking owner; and on Uniswap v4 a hook whose beforeSwap reverts or charges only on sells, a return-delta skim, a dynamic fee the hook can raise to 100 %, a hook owner who can change these, liquidity a hook can remove.\n2. How to detect it before buying: the exact read calls, storage slots (EIP-1967 implementation and admin), events, selector or bytecode patterns, and the simulation that proves it: a buy then a sell in one eth_call with state overrides, compared with the quoted output. Say what a simulation cannot see (time-delayed switches, owner actions after the buy).\n3. One live example on a public Ethereum or Base contract, checked today, addresses and hashes cited from a verified explorer page. Name no person.\n\nThen liquidity: how to tell whether it is locked, burned or free on v2 (LP token holders), v3 and v4 (position NFT owners), which lock and vesting contracts are in use on Ethereum and Base, with addresses from their own docs, and how to read each lock's unlock time and owner.\n\nThen the method: an ordered checklist a script can run within a minute of trading opening (verified source against bytecode, owner and admin, the buy-sell simulation, liquidity state, holder concentration), each step with its free data source and the result that means stop.\n\nLast, tools: which honeypot and token-risk checkers exist (open source or with a free API), how each decides, which traps above each misses, tested on the examples.\n\nDeliver one report: a trap table (trap, chains, detection call or simulation, false positives, example address, date checked), the liquidity section with lock contract addresses, the one-minute checklist, the tools comparison, and test vectors: per trap one address and the expected verdict, so a script can be tested against them. Cite every address from the protocol's own docs or a verified explorer page; test every lookup live; label every inference as one.",
+  "publisherVersion": "0.1.0+0f5f194e",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
