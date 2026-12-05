@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "3d0e9a5a5295a49c780152a15530b3cbf01154a740f2dcdaf02bc0d14d72bd3b",
+  "artifacts": [
+    {
+      "bytes": 23726,
+      "hash": "4c58e457889dc15930ef7df829cb973c2a1fa1e6b6d4f0d675c9383b5233de03",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "ee651925b304a36a729a9cac6d4a7443f97a969d43209000f7771cc68a6cb9b2"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "a11a2548561202060d91f2958eb777cf289a47192203ea2c941beffa898f0242",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.2-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "ee651925b304a36a729a9cac6d4a7443f97a969d43209000f7771cc68a6cb9b2",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+d2ffebf1"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "29ea8835baa3dfe123fd5a001f4e9b467fad3076df4065b528a6bc1ad94dca33",
+      "evaluation": null,
+      "findings": 1,
+      "model": "gpt-6-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "84424740186ca91645d50e72c874ff0b0f285dcccd01b6b20fed0e7fb128c474",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "9a26a795-0f30-4649-bd66-ab0f7e7c8c63",
+  "objective": "IMD PICKS — SPORTS PREDICTION IMPROVEMENT RESEARCH\n\nExisting website: https://imdpicks.com\nResearch only. Deliver findings and a practical test plan. Do not modify/deploy the website or launch additional paid jobs.\n\nGOAL\nFind practical improvements to IMD PICKS forecasts for clients while keeping delivery fast and reliable. Cover NHL, UFC/MMA, soccer including MLS, NFL, tennis and all other supported sports. Do not promise a win rate or guaranteed profits.\n\nRESEARCH\n1. Identify useful inputs and common errors for each sport: opponent-adjusted form, injuries, confirmed/expected lineups, NHL goalies, rest/travel, conditions, tennis surface and MMA style matchups. Prioritize information available before the prediction deadline. Cite reliable primary sources.\n\n2. Compare widely available, sport-appropriate markets: winners, spreads/handicaps, totals, team totals and supported player/round/set markets. Do not default to moneyline or force alternatives. Exclude impractical markets such as NHL both-teams-to-score. Explain how to choose a primary forecast and up to two supported alternatives, separating likelihood, confidence, risk and value at verified odds.\n\n3. Design a compact customer workflow: sport/data research, market comparison and a final skeptical review, sharing evidence and avoiding duplicate work. Treat this as a proposal to test; agent agreement alone is not proof of accuracy. Keep one clear primary forecast per analyzable event, including when betting value is uncertain. Explain probability estimates; never invent supporting data or odds.\n\n4. Design learning from settled results: save every forecast before the event with market, probability, odds/time, sources and method version; settle wins, losses, pushes and cancellations consistently. Separate prediction mistakes from report/parsing errors. Evaluate by sport and market using hit rate, probability quality/calibration and returns at recorded odds.\n\n5. Compare changes against the current method and a bookmaker-probability baseline adjusted for margin. Use original timestamped forecasts and archived pre-event inputs for historical evaluation; disclose possible LLM knowledge of past results. Use chronological held-out tests and prospective comparisons on the same events and deadlines. Report sample size, uncertainty, coverage and runtime. Use only available, authorized records. If valid data are missing, label validation NOT RUN and provide a prospective test plan; never invent a backtest or improvement.\n\nDELIVER\n- Five prioritized changes: expected benefit, evidence, effort and delivery-time impact.\n- A simple evaluation and gradual rollout plan.\n- One ready-to-use customer research prompt, maximum 1,500 characters including spaces, compatible with the existing report structure.\nKeep the report concise. Separate measured results, hypotheses and missing evidence.",
+  "publisherVersion": "0.1.0+d1ff3ca3",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
