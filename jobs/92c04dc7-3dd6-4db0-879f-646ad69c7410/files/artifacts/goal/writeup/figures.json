@@ -1,0 +1,16 @@
+{
+  "figures": [
+    {
+      "dataset": "dsi-discovery-e01",
+      "rows": 126
+    },
+    {
+      "dataset": "dsi-audit-e02",
+      "rows": 45
+    },
+    {
+      "dataset": "dsi-gaps-e02",
+      "rows": 74
+    }
+  ]
+}

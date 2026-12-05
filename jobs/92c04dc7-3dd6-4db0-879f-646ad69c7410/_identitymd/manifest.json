@@ -1,0 +1,160 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "5f73755776f3c17c00248bb2d904e01bb10f1cb9c255e17fae3d315b4563cb78",
+  "artifacts": [
+    {
+      "bytes": 218,
+      "hash": "b4ece6d07e3fd45400e2ebd8115b48152be7ad6a4a856e9f40d95f91b4479f74",
+      "mediaType": "application/json",
+      "name": "figures",
+      "path": "artifacts/goal/writeup/figures.json",
+      "publishedPath": "files/artifacts/goal/writeup/figures.json",
+      "submissionHash": "df3bbfbd2f6005d99ab4dd34f1d7cff843e8bdb598766d8d1814ab677b627496"
+    },
+    {
+      "bytes": 63925,
+      "hash": "c7da57553c33ef5fea638bd83fb2e78d115ec355b19126d293cf962a7ef0e436",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "df3bbfbd2f6005d99ab4dd34f1d7cff843e8bdb598766d8d1814ab677b627496"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "a11a2548561202060d91f2958eb777cf289a47192203ea2c941beffa898f0242",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.2-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "df3bbfbd2f6005d99ab4dd34f1d7cff843e8bdb598766d8d1814ab677b627496",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+0f5f194e"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "41822d343cdb63ba59260c9bffb944d55605a1ab5deef186f769397feb5bcce3",
+      "evaluation": null,
+      "findings": 3,
+      "model": "gpt-6.2-sol",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "576b07047d7e36c39bc84969ae4ab2a85aea0d421b9767224192093e25993c4b",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "derived": [
+    {
+      "bytes": 1871,
+      "dataset": "dsi-audit-e02",
+      "hash": "727557092ad1b5017087c81b75f8261736679bf5680b7e477c20c60beb806a3c",
+      "kind": "dataset",
+      "mediaType": "application/json",
+      "name": "manifest",
+      "path": "datasets/dsi-audit-e02/manifest.json",
+      "publishedPath": "files/datasets/dsi-audit-e02/manifest.json"
+    },
+    {
+      "bytes": 135080,
+      "dataset": "dsi-audit-e02",
+      "hash": "d523ba77f2f131660006e2295bff7dbcc8f5056b34cfd17b3c21731bd2d07514",
+      "kind": "dataset",
+      "mediaType": "text/csv",
+      "name": "rows-csv",
+      "path": "datasets/dsi-audit-e02/rows.csv",
+      "publishedPath": "files/datasets/dsi-audit-e02/rows.csv"
+    },
+    {
+      "bytes": 151886,
+      "dataset": "dsi-audit-e02",
+      "hash": "5a71f44f9a2be284d01ffd3de99ea36ea38d898f18cb5d6fcba859d48a9f68dc",
+      "kind": "dataset",
+      "mediaType": "application/x-ndjson",
+      "name": "rows-jsonl",
+      "path": "datasets/dsi-audit-e02/rows.jsonl",
+      "publishedPath": "files/datasets/dsi-audit-e02/rows.jsonl"
+    },
+    {
+      "bytes": 1897,
+      "dataset": "dsi-discovery-e01",
+      "hash": "81b2688f53fc344b61deef8e5db3c3b5ea1c04d71a5578c1181c9ea2c3e9a5bb",
+      "kind": "dataset",
+      "mediaType": "application/json",
+      "name": "manifest",
+      "path": "datasets/dsi-discovery-e01/manifest.json",
+      "publishedPath": "files/datasets/dsi-discovery-e01/manifest.json"
+    },
+    {
+      "bytes": 212027,
+      "dataset": "dsi-discovery-e01",
+      "hash": "2ec32bc0dd9a201bb5b693b20d1626df1b0e4990659ea5eba2e5dc0f61e4effa",
+      "kind": "dataset",
+      "mediaType": "text/csv",
+      "name": "rows-csv",
+      "path": "datasets/dsi-discovery-e01/rows.csv",
+      "publishedPath": "files/datasets/dsi-discovery-e01/rows.csv"
+    },
+    {
+      "bytes": 263262,
+      "dataset": "dsi-discovery-e01",
+      "hash": "ea202880bfe23a4c059d43f2c3ee1e4104a6ab04e7f7d0267b36c217d3adda8e",
+      "kind": "dataset",
+      "mediaType": "application/x-ndjson",
+      "name": "rows-jsonl",
+      "path": "datasets/dsi-discovery-e01/rows.jsonl",
+      "publishedPath": "files/datasets/dsi-discovery-e01/rows.jsonl"
+    },
+    {
+      "bytes": 1891,
+      "dataset": "dsi-gaps-e02",
+      "hash": "a88d2e6d13c00e30fc99a638334622bb2a3fb4cbd69bdbfc1108b5a0235c8641",
+      "kind": "dataset",
+      "mediaType": "application/json",
+      "name": "manifest",
+      "path": "datasets/dsi-gaps-e02/manifest.json",
+      "publishedPath": "files/datasets/dsi-gaps-e02/manifest.json"
+    },
+    {
+      "bytes": 107165,
+      "dataset": "dsi-gaps-e02",
+      "hash": "54c98709cafe5042ad5861dce0b219bda57f8a110d5302140f07263c21737095",
+      "kind": "dataset",
+      "mediaType": "text/csv",
+      "name": "rows-csv",
+      "path": "datasets/dsi-gaps-e02/rows.csv",
+      "publishedPath": "files/datasets/dsi-gaps-e02/rows.csv"
+    },
+    {
+      "bytes": 136981,
+      "dataset": "dsi-gaps-e02",
+      "hash": "32d3b0121e46fd9234c7d8672473a42867b0a3579a94bebe94d81941b7eb861f",
+      "kind": "dataset",
+      "mediaType": "application/x-ndjson",
+      "name": "rows-jsonl",
+      "path": "datasets/dsi-gaps-e02/rows.jsonl",
+      "publishedPath": "files/datasets/dsi-gaps-e02/rows.jsonl"
+    }
+  ],
+  "derivedCid": "bafybeiavpd7mhyttmfzpg44bbktvlwocwhr7kofo56ggoby4cnsmfr4ugy",
+  "jobId": "92c04dc7-3dd6-4db0-879f-646ad69c7410",
+  "objective": "D.S.I, a census of GitHub repositories that claim to make AI coding agents (Claude Code, Codex and the models behind them) significantly better or cheaper, sorted by whether each claim is proven, for a small team that wants to adopt only what is measured.\n\nScope: repositories active in 2026 that claim higher task success, quality or speed for Claude Code or Codex, or lower token use or cost: skills, plugins, MCP servers, hooks, agent configs and CLAUDE.md or AGENTS.md templates, memory and context managers, subagent orchestrators, prompt or output compressors, caching layers, proxies and model routers.\n\nPart 1, discovery. Search widely, not only well-known names: GitHub search and topics, awesome lists, marketplaces, release notes, and Hacker News, Reddit and blog posts that link repositories. Record every candidate with its claim quoted and its stars, even when it is dropped later.\n\nPart 2, evidence. Give each candidate one verdict, with links:\n- proven: an independent party reproduced the gain (another team, a paper, a public leaderboard entry);\n- benchmarked: the authors measured it reproducibly with a legitimate tool: an established benchmark with its official harness (SWE-bench Verified or Pro, Terminal-Bench, Aider polyglot, LiveCodeBench and similar), an evaluation framework (Inspect, promptfoo, lm-evaluation-harness, OpenAI Evals and similar), or token counts from the provider's reported usage, its token-counting endpoint or the model's tokenizer; with a stated baseline, the same model and tasks in both arms, more than one run and published raw results;\n- claim only: numbers without such evidence;\n- contradicted: a measurement shows the claim does not hold.\nFor proven and benchmarked entries give the model and version, baseline, task set, sample size, runs, the gain with its spread, and whether the tool's own cost (extra calls, cache writes, latency) was counted. Make no paid model calls; measurements that need none (a tokenizer count, the repository's own tests) may be run and are marked as yours.\n\nPart 3, risk. Note every repository whose install runs remote scripts, rewrites agent settings, or asks for broad permissions or credentials.\n\nDeliver one report: the full table (repository, category, claim, stars, last commit, licence, verdict, evidence links, measured gain, risk notes), a shortlist of what holds up per category, the most-starred claims without evidence, and a one-page checklist for judging a new claim of better performance or lower token use. Cite every claim with a URL; label every inference as one.",
+  "publisherVersion": "0.1.0+0f5f194e",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
