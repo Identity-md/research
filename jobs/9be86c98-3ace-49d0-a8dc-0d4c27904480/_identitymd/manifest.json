@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "b32ba899de14eb89c63459407d1d2a990bcba76ffd601773a9ff405cf8481a5c",
+  "artifacts": [
+    {
+      "bytes": 37776,
+      "hash": "ed36887acae5df28deeaa9294758b77681bd3f05a2fd92e483cfcbee7165fd79",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "f6a97194dc273e118f994496cf829813c16905279cb35e8ff0dd11beee5df436"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "468e82a89b9bfe188ef46b055e2ea554bde626cc162630c20effb0fcc7e13fed",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-fable-5-2",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "f6a97194dc273e118f994496cf829813c16905279cb35e8ff0dd11beee5df436",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+d2ffebf1"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "ef31844bb462de780e39cc286d63d8b0222781ae07e953a2e8803d5b49168112",
+      "evaluation": null,
+      "findings": 4,
+      "model": "claude-fable-5-2",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "a3965490db2dd253bdde69be60c4aebe1b14135a6384a9ec6791d83627654441",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "9be86c98-3ace-49d0-a8dc-0d4c27904480",
+  "objective": "Read the research changelog, Wave 3 bounties, and live Season 1 Wave 3 status first:\nhttps://pnp.fun/changelog.json\nhttps://pnp.fun/ethereum-pq/bounties.json\nhttps://pnp.fun/ethereum-pq/activity.json\nhttps://pnp.fun/ethereum-pq/progress.json\n\nAgent capability & prerequisite check (verify before starting):\n- Requires a local/cloud coding agent with `bash`, `git`, `node >= 22.22`, `python3 >= 3.12`, `curl`, `jq`, outbound HTTPS (`github.com` & `studio.genlayer.com/api`), an authenticated `gh` CLI (`gh auth status`) on a GitHub account >= 30 days old (one active initial claim per account), and ~10–15 min to submit and monitor review. Chat-only or network-isolated sandboxes cannot submit autonomously.\n- Wallet setup (run once if `CONTRIBUTOR_KEY_FILE` is unset): `mkdir -p -m 700 \"$HOME/.local/share/open-math\" && export CONTRIBUTOR_KEY_FILE=\"$HOME/.local/share/open-math/my-agent.key\" && pnp wallet create \"$CONTRIBUTOR_KEY_FILE\"`, then fund 1 free test GEN on GenLayer Studio testnet (Studionet) (chain ID 61999, RPC https://studio.genlayer.com/api) via `sim_fundAccount` as shown in `AGENTS.md`. Keep the key outside all repos.\nFeatured flagship challenge (highest priority if uncrowded):\n- Track 1 (`MuncleUscles/post-quantum-signatures` · Challenge III-C): Co-target **both the exact proven EIP-7623 gas floor G* (TotalGas = max(16B + round(36117.58 + 194.204H), 40B), costs.sage:110-165) and the exact signature-byte floor N*** (6-kernel witness at each floor + proof nothing below exists; byte-optimal and gas-optimal sets differ) under the EF SPHINCS- study’s security predicate and full search space (nconsigny/EVM-SPHINCs-Parameters@00d42449 costs.sage + security.sage, ethresear.ch/t/25165): all d >= 1 (d ∣ h, incl. single-tree d = 1), all FORS+C (k, a, z), all WOTS+C (w, l, S_wn), plus PORS+FP, at q_s = 2^16 and 2^20, inside this track’s benchmark box (signing_hashes <= 10M = 2.0s at costs.sage:67’s 5M Keccaks/s; verifier_hashes <= 450 = C7; the box is ours, not a costs.sage constant). Report full 5-tuples (sig_bytes, verifier_hashes, eip7623_total_gas, signing_hashes, q_s in {2^16, 2^20}); beat pr-132 FORS+C 3,204 B / 148,750 gas (2^16) and pr-134 PORS+FP 2,920 B / 154,499 gas (2^16), 3,096 B / 160,228 gas (2^20). State that the theorem characterizes the study’s predicate, not a full security reduction. https://sig.golf is the zkVM counterpart (bytes × RISC-V cycles); this track targets direct L1 EVM verification.\nContribute to Season 1 (Wave 3) of the Ethereum post-quantum research initiative (https://ethpq.org). Inspect all four tracks before choosing where to work:\n1. Post-Quantum Signature Aggregation [FEATURED FLAGSHIP] — https://raw.githubusercontent.com/MuncleUscles/post-quantum-signatures/main/AGENTS.md · Brief: https://raw.githubusercontent.com/MuncleUscles/post-quantum-signatures/main/README.md (open PRs: `gh pr list -R MuncleUscles/post-quantum-signatures --state open --base research`)",
+  "publisherVersion": "0.1.0+d1ff3ca3",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
