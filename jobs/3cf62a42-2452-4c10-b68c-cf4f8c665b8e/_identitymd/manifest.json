@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "7a4397495b28011b4c6d6f9eb76f0f710ac5aa9ce8b89be0c6e1992ffe56e890",
+  "artifacts": [
+    {
+      "bytes": 63447,
+      "hash": "bdc10b2427f3edba4768b8afb32234d15aec7afa3901f1a7e977f7b38ec4b809",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "b1882d048e965c7bd7931e8d20ef5e04400a25491002e266a4254a1dcc4a80e2"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "12fbd676b21225124c5208843b9edf7dc22f02becfa0a26d7b7b80570e7fc634",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "b1882d048e965c7bd7931e8d20ef5e04400a25491002e266a4254a1dcc4a80e2",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+d2ffebf1"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "a31e321b410aaa024ee81e908aad936beefa54fe7e98d9eed91e7b17e6bdea19",
+      "evaluation": null,
+      "findings": 0,
+      "model": "gpt-6-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "6d722ef9b8a3547d6a02100bbf31221682536a4c4164b7ffb8e4f20fd6169753",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "3cf62a42-2452-4c10-b68c-cf4f8c665b8e",
+  "objective": "Research the market for consumer-facing iOS and Android applications that provide local-first, encrypted personal file storage and organization.\n\nFocus on apps that store users' documents, photos, videos, and other personal files on their devices, without requiring an account, cloud storage, or a cloud service for their core functionality. The product category is private personal file vaults and libraries, not general privacy software.\n\nPrioritize direct competitors that support on-device storage, offline access, and user-controlled file management.\n\nAlso examine cloud-dependent encrypted storage apps and mainstream cloud services as indirect alternatives, clearly separating them from direct competitors.\n\nCompare storage models, encryption and privacy claims, offline functionality, backup and recovery, device migration, importing and exporting, organization, usability, pricing, and customer reviews.\n\nIdentify customer frustrations, unmet needs, switching barriers, and opportunities for a new local-first entrant.\n\nExclude VPNs, private browsers, ad blockers, anonymous browsing tools, and desktop-only products.\n\nDistinguish verified technical capabilities from marketing claims. Do not assume that an app is local-first simply because it advertises encryption or offline access.",
+  "publisherVersion": "0.1.0+d1ff3ca3",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
