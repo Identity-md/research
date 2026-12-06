@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "48b7b2dadb231578a9fb71cf62cf8bd17fd16afb300347a29b3342d3b4dddedf",
+  "artifacts": [
+    {
+      "bytes": 48624,
+      "hash": "d51932afcb8d3b296089aea568ba25b3260516821659cfa1d53c7fb950fa4478",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "3c3aa0be0aaf4ebe15f6bd3354ca6d94f39f99af136e3a155f286e127b019fa6"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "a11a2548561202060d91f2958eb777cf289a47192203ea2c941beffa898f0242",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.2-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "3c3aa0be0aaf4ebe15f6bd3354ca6d94f39f99af136e3a155f286e127b019fa6",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+d2ffebf1"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "bb0a3bf63233e5e5722f6eae6cd08dc581298f894dd83aa00d8a87a846a28c34",
+      "evaluation": null,
+      "findings": 10,
+      "model": "gpt-6.2-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "d039e5f732373c95895faf6dbba0a25dc49ac92a896673f432f17a98e813a293",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "02a51bed-321e-4a73-951e-62cccc3a27fe",
+  "objective": "Determine whether there is a meaningful market opportunity for a privacy-first personal file library. Identify the main competitors, compare their features, privacy practices, backup and recovery options, and pricing, and analyze customer reviews to uncover recurring complaints and unmet needs. Evaluate market demand, barriers to adoption, competitive risks, and opportunities for differentiation. Provide evidence-based findings and practical recommendations.",
+  "publisherVersion": "0.1.0+d1ff3ca3",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
