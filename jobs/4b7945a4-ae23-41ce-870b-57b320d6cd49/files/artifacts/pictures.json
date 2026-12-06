@@ -1,0 +1,56 @@
+{
+  "screenshots": [
+    {
+      "file": "shot-1.png",
+      "caption": "Top of the live changeme homepage at a 1280 by 960 viewport; the visible \"connect\" control indicates that no wallet is connected.",
+      "url": "https://changeme.imd.site/",
+      "captured_at": "2026-12-06T18:24:30Z",
+      "sha256": "6e863ee684a49da06ea80dc4aac2dad15998035ef098221b69f840e40804249a"
+    },
+    {
+      "file": "shot-2.png",
+      "caption": "Unfilled slot: transparent 1 by 1 PNG; no second discoverable main page was captured.",
+      "url": null,
+      "captured_at": null,
+      "sha256": "43739c566e26fd7cb88f69d3864ea34740372f5ee99acac169e090beffbce5c6"
+    },
+    {
+      "file": "shot-3.png",
+      "caption": "Unfilled slot: transparent 1 by 1 PNG; no third discoverable main page was captured.",
+      "url": null,
+      "captured_at": null,
+      "sha256": "43739c566e26fd7cb88f69d3864ea34740372f5ee99acac169e090beffbce5c6"
+    },
+    {
+      "file": "shot-4.png",
+      "caption": "Unfilled slot: transparent 1 by 1 PNG; no fourth discoverable main page was captured.",
+      "url": null,
+      "captured_at": null,
+      "sha256": "43739c566e26fd7cb88f69d3864ea34740372f5ee99acac169e090beffbce5c6"
+    }
+  ],
+  "logo": {
+    "file": "logo.png",
+    "url": "https://changeme.imd.site/og.png",
+    "fetched_at": "2026-12-06T18:26:48Z",
+    "sha256": "206f3cb48592a5d7d707856bfa9965b7933f1b5c894555a4a6234f57dd41c870"
+  },
+  "notes": {
+    "facts": [
+      "The source page at https://changeme.imd.site/ declares https://changeme.imd.site/og.png as its og:image; logo.png is the unmodified PNG fetched from that URL.",
+      "shot-1.png is a 1280 by 960 PNG capture of https://changeme.imd.site/ in a clean browser context. Its visible account control says connect, rather than displaying an account address.",
+      "The live homepage exposed a single client-side application root and no additional main-page links in its rendered navigation. Slots 2 through 4 therefore contain the required 1 by 1 transparent PNG placeholders."
+    ],
+    "inferences": [
+      "The og:image is treated as the subject's logo/branding asset because the site does not expose a standalone PNG logo endpoint and the image contains the subject name and primary visual identity.",
+      "The absence of additional exposed main-page links is treated as evidence that one main-page capture is appropriate, rather than evidence that no hidden or future views exist."
+    ],
+    "uncertainty": [
+      "The application may have views reachable only through interactions or state not represented by a main-page URL; those were not represented as extra screenshots.",
+      "The capture was rendered through Microlink's clean remote browser after the available local Chromium process terminated with SIGTRAP before rendering."
+    ],
+    "unanswered_questions": [
+      "Whether the publisher considers the Open Graph branding image, rather than its SVG favicon or textual header, to be its canonical logo."
+    ]
+  }
+}
