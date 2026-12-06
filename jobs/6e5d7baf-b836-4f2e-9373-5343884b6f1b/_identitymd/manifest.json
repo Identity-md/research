@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "22978eb4e4c8cc83595363e127b5bdb4b4b23cfa6a9c3231301d2de98737742c",
+  "artifacts": [
+    {
+      "bytes": 39425,
+      "hash": "a09e0a72b2988917eec42cc92f982c4514b09625c4afb782cb3fe4d874fef7ee",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "603999cf5ff15e796b5bdf1c224b63dceed49efb26b221abb1fe387cc69de5e4"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "0eca5d6d7ad6ddb47e81e2e533a069b9ec3a436b27ba5c360a4dda3013256c32",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-fable-5-2",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "603999cf5ff15e796b5bdf1c224b63dceed49efb26b221abb1fe387cc69de5e4",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+d2ffebf1"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "ee2cc12e7dfe571aff5cf0a950e7fae800d563f34bfc51d49acaf0aea855d42c",
+      "evaluation": null,
+      "findings": 7,
+      "model": "claude-fable-5-2",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "2dc833886f4100ad638df8b313f1133aa2fb3c275cd080254366f88c76378ef5",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "6e5d7baf-b836-4f2e-9373-5343884b6f1b",
+  "objective": "https://qubitcats.com/#/market. This NFT claim it is quantum-resistance:\n\"Neither Bitcoin nor Ethereum is quantum-safe at the base layer. Both sign with the same elliptic curve.\n\nSo the approach, same as on Bitcoin: add a hash-based lock on top.\n\nA vaulted cat has no wallet owner. The contract moves it only on a one-time hash signature, checked on chain with Keccak-256. Your wallet just pays gas.\n\nShor's algorithm breaks elliptic curves. It doesn't break hashes\"\nAuditing it, then if it's true, create a launchpad for NFTs that using this technology",
+  "publisherVersion": "0.1.0+d1ff3ca3",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
