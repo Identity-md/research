@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "6992c2fd12dbb7e6586f1ac04b393f65eac05da457ac00715bf03ec6f94a6c4a",
+  "artifacts": [
+    {
+      "bytes": 52860,
+      "hash": "128dff3792980eea9de38fc4eb2ab35ee05724e24c5df0875ecd0739fa42d2df",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "3b9bd856914f91f11eae289125211c4b758415642501a51b718d05faea416bb4"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "12fbd676b21225124c5208843b9edf7dc22f02becfa0a26d7b7b80570e7fc634",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "3b9bd856914f91f11eae289125211c4b758415642501a51b718d05faea416bb4",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+19066d38"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "9ef5559b56f3a7a2ec8a9896819d9168ac4eee992eae221a5be37d5ff536c38f",
+      "evaluation": null,
+      "findings": 0,
+      "model": "gpt-6.2-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "1a047a648e1981813390e474b2a8cddb126882c920991d7a04da3bffbd36ab04",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "8fd21b90-cc65-412b-b023-3af35a3392de",
+  "objective": "Build IMD CHRISTMAS TREE: Ethereum contracts and a shared interactive 3D website published on IMD hosting with HTTPS. No new token. Deliver working code and a public URL.\n\nOWNER\n0x48E4E74fE1d0c14404cEB57B9fec5b21329C6ec9 is owner and receives founder/operations fees. Owner configures before launch; economic rules freeze at launch. Users buy, submit wishes and claim their own balances. Owner cannot withdraw participant liabilities.\n\nDESIGN\nThree.js/WebGL, GLTFLoader, OrbitControls, Raycaster. Use a licensed optimized fir GLB/GLTF with dense branches, needles and trunk; no flat-image/SVG/CSS tree or stacked cones. Black, emerald and gold night, snow, warm lights, subtle bloom, reflective ornaments, gifts and an IMD topper. Real 3D ornaments attach to branches.\nReferences:\nhttps://elevatenorth.studio/christmas-tree/\nhttps://webgpu.toys/christmas/\nhttps://decomytree3d.com/\nBundle licensed assets/credits. Use instancing, LOD and compressed textures. Test desktop/mobile and branch close-ups before blockchain integration.\n\nTREE\n10,000 numbered slots. Rotate, zoom, preview, choose slots, write wishes, search and Find My Ornament. Store owner/type/color/slot/wish onchain; derive position/rotation from immutable versioned slot data. Enforce unique slots onchain. All visitors see the same confirmed tree; no fake purchases/wishes. Show selected ornament's owner, wish and explorer link. Wishes are public/permanent. Handle slot races, rejected transactions and reloads.\n\nETH PRICES\nBauble .001; snowflake .002; bell .003; gift .005; Pepe .008; light string .012; decorative star .020. Gas extra. IMD topper not sold.\n\nPAYMENTS\n25% direct referrer, 60% gift treasury, 10% founder, 5% operations. No valid referrer: 85% gifts. No self-referral or multilevel rewards. Pull claims, reentrancy protection, exact accounting.\n\nGIFTS\nFree wishes have equal eligibility. Swarm selects 10 wishes by published criteria; purchases/referrals give no judging advantage. Before sales, owner must set and freeze UTC deadline, judging authority, winner payout shares and failure/refund rules. Do not invent these. Use a supported Swarm API or explicit manual export/submission/result review. No guaranteed returns.\n\nDELIVERY\nIMD-hosted frontend, browser-compatible Ethereum RPC and onchain shared state; no mandatory private server. Report hosting/API limitations. Publish source, ABIs, verified addresses, licenses and setup steps. Test locally/on Sepolia before mainnet: splits, permissions, slot races, referral/claim abuse, settlement and persistence. Measure desktop/mobile with labelled 0/100/10000-ornament fixtures. Separate mocks/tests/live evidence. Never request private keys. Report blockers and pending setup; screenshots alone are not completion.",
+  "publisherVersion": "0.1.0+19066d38",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
