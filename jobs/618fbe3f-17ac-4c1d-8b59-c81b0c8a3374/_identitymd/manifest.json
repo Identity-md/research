@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "ab6c946c30039d9839c231fe5cb974a88ef64f8ac008ef412bbb628c5e5415c0",
+  "artifacts": [
+    {
+      "bytes": 53866,
+      "hash": "f15abec85b860b56fde0205dd7e05ca0b76caf26ce2d5bc38cbccdced1344a6a",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "a658e6f8550a3ce5f13bb706e019c1eb8f68c68b57e247525227938deb76536b"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "468e82a89b9bfe188ef46b055e2ea554bde626cc162630c20effb0fcc7e13fed",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-fable-5-2",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "a658e6f8550a3ce5f13bb706e019c1eb8f68c68b57e247525227938deb76536b",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+d2ffebf1"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "e9bb398fec9e3e04ea53c86435faac5769186a43cd1fde455755c1fd3d13111f",
+      "evaluation": null,
+      "findings": 1,
+      "model": "claude-fable-5-2",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "8229f6fbcbd666898ee5e7c301692864509ea35a49f1f28b7534b8ca87334222",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "618fbe3f-17ac-4c1d-8b59-c81b0c8a3374",
+  "objective": "Find the most effective change IMD PICKS (https://imdpicks.com/) can make to improve the accuracy of its #1 sports prediction. Research only. Use free sources suitable for reuse. Do not publish, change the site, purchase data, or launch additional jobs. Review the earlier Swarm research if accessible and verify its findings: https://explorer.imd.fun/jobs/9a26a795-0f30-4649-bd66-ab0f7e7c8c63\n\n1. Audit the public Track Record as of today. Preserve each original #1 pick, probability, market, line, period and research time. Count wins, losses, pushes, pending and unverified outcomes separately. Show wins/(wins + losses) alongside the share verified. Explain how missing results could bias accuracy. Count only the earliest forecast per game. Never substitute a winning alternative for a losing primary pick.\n\n2. Test up to three changes against the current method on the same games, at comparable odds and coverage. Include a simple favorite baseline and margin-free bookmaker probabilities when all outcomes were quoted together. Test whether ranking markets by the lower end of a realistic win-probability range improves the choice between moneyline, spread and total. Show at least one case where the method would change the #1 pick, and why.\n\n3. Test signals available before the forecast. Consider opponent-adjusted form across sports, xG and confirmed lineups in soccer, shot quality and starting goalies in hockey, pace and expected minutes in basketball, surface-specific serve and return in tennis, styles and opponent quality in MMA/boxing, and format and pitch in cricket. Prioritize sports with enough reliable data. Measure what each signal adds on its own.\n\n4. Test chronologically. Keep the latest period untouched until the final comparison. Report sample size, hit rate, change in percentage points, uncertainty and calibration. For example, how often did 70% picks actually win? Assess returns separately where odds are verified. If the sample is too small, design a free prospective side-by-side test with success criteria set before kickoff. Clearly label measured gains and untested ideas.\n\n5. Recommend one change to test first. Name the free sources, update frequency, and criteria for adopting or dropping it. Finish with short instructions for the existing Swarm agents that fit 1–14 events and a 60-minute target. Preserve one clear primary pick, one supported alternative and two sentences of reasoning per game. If a quote time cannot be verified, omit the price and keep the supported forecast visible on the web and in the PDF.",
+  "publisherVersion": "0.1.0+d1ff3ca3",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
