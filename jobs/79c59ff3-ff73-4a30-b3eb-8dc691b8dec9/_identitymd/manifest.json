@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "c7dc77ccf0115d3e9f695f1734651dc4ff2fcdd0f5c579e1bfc8ed98f4e7e396",
+  "artifacts": [
+    {
+      "bytes": 54719,
+      "hash": "46c4810c09fd5753f127e23bfd4a820966cb64c14740130046787cae79268007",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "406f44d31cf5665b4df932074301173202744ab58b25b24b968b51b93dc1030e"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "35c52a5b502e847cda633d436a25cd57d809a4ea7935560acc2b18eccfd592ac",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "406f44d31cf5665b4df932074301173202744ab58b25b24b968b51b93dc1030e",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+0cfba5c2"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "ddcecd7483f623f72ff19b4c8a40d6a7da43f3c57763f5333d8cec8f97660b10",
+      "evaluation": null,
+      "findings": 6,
+      "model": "claude-fable-5-2",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "2d24be290acaa5e3fcae5e501444e4e7438159e10562c5caa0c0385d0ea7d482",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "79c59ff3-ff73-4a30-b3eb-8dc691b8dec9",
+  "objective": "Repair IMD CHRISTMAS TREE, job 8fd21b90-cc65-412b-b023-3af35a3392de. Reuse its source and compatible Sepolia contracts. Publish working code and an updated IMD-hosted HTTPS website. No new token/pool, mainnet deployment or sales activation.\nOwner and founder/operations recipient: 0x48E4E74fE1d0c14404cEB57B9fec5b21329C6ec9.\n\nDESIGN\nReplace the white tree and empty white ground with a detailed Christmas night courtyard. Use a realistic evergreen fir with dense dark-green needles, natural branches and brown trunk against a midnight background. Snow must be a light accent. Emerald/gold branding, warm fairy lights, subtle bloom, reflective ornaments.\nAdd textured stone paths, snow-edged planting, lanterns, benches, gifts and distant scenery. Frame the whole tree initially; preserve attractive close-up, side and rear views and clear ornament selection.\nAdd small animated Pepe-style frog residents walking, reading an IMD newspaper, carrying lanterns, dancing and arranging gifts. Use original/licensed assets and distinct animations; prevent floating, clipping and blocked ornament selection. Characters are decorative, not users.\nUse Three.js/WebGL, optimized licensed GLB/GLTF, OrbitControls and Raycaster. No flat screenshot, stacked-cone tree or overlapping-picture workaround. Use instancing, LOD, compressed textures and reduced-motion support.\nReferences:\nhttps://elevatenorth.studio/christmas-tree/\nhttps://webgpu.toys/christmas/\nhttps://decomytree3d.com/\n\nREPAIRS\nFix reported CSP failures for embedded textures and Basis transcoder string compilation using compatible assets/decoders, without broadly weakening CSP. Verify the hosted build loads models/textures without console errors.\nPreserve 10,000 unique slots, onchain public wishes, fixed prices, shared confirmed ornaments, referrals, claims and permissions. Preserve 25% direct referral/60% gifts/10% founder/5% operations; no referrer gives 85% gifts. Free wishes remain equally eligible; purchases/referrals give no judging advantage.\nFix the hardcoded refund-policy mismatch. Before sales, require the owner to choose and freeze supported failure/refund terms, UTC deadline, judging authority and payout shares. Display refundable amounts and reserve liabilities. Do not invent settings. If immutable contracts need replacement, deliver reviewed code and setup/migration steps; keep sales closed.\nComplete judging export/result validation, contract source verification and asset/license notices.\n\nACCEPTANCE\nTest purchase, wish, referral, claim, settlement/refund flows on Sepolia; concurrent slot selection, reloads and wallet/network changes. Preserve existing data.\nMeasure desktop/mobile rendering with labelled 0/100/10,000-ornament fixtures; separate real-device and software-GPU results.\nDeliver hosted URL, commits, ABIs, addresses, test/transaction evidence and remaining blockers. Distinguish mocks, local tests and live results. Screenshots alone are not completion.",
+  "publisherVersion": "0.1.0+0cfba5c2",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
