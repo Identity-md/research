@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "44506f8ca1d2fd99e3b6ffe1882d976dfbd51d2ad6293d7041387a1fcb94923c",
+  "artifacts": [
+    {
+      "bytes": 63529,
+      "hash": "a1f240de8b9d323adabfe4a0b968aa70c84a22abd6dbd91919ea2aa0b8e982e7",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "04ad7c7ff0fe9f39b3f07ecf10f00783897d7289dc2668cc5242e0ecb1099b63"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "f42f27bce9bb7fc5251ad781c221ee157406ba6f3ed5767a0fd8420eec11c54a",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.2-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "04ad7c7ff0fe9f39b3f07ecf10f00783897d7289dc2668cc5242e0ecb1099b63",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+0cfba5c2"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "42423bf7250e09c052ad857fc28e2056f09cf04d9d236f94c6054a5b2115b0b6",
+      "evaluation": null,
+      "findings": 2,
+      "model": "gpt-6.2-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "558084b1905b1da48081eaa447638f86b3fd4ca45bbdc2e28d6cd5d2d1093425",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "5721c33f-9db5-4053-8026-155cccbe5e08",
+  "objective": "build and publish one static website. a tiny, visual farcaster reading onchain: who made or minted what across imd apps, and what to play with. no backend, no contract, no wallet connection.\npages\n- home: \"apps to play with\" (cards: screenshot, name, one line, \"open\"), then one feed column across all imd apps, newest first: the picture of what was made plus one plain sentence. each links to its app, site and transaction.\n- profile: what a wallet made and did, by app.\n- app: screenshot, one line, its own feed, links to site (\"open\"), contract, source.\n- people: ranked by events.\n\nlook: square, picture-led. no rounded corners, 1px lines. black top bar and app strip, light grey feed. ibm plex mono for names, labels, buttons; plain sans for sentences. wishes on light blue #BFE3FF. you decide the rest.\n\nHARD LIMITS\n- names only from ens (checked both ways), else 0x1234…abcd. never tie a wallet to a real name or account.\n- never show balances or prices.\n- chain text is plain text, never html.\n- works at 1280 and 390 px wide.\n- place no paid order and send no transaction.\n- if live data fails, show the snapshot and \"try again\"\nPICTURES\n- app: GET https://api.imd.fun/sites lists url and previewHash. https://api.imd.fun/artifacts/<previewHash> is the screenshot. match site to app by name or apps.json. none: a name tile.\n- on a mint, show the tokenURI image large, in its own shape, never cropped. no image: its text as a square card. ipfs is slow: copy small versions into the site at build time, lazy-load later ones.\n- only real images. never generate one\nDATA (tested)\n- apps, live: GET https://api.imd.fun/launches?limit=500 (&before=<launchNumber> pages back). keep status live, chainId 1. skip kind custom_token. each launch is a feed item: \"new app: {name}\"\n- abi: https://sourcify.dev/server/files/any/1/<address>. none: app without events\n- events: eth_getLogs with all app addresses in one call. https://rpc.mevblocker.io takes hundreds of addresses, 10,000 blocks per call, old blocks too\n- snapshot: at build time write events.json with every event up to a stated block, plus abis. the page shows it first, then reads newer blocks\n- person = the event's first address field, else the app\n- hide Approval, ApprovalForAll and Transfer, except a mint (Transfer from zero): \"{person} minted {app} #{id}\".\n- unwritten events: \"{person} · {EventName} · {app}\".\n- written ones: for the 8 most active apps, read the source (sourceRepoUrl) and write into apps.json by contract: one line, site url, a plain sentence per main event. example, changeme Contributed: \"{contributor} made a wish: {wish}\". \"apps to play with\" = those with a site, most active in the last 7 days first.\n- maker of changeme and fivewords: 0xb9aae5df8205c0393e58782cd437bdeb94f1421d. guess no others.\n\nORDER: the feed with pictures first, then apps, profiles, people. if a part can't be done (no access, no time), publish without it and name it in the README. an empty snapshot is fine.\n\nSite name: appcaster",
+  "publisherVersion": "0.1.0+0cfba5c2",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
