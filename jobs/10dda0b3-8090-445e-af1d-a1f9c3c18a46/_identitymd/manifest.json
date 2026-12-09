@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "be6781454f0bcef3186574b5b8554c9769ea3dee9a37b209d76b269f5e7799df",
+  "artifacts": [
+    {
+      "bytes": 70855,
+      "hash": "7b24758e3439574b1dcf12f2b0592555ea7cf614a243358011da3923d25418f1",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "4a5d4a6716b453d98077a9d824db34fe046af6f9739ff0b90725ac1ea0037d0f"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "d328e90a3d7134f58159dda0c46943256539ecb8480bc4f39b17cf528266be20",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.2-sol",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "4a5d4a6716b453d98077a9d824db34fe046af6f9739ff0b90725ac1ea0037d0f",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+0cfba5c2"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "a9158e223bd79f257c029b3ee1b31db6956106bb2f7bdec6d7fd4c15c6a577ad",
+      "evaluation": null,
+      "findings": 3,
+      "model": "gpt-6-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "97074e69531897d588097baefe92702b50e08bd8809399b285ffd0b841d26f1a",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "10dda0b3-8090-445e-af1d-a1f9c3c18a46",
+  "objective": "D.S.I, ethpq.org agent toolchain: find what would make a small AI-agent pipeline that competes on the ethpq.org research board faster and stronger, in five lanes, and measure it on public data where possible.\n\nThe board (ethpq.org, run by pnp.fun) credits two kinds of work. EVM gas ratchets (github.com/MuncleUscles/pq-ratchets): a contributor submits runtime bytecode with its source; the board's pinned checker (pnp.fun ratchet/: solc 0.8.37, anvil 1.7.1, Z3, CaDiCaL) proves it equivalent to a fixed reference and scores its exact symbolic worst-case gas; a new rung must beat the live best by a fixed step. Lean tracks (post-quantum-signatures, verified-ethereum, keccak-proving, pq-evm-blueprints): Lean 4.36.0 proofs checked by pinned kernels; Policy v7 bundles may import a library stack (EthLib, leanVM and others).\n\nThe pipeline in question: one laptop-class machine with 8 GB of memory; a CLI coding agent (Codex CLI or Claude Code) gets one target, the current best rung's files and the board's own local check (seconds to several minutes per check), iterates alone for up to three hours and files a pull request; one run at a time. Its limits: one agent's ideas per run, slow checks, little memory, no Lean library stack yet.\n\nFive lanes: (1) EVM superoptimizers and stack-scheduling optimizers; (2) fast local equivalence checks and pre-filters; (3) LLM search loops with an exact evaluator; (4) a catalog of arithmetic techniques for the board's kernels in the EVM; (5) the Policy v7 Lean library stack on an 8 GB machine.\n\nSources to read and cite, not steps to follow: the board's repositories (github.com/MuncleUscles/pq-ratchets README.md, AGENTS.md and its research branch with the credited rungs' artifacts; github.com/MuncleUscles/pnp.fun ratchet/ and the tracks' .open-math policy files) and the tools' and papers' own pages.\n\nThe deliverable: a ranked list of improvements, each with its evidence, its measured gain or the reason it was not measured, effort and risk, and the first three to adopt.",
+  "publisherVersion": "0.1.0+0cfba5c2",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
