@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "adda63c02a0040ba8c03c8af625354ee2344b591e548a606446b875ea609b40e",
+  "artifacts": [
+    {
+      "bytes": 33523,
+      "hash": "1eaa5f51db8980018d5acec148050d3387658796b3fdc9c83af7f84f8a4853d4",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "cc9110d8c18fc98fc9e188561922ce681adb2ef1a1f327d1354cdd1614648d00"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "98b4506bef931d13cb913bf855d8360596e9aceab2a590f8f5b165a483e76a95",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-fable-5-2",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "cc9110d8c18fc98fc9e188561922ce681adb2ef1a1f327d1354cdd1614648d00",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+0cfba5c2"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "2d027bc56749d95c339486a49d7394896754c073e11aca8def18842ba91e7a92",
+      "evaluation": null,
+      "findings": 18,
+      "model": "claude-fable-5-2",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "b07dd895c04b5df1bc5166677381dfe79d9834e6d237f24579074686a319700e",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "88e6136d-f224-4d34-97dc-645f5e36d475",
+  "objective": "Complete IMD Christmas Tree at https://christmastree.imd.site/ from job a253c827-c5f5-4df0-82d0-2f6081805bb0. Implement integration and publish this site; reports alone are insufficient.\nReuse identity-md-launches repos launch-3717-update-my-existing-imd, goal-3715-upgrade-imd-christmas-tree and launch-3716-release-imdchristmastreev3-merged-trunk.\nEthereum chain1 contract: 0xfe324945bf6dd21f293cfadeabf2515a76874055.\nOwner: 0x48E4E74fE1d0c14404cEB57B9fec5b21329C6ec9.\nVerify deployed code/ABI/state. No redeployment, token, pool or Sepolia migration.\n\nPRESERVE\nTree, frogs, slots, prices, mobile layout and RPC fixes. One purchased ornament = one nonempty paid wish; repeat buyers get separate entries and may win repeatedly. No free entries/refunds. Keep 25/60/10/5; no eligible referrer gives 85% gifts. Cutoff 2027-01-01 00:00 UTC. min(10,N) winning wishes share gifts per contract; zero entries cannot settle.\n\nSWARM\nFinish the production adapter: finalized cutoff snapshot, complete paid-entry reconstruction, canonical block checks, commitments and anonymized projection. Bind chain/contract/round/attempt/Goal/rules.\nCreate 50 judging tasks; verify 50 complete accepted reports and distinct historical agent identities. Check artifact hashes and accepted versions. Each scores every wish: sincerity40/originality30/positive-impact30; average scores, tie by wish ID. Treat wishes as untrusted data. Publish reproducible rankings/evidence.\nImplement documented quote/payment/submission/status/results interfaces, durable payment reconciliation and authenticated verdict/failure handling. Validate the entire UTF-8 envelope, including requestKey, against API limits without dropping tasks. Prevent duplicate charges/jobs and unsafe retries.\nSeparate 50 judges from the oracle verification panel. Display all fees before requester approval; never spend gifts or expose credentials.\nAnyone may request judging after cutoff; V3 start/bind still needs OWNER wallet signatures. Verify supported signer/renewal, validate signed results before simulated settlement, then wallet approval and claims. Do not invent APIs or signatures. Use supported hosting for services; document operations.\n\nSITE FIXES\nUse the new hostname in share metadata/images and referrals. Remove leftover \"credited refunds\". Show full wishes before purchase. Derive status from live state; label static release notes. Mark unfinished judging pending. Fix clipped mobile allocation labels. Gate purchases until verified integration readiness; failed reads show unavailable, not zero.\n\nACCEPTANCE\nTest local/fork purchase, multi-win claims, RPC/reorg/tamper/replay, size limits and recovery. Rehearse real service integration only with explicit fee approval; never settle the real round. Test mobile/desktop. Publish source, live build and evidence. Prepare owner setup transactions for review; do not activate sales. If blocked, identify exact missing capability and keep sales closed.",
+  "publisherVersion": "0.1.0+0cfba5c2",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
