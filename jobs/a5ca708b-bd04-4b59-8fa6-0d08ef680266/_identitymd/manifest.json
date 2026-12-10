@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "76da6b96554a73a333f9f89faed53c0ba51ab2bc3a3fe467ca76655fca239725",
+  "artifacts": [
+    {
+      "bytes": 24696,
+      "hash": "c4a830cdf5ea357cd8b30f827be3b0ea7a5c12037f370e9182b42c0ac5780f30",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "b72edd5135e82081242058bd5daf3be604d1b7fbee336151bc769cc7cf7f19d6"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "4ba44f3d5ab7b010895a775f74901bfc7f9cae8f3ed681e13f9731833d860428",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.2-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "b72edd5135e82081242058bd5daf3be604d1b7fbee336151bc769cc7cf7f19d6",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+0cfba5c2"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "e8b60b2d2d013a4db68baa4c1c5e87b5e5ce1c33422a50c12c5dafc5edc8d901",
+      "evaluation": null,
+      "findings": 3,
+      "model": "gpt-6-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "4e71235584f48be7efe9d05ea9e82123cb33e29477a87ccaff0d78d0de09a4dd",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "a5ca708b-bd04-4b59-8fa6-0d08ef680266",
+  "objective": "Build a personal flash-loan arbitrage feasibility scanner for Base mainnet (chainId 8453). Deliver runnable source, tests and instructions, not just a report. CODE ONLY: no mainnet deployment, signing, live trades, token, hosted website or third-party profit share. No private key is needed.\n\nWorkflow: capture public-chain evidence first; implement using those files; run read-only smoke checks and local-fork tests; independently review code and economic claims. Offline builders must receive the captured addresses, interfaces and data instead of being asked to fetch them.\n\nScope: WETH loans; two swaps through distinct pools, returning to WETH. Start with canonical WETH, native USDC and cbBTC. Implement Uniswap V3 and Aerodrome Slipstream adapters with their actual distinct ABIs. Verify Base factories, quoters, tokens, decimals and up to 20 pools from official sources and onchain reads. Verify Morpho Blue's Base deployment, WETH liquidity, flash-loan API and fee. Never substitute Ethereum addresses or invent missing data.\n\nDeliver an owner-run Node.js CLI: preflight, scan, report and fork-test. Configurable RPC, rate limits, loan sizes, minimum net margin and pool registry. Bound requests, back off on errors and redact credentials. Pin candidate reads to one block/hash; reject stale/reorg data. Use current Base block semantics. Quote actual swap outputs at bounded sizes, including fees and price impact; do not infer profit from spot prices or subtract swap fees twice.\n\nNet estimates must include loan fees, full execution gas, priority fee, Base L1 data fee and any applicable operator fee. Record gas assumptions, serialized transaction size and safety margins. Flag incomplete costing. Report operating/RPC spend separately. Recheck candidates at later observed blocks to measure persistence. Deduplicate repeated and mutually exclusive opportunities; do not sum them as achievable income.\n\nProvide a Foundry/Anvil LOCAL-fork harness for borrow -> real swaps -> repay -> final balance measurement on a pinned Base block. Public-chain access is read-only. No altered pool balances or profitable mock swaps in economic evidence. Label unit-test mocks separately. If archive RPC or tooling prevents full simulation, report the limitation and exact reproduction commands.\n\nDeliver pinned dependencies, verified registry/source links, config example, JSONL or SQLite records, CSV summaries, meaningful tests, Linux startup/restart instructions and a systemd example. Include actual dated smoke-test evidence; never fabricate a profitable sample or 7-day history. Distinguish quotes, fork-simulated results, delayed rechecks and realized live profit (zero here). Zero opportunities is valid. The owner will run the observation period on an existing server; this job does not include 24/7 hosting. Passing tests does not establish profitability.",
+  "publisherVersion": "0.1.0+0cfba5c2",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
