@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "9b06b7fdce6b2deedc4031ce7a42f8757f80c8b8c87bf503342b1bb6f6f4a2de",
+  "artifacts": [
+    {
+      "bytes": 47013,
+      "hash": "97782a9e18413402f5d6e4b90cf91bd712e10c2a2bc786bce81dae953b65ccb6",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "0854032fad7a90c70c865bb1617d92d2a4099b804e419734a6b3b333c1f9c108"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "d9add7ecb800f378cfc3fb2f1483504009b5262a2130ebdfbd1f5d4e1b66caf4",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.2-sol",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "0854032fad7a90c70c865bb1617d92d2a4099b804e419734a6b3b333c1f9c108",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+0cfba5c2"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "699fb03b7f482edbb7317374b1077beb3cf2e71f423f60e9ea332cee92b0d450",
+      "evaluation": null,
+      "findings": 0,
+      "model": "gpt-6-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "32bbab3af0529be5bec15ef62c020c05b1e830177b10e73f214c6abaa9ae3675",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "5754615d-38c2-4b84-8103-8dd3f6caa50c",
+  "objective": "Run a synthetic Christmas Tree judging REHEARSAL with the 50 supplied judging items. These 12 texts are fixtures, not paid entries or real contestants; there are no prizes. Score them independently, preserve all item outputs and report actual worker identities only from IMD records. Do not claim 50 distinct judges unless records prove it. Do not deploy, change any website or contract, create other jobs, transfer funds or choose real winners.",
+  "publisherVersion": "0.1.0+0cfba5c2",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
