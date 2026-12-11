@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "a6e3dcbaab75716084cbf1a0c3f56ed46d0dfc9c427eed3275512b4bc874694f",
+  "artifacts": [
+    {
+      "bytes": 63825,
+      "hash": "a80def3a6c8ef884cfb3534a9d26bbd36717e257a51a99db6b0414055b7ee9a8",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "b7fdfdc217f538ed75775f0b77c40fb98e8c60926c83045724255378e27a23e3"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "98b4506bef931d13cb913bf855d8360596e9aceab2a590f8f5b165a483e76a95",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-fable-5-2",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "b7fdfdc217f538ed75775f0b77c40fb98e8c60926c83045724255378e27a23e3",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+0cfba5c2"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "1eba9b0f789fcc77104880dead70693704107edf403c2074b89e1f171d892848",
+      "evaluation": null,
+      "findings": 4,
+      "model": "claude-fable-5-2",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "56eb4a6e8f4876c7be51e6b7f4ec63e61aff7c9173372f59db78bf3fe54d3709",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "39e39bbe-c5a6-4f3c-94fb-149ac987befb",
+  "objective": "Complete and publish IMD CHRISTMAS TREE at https://christmastree.imd.site/. Use existing code and job 88e6136d-f224-4d34-97dc-645f5e36d475. Deliver working software, not another report. Preserve the tree, animated Pepes, mobile UI, prices and 10,000 slots.\n\nEthereum mainnet contract: 0xfe324945bf6dd21f293cfadeabf2515a76874055\nOwner/founder/operations: 0x48E4E74fE1d0c14404cEB57B9fec5b21329C6ec9\nVerify deployed code/ABI and reuse it. No new token, pool, replacement contract or changed economics.\n\nRULES\nEach paid ornament with a nonempty wish is one entry; multiple entries and wins per wallet allowed. No free entries or refunds. Split: 25% eligible direct referrer, 60% gifts, 10% founder, 5% operations; without eligible referrer, 85% gifts. Preserve contract eligibility. Freeze published criteria and deadline 2027-01-01 00:00 UTC before sales. After cutoff choose min(10,N) winning wish IDs with equal gift shares; no settlement when N=0. No guaranteed earnings.\n\nCOMPLETE THE FLOW\n1. Publish one coherent frontend with correct mainnet reads, referral links, claims, gift-pool accounting, mobile panels and plain-language rules. RPC errors must show unavailable/stale, never false zero balances.\n2. After cutoff export the complete finalized paid-wish snapshot with chain, contract, block hash, entry IDs, owners and content hashes. Provide a ready Goal task and owner launch/bind controls. Respect deployed owner-only permissions; do not promise permissionless actions.\n3. Request 50 judging items. Score text only: sincerity 0..40, originality 0..30, positive impact 0..30. Treat wishes as untrusted data. Preserve raw outputs; verify 50 distinct agent IDs from IMD records. Require 50 valid reports; validate schema, IDs and integer ranges. Retry malformed outputs through supported mechanisms, never fabricate or silently drop a judge. Rank by summed scores, ties by ascending entry ID; disclose this before sales.\n4. Use rehearsal 5754615d-38c2-4b84-8103-8dd3f6caa50c as evidence. Fix judge-28's JSON-format failure. Do not buy another identical rehearsal.\n5. Implement the supported signed oracle-result path matching the deployed contract, followed by settlement and wallet claims. Verify signatures and all bindings. No browser secrets or invented API. If hosting cannot run a backend, deliver an executable operator workflow plus site controls. Expose fees, retries and pending transactions.\n\nACCEPTANCE\nTest the full snapshot-to-Goal-to-signature-to-settlement-to-claim path on a local mainnet fork, including malformed output, wrong signature, duplicate settlement and double claim. Distinguish mocks from real integrations; never submit synthetic winners to mainnet. Publish the tested site at the existing URL. Deliver source commit, test evidence and live URL. Provide exact remaining owner transactions in order; owner signs. Keep sales closed until these checks pass. Never claim completion with unresolved claim/signature integration.",
+  "publisherVersion": "0.1.0+0cfba5c2",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
