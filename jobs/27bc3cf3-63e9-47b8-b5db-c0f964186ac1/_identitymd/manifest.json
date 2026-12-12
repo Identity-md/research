@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "8278be9130c90cbe7f298962208fd7c8352068bf825980bd36ae0d8e8d045e03",
+  "artifacts": [
+    {
+      "bytes": 56937,
+      "hash": "04938de481d4f9d884f06f43fec99bf9c766a65239db4aa3e4a0e670e7215add",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "fd4a9f99b3fe0dced196745bd6f49929ac0854a87b1c54697a79ad8b8afc4e60"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "468e82a89b9bfe188ef46b055e2ea554bde626cc162630c20effb0fcc7e13fed",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-fable-5-2",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "fd4a9f99b3fe0dced196745bd6f49929ac0854a87b1c54697a79ad8b8afc4e60",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+6c47636f"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "c3f28ddd5cb10c11cbe2ceed3720edbf5fd90808fafdba495d01399973b93ce4",
+      "evaluation": null,
+      "findings": 0,
+      "model": "gpt-6-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "f2a246432edc8bdfbc41dc24a59a96e601a2aaaeb628d2e42cc1d3c5ca484df6",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "27bc3cf3-63e9-47b8-b5db-c0f964186ac1",
+  "objective": "Conduct an independent weekly accuracy and usability audit of https://quantumrace.net as of December 12, 2026.\n\nVerify all five networks: Bitcoin, Ethereum, Solana, BNB Chain and Hyperliquid. Review cards, View details, timelines, Briefing, Latest News and source links.\n\nCross-check every material claim against current primary sources, official announcements, GitHub repositories, protocol specifications and developer discussions. Look for subsequent corrections and missed developments from the past seven days.\n\nPay particular attention to Bitcoin SHRINCS, Ethereum Hegotá devnet-0 launch status, execution vs consensus targets, Solana recovery keys, BNB New L1 vs BSC and Hyperliquid's roadmap.\n\nDistinguish proposals, research, devnets, testnets and mainnet activation. Separate individual opinions from official commitments. Flag misleading deadlines, unsupported claims and outdated information.\n\nCheck desktop/mobile usability, broken links, feed relevance, duplicates and freshness.\n\nReport findings by severity (Critical, High, Medium, Low). For each issue provide the exact claim, evidence URL, publication date, explanation and suggested replacement text.\n\nPrioritize accuracy over speculation. Do not invent findings or assume missing evidence proves a claim false.",
+  "publisherVersion": "0.1.0+6c47636f",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
