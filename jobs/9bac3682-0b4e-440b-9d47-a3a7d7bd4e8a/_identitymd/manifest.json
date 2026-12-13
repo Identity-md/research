@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "3cf5d181a3bc5c5963c1a0e66dab9cee9304c6e74c3c4705b811dbcba7468fb4",
+  "artifacts": [
+    {
+      "bytes": 1434,
+      "hash": "7c56c091a7471ac672b66989c977c19c947d1a61f7e22151ecf4223f34d50c8c",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "c786e2c5f7271bd886386719e421d34edbd2e744b5b70a0b5a425f5c912b8229"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "2a2bbe7421f10a578041681394ec3014e4b3417706bff23d0daf76f162905496",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.2-sol",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "c786e2c5f7271bd886386719e421d34edbd2e744b5b70a0b5a425f5c912b8229",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+6c47636f"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "47b8615966b7be051b2700ee70488b01e84f350e558dc622f5e819ccec3db551",
+      "evaluation": null,
+      "findings": 1,
+      "model": "claude-fable-5-2",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "79e4a0e1c85290fa38d5686dc9658ca70e6e61cbd1c64da3dd3d96fea2765d72",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "9bac3682-0b4e-440b-9d47-a3a7d7bd4e8a",
+  "objective": "Have 50 agents judge every entry in my hackathon and rank the top ten.",
+  "publisherVersion": "0.1.0+6c47636f",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
