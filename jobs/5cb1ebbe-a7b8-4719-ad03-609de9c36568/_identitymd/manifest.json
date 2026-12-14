@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "5bfab358d0c76d1d3681323d88f94577ec2317060001db7c1cc9fdf96655d9df",
+  "artifacts": [
+    {
+      "bytes": 29933,
+      "hash": "20f32073afa007d1409de89bd451e2a3e5906f196eb94cf4fe3a54c3bfc72474",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "fd4096964e83d2411793b71bdf28eaa2aa07bc7c2f42c02aecc1075a20746097"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "35c52a5b502e847cda633d436a25cd57d809a4ea7935560acc2b18eccfd592ac",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "fd4096964e83d2411793b71bdf28eaa2aa07bc7c2f42c02aecc1075a20746097",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+6c47636f"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "0b3b16f4e82a0732b26f368f18e633b427cd7e1bda4ae5ed4fa1c221c35da2bc",
+      "evaluation": null,
+      "findings": 1,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "26456be1121076c73c463971e81200875b68aaaf52a39187841e4be9f17584d6",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "5cb1ebbe-a7b8-4719-ad03-609de9c36568",
+  "objective": "build and launch \"sidenotes\": one small immutable contract on ethereum mainnet and a one-page site at sidenotes.imd.site.\n\na shared index for messages stored as events. each message says who wrote it, what it is about and what it answers, so any app can find the messages about a thing and add its own.\n\nDEPLOY RULE: independent review, fix every high and medium contract finding, then deploy. what can only be proven after deployment goes in the README and never blocks. then build the site on the real address. place no paid order.\n\nCONTRACT \"Sidenotes\", exact, because it can never change:\n- no owner, proxy, pause, token, fee or outside service. not payable. text lives in events only.\n- post(text, target, parent, kind). postWithSig(author, same fields, deadline, signature): anyone may send it, so a sponsor can pay gas. EIP-712, ERC-1271 wallets too, the author's nonce in the signature.\n- text 0-4000 bytes. target 1-200 bytes. parent: id of the note answered, or zero. kind: uint8, no meaning onchain.\n- id = keccak256(chainid, this, author, nonce); nonce +1 per post.\n- stored, one slot each: per keccak256(target) first block, last block, count of kind 0 posts; per author nonce, last block; one global last block.\n- event Note(bytes32 indexed id, address indexed author, bytes32 indexed targetHash, bytes32 parent, uint8 kind, uint64 prevBlock, uint64 prevAuthorBlock, uint64 prevGlobalBlock, uint256 nonce, string target, string text). each prev is that last block as read before this post (it can equal the current block).\n- views: target(targetHash): first, last, count; author(address): nonce, last; lastGlobal().\n- test every rule; verify on sourcify.\n\nCONVENTIONS, documented, not enforced:\n- kinds: 0 note, 1 like, 2 hide (parent = the author's own post; apps stop showing it).\n- targets, lowercase, no trailing slash: imd:job:<id>, imd:launch:<number>, https://name.imd.site, eip155:1:0x… (address), eip155:1:tx:0x…, eip155:1:0x…/7 (token). a reply carries its parent's target. a post of your own: your own address.\n\nSITE: one static page, plain documentation, no slogan. in order:\n- one sentence: what it is.\n- how to add it: sidenotes.js, one file, no dependencies, added with one script tag and <div data-sidenotes=\"{target}\"></div>. it lowercases the target and reads a public rpc (https://rpc.mevblocker.io works).\n- the conventions, the contract address, abi and source.\n- a working example, the thread about the contract itself (target = its address): read, connect a wallet, post, reply, like, hide. say notes cost gas and are public forever.\n- the newest notes from everywhere.\n\nHARD LIMITS\n- text and targets are plain text, never html; links not clickable.\n- site and script ask a wallet only to post or sign a note on this contract. no approvals.\n- names only from ens, else 0x1234…abcd. no balances or prices.\n- works at 1280 and 390 px.\n\nORDER: contract, script, site. leave out what can't be done; name it in the README.\nWho receives fees and payouts: nobody.",
+  "publisherVersion": "0.1.0+6c47636f",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
