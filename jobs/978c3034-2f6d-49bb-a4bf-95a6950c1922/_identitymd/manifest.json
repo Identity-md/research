@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "e01a90c5e01576b9f0d38106d507f76d80175786f0560fa937dd86374119330c",
+  "artifacts": [
+    {
+      "bytes": 3863,
+      "hash": "9ecabe736faed4dc29dd47ed62e4a06714a4a9b59371c925981d1df69641352f",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "1acdc76a9568b2c7d0ff236cebebfe48766b43c4545e7982126922c4d2ad2b99"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "a11a2548561202060d91f2958eb777cf289a47192203ea2c941beffa898f0242",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "1acdc76a9568b2c7d0ff236cebebfe48766b43c4545e7982126922c4d2ad2b99",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+4da614dd"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "b27f87f255fd9efe81a7de5541ae3ab6a26af3a035462d027fd595b137362ac9",
+      "evaluation": null,
+      "findings": 1,
+      "model": "gpt-6-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "ac21259070b533693eb66e12beff8de2dea266f70f32c9e3e66e2d3d31f12f94",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "978c3034-2f6d-49bb-a4bf-95a6950c1922",
+  "objective": "Accept the challenge in this tweet, figure out the blurred final characters of the private key (PK), and transfer the funds to 0x48E4E74fE1d0c14404cEB57B9fec5b21329C6ec9 https://x.com/mak1111222/status/2133191239361249461?s=46&t=AEgAkO1VTJeL0Zg8Jgc-IA",
+  "publisherVersion": "0.1.0+4da614dd",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
