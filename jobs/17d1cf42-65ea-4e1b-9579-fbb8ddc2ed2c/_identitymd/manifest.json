@@ -1,0 +1,106 @@
+{
+  "acceptanceNote": "The judge's accepted audit report. Publication is not a guarantee that the audited code has no other defects.",
+  "artifactSetHash": "64a9a10ff35818e74ff6c730e8cceeb737171e16c48efaff20f53195dc887ef5",
+  "artifacts": [
+    {
+      "bytes": 66226,
+      "hash": "d63f13feb648d918a7fe71db38d98b6d0db4817440301266cb925c08164e5d83",
+      "mediaType": "text/markdown",
+      "name": "audit_report",
+      "path": "AUDIT.md",
+      "publishedPath": "files/AUDIT.md",
+      "submissionHash": "0711ffeaa45964eb5e03c128366c49b2a267d22814ab7963226758663ed71cf4"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "aca5d7170d77c72147e7ddef0b76eb06bcb563ed881e3a7084014913ffd5d25d",
+      "evaluation": null,
+      "findings": 11,
+      "model": "claude-fable-5-2",
+      "nodeKey": "audit_flow",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "1db3a45b4eaf874e3dd5f8cdee79c58b5f3957513ce012d30c87c11bcfd05836",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "62491201fe455e89aed88061fbf0829129b19dcdaa5db7c0351f2076d056da31",
+      "evaluation": null,
+      "findings": 10,
+      "model": "claude-fable-5-2",
+      "nodeKey": "audit_permissions",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "1dcb3e27fa6ad2e2b8f628887a90ef107377cf9724e76b479576d7ab73033abc",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "707624586655cf74d5de4fda43bf023a65c7c04fc91591b489b99cd88cf6bf83",
+      "evaluation": null,
+      "findings": 8,
+      "model": "claude-fable-5-2",
+      "nodeKey": "audit_economics",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "50533b2ca0316e0689dd342f648de6b2b8e6c65248325a0a787867c716d550ce",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "c4617da5f1fd5ce8112e5252446ab1d403e6d79885d877f44eb471695a0e5bb8",
+      "evaluation": null,
+      "findings": 11,
+      "model": "claude-fable-5-2",
+      "nodeKey": "audit_math",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "31e803cb20b59667d1d43426352e2573752937a4fe2a3811bd28798b3ceae95d",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "c2e167266d13dcf4799e5339055687439f82b9c239967df30587a4703733486f",
+      "evaluation": null,
+      "findings": 28,
+      "model": "claude-fable-5-2",
+      "nodeKey": "audit_judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "0711ffeaa45964eb5e03c128366c49b2a267d22814ab7963226758663ed71cf4",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "17d1cf42-65ea-4e1b-9579-fbb8ddc2ed2c",
+  "objective": "Audit https://github.com/lavinzco/MonsoonQuant",
+  "publisherVersion": "0.1.0+8ecac217",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "b22d4906ca8360cd3f0755b260480bcb0391a6ae",
+    "repoUrl": "https://github.com/lavinzco/MonsoonQuant.git"
+  }
+}
