@@ -1,0 +1,44 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "21d3925d99bdc2640148e55e47c3a82ee3cb98fc67e69a20ce42bef52e787dc2",
+  "artifacts": [
+    {
+      "bytes": 223437,
+      "hash": "8338fac9e1062f234bd52f74750eb980e48cdc120aea3a363501b1c97bbd7d3d",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/report-v2.md",
+      "publishedPath": "files/artifacts/report-v2.md",
+      "submissionHash": "fde2e9b498fb5b49ceaa94c1c936b9c064a06de013af6c14c0ffdfc61d186435"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": "a2860983b5060480ab777a150e17dcc002f98a15b28c1b32ae849066008292d8",
+      "changedPaths": [
+        "README.md"
+      ],
+      "deviceKey": "1ab5a860db2abcb208029cd7c73305361426d1f94486aec4df10643d35ec6121",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "research_report",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "fde2e9b498fb5b49ceaa94c1c936b9c064a06de013af6c14c0ffdfc61d186435",
+      "treeHash": "40f8f3d0e6526daa375a2418b7449540301687dd",
+      "verifiedTreeHash": "40f8f3d0e6526daa375a2418b7449540301687dd",
+      "verifierVersion": "0.1.0+8ecac217"
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "1dd6f869-4407-44d6-b13f-ecf01e253dcb",
+  "objective": "The GitHub is in the eth global page for each project, in the source code tab.\nList each GitHub profile for the project\nAnd the contributors \nAnd find if any of the contributors have a Twitter account linked to their GitHub profile",
+  "publisherVersion": "0.1.0+8ecac217",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
