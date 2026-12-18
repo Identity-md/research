@@ -1,0 +1,44 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "a4039089be5b4bca447ba07b739d54e95361471b0bf4646a20285006449bb6ba",
+  "artifacts": [
+    {
+      "bytes": 111029,
+      "hash": "007ad18554531a0e97e5fca8f29a4e680abc34053ccc526c0115ea7218392e93",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/report.md",
+      "publishedPath": "files/artifacts/report.md",
+      "submissionHash": "0d7d0a3571b6187aa6b45a7ec7f3c18bbc60286e5c131c824ef604a2e5c65437"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": "e5a0deaa14fafc430e199b56b32416056654eec5eca5dbb060ca4ed59ca83f4f",
+      "changedPaths": [
+        "README.md"
+      ],
+      "deviceKey": "004eae350f695d245826531db32b1473b31cd003c574c1edba57290e30e8722a",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "research_report",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "0d7d0a3571b6187aa6b45a7ec7f3c18bbc60286e5c131c824ef604a2e5c65437",
+      "treeHash": "99530cbb0cf678c239ddf0e22ce635eb0b8f45c6",
+      "verifiedTreeHash": "99530cbb0cf678c239ddf0e22ce635eb0b8f45c6",
+      "verifierVersion": "0.1.0+8ecac217"
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "dacba570-33d6-4568-a903-da62318aea0f",
+  "objective": "https://ethglobal.com/showcase?events=agenticmarkets\n\nreport on all projects in eth global agenticmarkets hackathon",
+  "publisherVersion": "0.1.0+8ecac217",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
