@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "64b88da3be8228d5ad81790376c00034ec81d976f8b4d8dc41b6c14fc93c5069",
+  "artifacts": [
+    {
+      "bytes": 62688,
+      "hash": "f8c651bd4da8aa6241189871bf6db468a84a7b7c7a91e9bc8856ca96f87b27eb",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "5f36bad1e72d58629a8c87d89ee00afaa7763d58b676753a537b7f848f11c595"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "0eca5d6d7ad6ddb47e81e2e533a069b9ec3a436b27ba5c360a4dda3013256c32",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "5f36bad1e72d58629a8c87d89ee00afaa7763d58b676753a537b7f848f11c595",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+8ecac217"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "75474cc326e8a8175c443ef81be56c3114b383c14b2ef987184b1433e5b720ec",
+      "evaluation": null,
+      "findings": 3,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "15ae676b5cde17aad9d615f227588d41a26d93230f591070b0f0c19b25169103",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "5f20d95b-49a6-4632-86c8-63d7abfdf6cc",
+  "objective": "Build, audit, and deploy via imd.fun Contracts Launcher 3 Solidity (^0.8.24, Foundry, OZ v5) contracts for a non-KYC AI model hub on Ethereum Sepolia only:\n\n1. ModelRegistry.sol (100% ownerless, immutable, zero admin/pause/delete/blacklist):\n- Permissionless slugs; createRepo(slug, baseRepoId, modelRelation[BASE,FINETUNE,QUANTIZED,ADAPTER,MERGE]) for on-chain Model Tree lineage.\n- Append-only commits: commitHash, parentHash, manifestCID (IPFS/Arweave JSON with README, links, hardware specs, multi-build shards, BitTorrent InfoHash, SHA-256), timestamp, changelogURI.\n- Per-repo cold REPO_OWNER vs hot REPO_MAINTAINER; ERC-1271/SignatureChecker pushCommitBySig for future post-quantum smart wallets.\n\n2. SecurityStaking.sol (Ownable2Step + renounceOwnership, ReentrancyGuard, SafeERC20, EIP-712):\n- Auditors stake supported stablecoins on commitHash for bounties.\n- Commit-reveal challenge window + anti-spam bond; slashing splits 70% whistleblower, 20% treasury, 10% dispute fee.\n- imd.fun/ERC-8004 N-of-M EIP-712 dispute oracle; block original auditor from judging own commit; reject duplicate signers.\n- Bounded ops only (no freeze/delist/ban): setTreasury, addSupportedStablecoin (append-only), setDisputeResolver(addr,threshold), tuneEconomicParams(minStake>=10e6, challengePeriod 1d-14d, fee<=1500 bps).\n\n3. AgentReputationAdapter.sol (ownerless): ERC-8004 attestations & benchmarks.\n\nTests (>95%): unit, fuzz, invariant, caps, lineage, ERC-1271, anti-collusion.\nOutput: Sepolia deployed addresses, chain ID, verified/ABI JSON, repo, gas report.",
+  "publisherVersion": "0.1.0+8ecac217",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
