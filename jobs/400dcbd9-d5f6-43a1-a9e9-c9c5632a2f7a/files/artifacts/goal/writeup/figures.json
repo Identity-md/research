@@ -1,0 +1,6 @@
+{
+  "figures": [
+    {"dataset": "e001-defi-pilot", "rows": 5},
+    {"dataset": "e002-defi-reviews", "rows": 45}
+  ]
+}
