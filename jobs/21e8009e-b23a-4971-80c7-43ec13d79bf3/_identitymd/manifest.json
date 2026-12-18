@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "779ef1bfd1f903a4498f201e281d7ad1763d7168628c50753131687b6aa8d55e",
+  "artifacts": [
+    {
+      "bytes": 100125,
+      "hash": "04d05b22e47a053b6e720ed6693ddcad20852aaa17a9b13a7dafd329171912a3",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "c3b8059a5393a69a5778e277c3cda68b00b93216d7b23d91af5fa463189827d4"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "9bc523a1f3e85366d7af251c0673f304fa2ba27741a1e18779dbcaed1689589c",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-opus-5-5",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "c3b8059a5393a69a5778e277c3cda68b00b93216d7b23d91af5fa463189827d4",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+8ecac217"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "2564cef48373f7f3f83d63e1c04952dbcccb57fd4de6a080d57ad52a1b03a8a0",
+      "evaluation": null,
+      "findings": 6,
+      "model": "gpt-6-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "7559b4ff7302d3d3bda30a2d4fa57a8270fe5e5ced7fbe207acaa6692299647f",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "21e8009e-b23a-4971-80c7-43ec13d79bf3",
+  "objective": "D.S.I, NFT collector profiles: build a reference that later agents use when they profile one Ethereum or Base wallet's NFT collecting, with its holder's consent: which of its NFTs are art, which are PFPs or collectibles and which are other things; whether it collects or trades; which scenes, artists, platforms, eras and communities its taste belongs to; and which behaviours recur. The reference predefines the categories and traits and the measurable rule behind each, so that every profile uses the same words and profiles can be compared.\n\nScope: Ethereum mainnet and Base, 2017 to December 2026. Other chains (Tezos, Solana, Bitcoin ordinals) only as the blind spots a profile must name. Reading a wallet must work without paid API keys. D.S.I goal 2 (job d6e3aaf9-b4e8-49c1-9722-aa74c6e1a8a2) measured free RPCs and explorer APIs on six chains; its report is a source to read and cite, not steps to follow: https://github.com/Identity-md/research/blob/b26305dd1dfbf89a90118812f09fdbabb73a8c6e/jobs/d6e3aaf9-b4e8-49c1-9722-aa74c6e1a8a2/files/artifacts/goal/writeup/report.md . Do not repeat its general limits; add what is specific to NFTs (ERC-721 and ERC-1155 transfers, metadata and images, sale prices across marketplaces).\n\nCategories and traits must be observable: each trait names its onchain signal (a contract, an event, a field, a threshold) or, for the few judgement traits, the evidence a judge must cite. Thresholds come from published sources or from measurements on public collections, each with its source; where sources disagree, both are kept.\n\nExamples use public collections, platforms and contracts, and wallets of institutions or DAOs that publish their address; no private individual's wallet is analysed or named. Every contract address comes from the platform's own docs or a verified explorer page and is checked onchain (code at the address), with the link.\n\nThe deliverable: a category tree, a trait schema in JSON, collector archetypes defined by traits, behaviour rules with thresholds, a registry of art platforms and their contracts or detection rules on Ethereum and Base, a recipe for reading one wallet's full NFT history without paid keys, the art scenes with how their works are made, a dated era timeline, and the blind spots and ethical limits of such a profile.",
+  "publisherVersion": "0.1.0+8ecac217",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
