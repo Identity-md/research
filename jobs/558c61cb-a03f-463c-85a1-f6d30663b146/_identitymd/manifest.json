@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "0a87652928c88e56c90601fc35eb8f2e168e0e9ba41ac636b0b009aaf545a276",
+  "artifacts": [
+    {
+      "bytes": 28486,
+      "hash": "a95337b8c0e453c7d5121e7f2641c154bd2f8d104c5e8d6a0892fd5d21ec14e5",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "4f7ccdc753b5b56a789fd1473896a8d0a79c1d40dc2e16e8b4e3775fa4cf46f9"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "12fbd676b21225124c5208843b9edf7dc22f02becfa0a26d7b7b80570e7fc634",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "4f7ccdc753b5b56a789fd1473896a8d0a79c1d40dc2e16e8b4e3775fa4cf46f9",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+8ecac217"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "5dc170d977094c92852bffdca7c9a128498e9ec1f07e7248e1709d562d0a03d0",
+      "evaluation": null,
+      "findings": 1,
+      "model": "gpt-6-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "9142e49b9f5f4e5211cdb9e59d0e6884512783b405111eb94a93e4a7161d89e6",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "558c61cb-a03f-463c-85a1-f6d30663b146",
+  "objective": "Build a Python 3.11+ CLI package (`modelhub-cli`) for the non-KYC AI model hub targeting Ethereum Sepolia (chainId 11155111) using the published 26d45bc ABIs.\n\nPinned Sepolia addresses (read/verify at runtime; support CLI/env overrides):\n- ModelRegistry: 0x733e096be00cd6c20ef0ee06258f4bf48ff3324b (ownerless, immutable)\n- AgentReputationAdapter: 0xfd79f7f9e45f8cdafa5950c000f3a83a83fac026 (ownerless, append-only)\n- SecurityStaking: 0xbdff2623234cc113f38011cffd5b0eb2c42a5ad5 (TREAT AS FROZEN/READ-ONLY BY DEFAULT)\n\nCore commands:\n1. `manifest build <dir> --out manifest.json`:\n   - Produce `modelhub.manifest/1` JSON with repo metadata, links, hardware specs, multiple builds/quantizations, indexed shards, byte sizes, SHA-256 checksums, and optional BitTorrent v1/v2 infoHash fields.\n   - Validate slug rules (3-96 lowercase ASCII, valid separators, alphanumeric ends) and manifest length bounds.\n2. `manifest verify <manifest.json> <dir>`:\n   - Recompute SHA-256 and sizes offline; report mismatches and missing shards.\n3. `pin <manifest.json> --provider <ipfs|arweave|dry-run>`:\n   - Upload/bundle manifest + README and return `manifestCID`.\n4. `repo create --slug <slug> --relation <BASE|FINETUNE|QUANTIZED|ADAPTER|MERGE> [--base-repo-id 0x...]`\n5. `commit push --repo-id 0x... --parent-hash 0x... --manifest-cid <cid> [--changelog-uri <uri>] [--via-eip712]`\n   - Support direct EOA tx and EIP-712 `pushCommitBySig` (ModelRegistry v1 domain, nonce, deadline, epoch).\n6. `attest submit` and `benchmark submit` targeting AgentReputationAdapter.\n7. `staking status` (read-only): print owner, treasury, resolver, supported tokens, and a prominent warning that staking is held pending v2 fixes (REL-01, same-commit voting, SS-02, SS-06). Block staking/challenge writes unless `--force-v1-staking` is explicitly passed.\n\nDeliverables:\n- Clean `pyproject.toml`, typed modules (`manifest.py`, `chain.py`, `eip712.py`, `cli.py`), ABI loader expecting the 26d45bc JSON files, `--dry-run` / `--send` gating, and `pytest` unit tests using mocked RPC/ABI fixtures (no hardcoded private keys or RPC URLs).",
+  "publisherVersion": "0.1.0+8ecac217",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
