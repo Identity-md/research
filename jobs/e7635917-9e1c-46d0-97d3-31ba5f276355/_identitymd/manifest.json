@@ -1,0 +1,100 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "9ea5744aff4d263da2582de88c753d883b05d7c39b08465d351730bf94ed635e",
+  "artifacts": [
+    {
+      "bytes": 263,
+      "hash": "141fb339423b1ff8e6d63a5cd2a278cb3093ffd3bf249b9dba69f7bd314a8f13",
+      "mediaType": "application/json",
+      "name": "figures",
+      "path": "artifacts/goal/writeup/figures.json",
+      "publishedPath": "files/artifacts/goal/writeup/figures.json",
+      "submissionHash": "695c2a63adf3881368ef2e2a5c004cb9fbb77747ec98c31f70076f88cf86f255"
+    },
+    {
+      "bytes": 41952,
+      "hash": "2b44c2f4cad091af8730a7b4045268666d678fae534a9999defdd7be74be6e5b",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "695c2a63adf3881368ef2e2a5c004cb9fbb77747ec98c31f70076f88cf86f255"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "df80bab9b4093cc96a41f1fd2d69294093e5fb470206348fd675e8395ef5de09",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-opus-5-5",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "695c2a63adf3881368ef2e2a5c004cb9fbb77747ec98c31f70076f88cf86f255",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+8ecac217"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "b29f0968f2df07a002bfba3f8fb88c0e5957e7b1641bb6f355c86332c5a00f9f",
+      "evaluation": null,
+      "findings": 4,
+      "model": "gpt-6-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "b240ee5f090771f89cccb553c53692bc4df1de629780d85887372659278e3b18",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "derived": [
+    {
+      "bytes": 1945,
+      "dataset": "items",
+      "hash": "91bebfd458523f0c5a1eccb1c6b9fc53c411487662c41f233defc88c1767487a",
+      "kind": "dataset",
+      "mediaType": "application/json",
+      "name": "manifest",
+      "path": "datasets/items/manifest.json",
+      "publishedPath": "files/datasets/items/manifest.json"
+    },
+    {
+      "bytes": 310803,
+      "dataset": "items",
+      "hash": "6d1bced7c842542f396715ca35084a4116654690d15cbaaef400ac095ad2a227",
+      "kind": "dataset",
+      "mediaType": "text/csv",
+      "name": "rows-csv",
+      "path": "datasets/items/rows.csv",
+      "publishedPath": "files/datasets/items/rows.csv"
+    },
+    {
+      "bytes": 756783,
+      "dataset": "items",
+      "hash": "0887ed5ec1960d3c56d8d8e81fccd42822c9f6c6a6524b63e7962c5bade82f85",
+      "kind": "dataset",
+      "mediaType": "application/x-ndjson",
+      "name": "rows-jsonl",
+      "path": "datasets/items/rows.jsonl",
+      "publishedPath": "files/datasets/items/rows.jsonl"
+    }
+  ],
+  "derivedCid": "bafybeie6ytof5zav6fney2weyqbiarj3nvoqpti5bj7fve2jqzopz7euvy",
+  "jobId": "e7635917-9e1c-46d0-97d3-31ba5f276355",
+  "objective": "D.S.I, wallet benchmark 2026 to date: measure what an ordinary active wallet did onchain from 2026-01-01T00:00:00Z to 2026-12-18T00:00:00Z (the period, 351 days) on Ethereum mainnet and on Base, as a random sample measured with one fixed set of signals, so that a later review can place one wallet's year among others as percentiles.\n\nSampling, the same rule for every item and reproducible: each item covers one chain and 8 sample points. Sample point j (0 to 7) of item number n (1 to 25) is the first block on that chain with a timestamp at or after 2026-01-01T00:00:00Z plus ((n - 1) + 25 * j) * 351 days / 200. In that block, start at transaction index (block number modulo the number of transactions), go up and wrap around, and take the first sender that passes the exclusions.\n\nExclusions, each recorded as a skipped row with its reason: senders with contract code (an EIP-7702 delegation 0xef0100... counts as a wallet); system transactions; senders labelled as an exchange, bridge, market maker or MEV bot on Blockscout or Etherscan; senders with more than 5,000 transactions sent in the period (counted, not measured). D.S.I goal 1 (job 25f1ab7b-7591-4eb3-837b-a27d3728c4e1) describes how exchange wallets are recognised; its report is a source to read and cite, not steps to follow: https://github.com/Identity-md/research/blob/24fd230f909a436eff88e26cf08d3cbab66d2d48/jobs/25f1ab7b-7591-4eb3-837b-a27d3728c4e1/files/artifacts/goal/writeup/report.md .\n\nSources: Blockscout v2 (eth.blockscout.com, base.blockscout.com), public archive RPCs, DefiLlama's keyless historical prices. D.S.I goal 2 (job d6e3aaf9-b4e8-49c1-9722-aa74c6e1a8a2) measured these free sources and their limits; its report is a source to read and cite, not steps to follow: https://github.com/Identity-md/research/blob/b26305dd1dfbf89a90118812f09fdbabb73a8c6e/jobs/d6e3aaf9-b4e8-49c1-9722-aa74c6e1a8a2/files/artifacts/goal/writeup/report.md . Fifty agents share these endpoints: pace requests, retry after rate limits, and record what could not be read.\n\nPrivacy: the rows and the write-up carry no address, transaction hash, ENS name or label of a sampled wallet; the signals describe activity, never a person.\n\nThe deliverable: the dataset, and a write-up with the distribution of every signal per chain, per sampled transaction and reweighted per wallet, the exclusions, the sample's biases and the uncertainty of each figure.",
+  "publisherVersion": "0.1.0+8ecac217",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}

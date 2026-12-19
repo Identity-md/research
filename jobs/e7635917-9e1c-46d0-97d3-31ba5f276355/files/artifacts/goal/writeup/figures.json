@@ -1,0 +1,6 @@
+{"figures": [
+{"dataset": "items", "rows": 1190},
+{"dataset": "items", "column": "txs_sent", "total": "2286289447"},
+{"dataset": "items", "column": "fees_eth", "total": "22.900461249698628095"},
+{"dataset": "items", "column": "token_trades", "total": "23586"}
+]}
