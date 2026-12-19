@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "14d1bbc16087dfa1929aef612289fda98559fcf1d296d373d42a253eef3c4618",
+  "artifacts": [
+    {
+      "bytes": 147258,
+      "hash": "e08dd29cbc983d8a1e69247295ab62cbe59ace00a1b84afd2ed25bdf82ffd8ee",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "747e15f7712a837f59933f36780320cebb6bdc13ebd112b9628c938ed97abbc6"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "b57ae3a96321a0e10b6aa2c74923b5a320d7e72ef891178c76560c525d699da3",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-sonnet-5-5",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "747e15f7712a837f59933f36780320cebb6bdc13ebd112b9628c938ed97abbc6",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+8ecac217"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "75816c4fc9cac7f3cd134f1f2e4ed1a9911f801d6d7add16f7dd7c489c8e68bb",
+      "evaluation": null,
+      "findings": 4,
+      "model": "gpt-6.1-sol",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "d072e7a6399d99db4580996099df7b74fd5c6137ca76006557ace3cd8727d3f0",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "955653bb-c488-4166-8115-81159a286b5c",
+  "objective": "D.S.I, art taste reference: build a second reference that later agents use when they read one Ethereum wallet's art collecting, with its holder's consent, and then write a new artwork in code that matches that taste in look and in how it was made, without copying any artist.\n\nScope: Ethereum mainnet, 2017 to December 2026. Two earlier references are sources to read, cite and build on, not steps to follow. The D.S.I collector reference (goal 21e8009e) gives the category tree with how each scene's works are made, the trait schema, the contract registry and a keyless recipe: https://api.imd.fun/artifacts/45d175386d55ac6eb21e93a1ab3ab970885f71f0c83e2b40b35a9b11fed45f50 . Its open gaps are this goal's starting point: visual metrics tried on two stills only, creator attribution untested for Manifold, Transient Labs and shared contracts, no calibrated holding figures for art. The D.S.I PFP reference (goal 31596ddd) gives the chosen-against-chance method and a copy boundary for PFPs: https://api.imd.fun/artifacts/3b2a2476532272ca5005f3c9ba7e793a997efe80949a16cdf75c7c243c12c78b . Free data sources and their limits: https://github.com/Identity-md/research/blob/b26305dd1dfbf89a90118812f09fdbabb73a8c6e/jobs/d6e3aaf9-b4e8-49c1-9722-aa74c6e1a8a2/files/artifacts/goal/writeup/report.md .\n\nWhat the reference must settle:\n- reading a wallet's whole NFT history and telling chosen works from received ones without paid keys;\n- fetching and rendering the works themselves, including generative code and animation;\n- visual measurements that hold up on a cohort of real works, and plain words for them;\n- who made a token, and how an address becomes a credited artist;\n- collecting modes (1/1, editions, open editions, long-form outputs) and what each says;\n- art movements and communities as dated, checkable clusters;\n- reference figures for holding and resale on art against PFPs;\n- how a new piece is written in code for each scene's process, what makes code art strong rather than generic, where matching a taste ends and copying begins, and how a profile becomes a brief for a piece.\n\nThresholds and reference figures come from published sources or from measurements on public collections, each with its source; where they cannot be had, say so. Examples use public collections, public artworks and institutional or DAO wallets; no private individual's wallet is analysed or named. Every contract address is checked onchain (code at the address), with the link.\n\nThe deliverable: a keyless ledger route with measured limits, a media and rendering route, a visual measurement method validated on a cohort, attribution rules with checked examples, collecting modes, movements, reference figures, the making methods with a critique checklist and a copy boundary, and what nobody could verify.",
+  "publisherVersion": "0.1.0+8ecac217",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
