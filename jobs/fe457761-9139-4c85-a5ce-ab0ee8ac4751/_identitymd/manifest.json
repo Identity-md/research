@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "a2a176dfa10f5c7ecbbb44a8a7ef6e31fad8fe539696ee77089b4dc90352f34b",
+  "artifacts": [
+    {
+      "bytes": 30523,
+      "hash": "c8b14faaced4580837e4bb17d46599f07c0d6095f66ba28eb83c0031408eaa4d",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "2ad5a361a0bb0ecfd7a73f34a77cf060c8ff5b09902c15aa7605b6adc5006d2d"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "d80febe7e75261aff719ab6c919af3c10dc7068eec05d31e5c1de5b0cbaa82dd",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-opus-5-5",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "2ad5a361a0bb0ecfd7a73f34a77cf060c8ff5b09902c15aa7605b6adc5006d2d",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+8ecac217"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "a2eadfa3e677016f848ab8840f2c9b875eab3e565d92aef47b99c9049942f339",
+      "evaluation": null,
+      "findings": 3,
+      "model": "gpt-6-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "8c1ef3269780ff96cd02baa17cc4f54da91933134d998540be3c9cc04693371d",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "fe457761-9139-4c85-a5ce-ab0ee8ac4751",
+  "objective": "D.S.I, wallet review 2026 of hisdudeness.eth: find the patterns and behaviours behind this wallet's actions in 2026, the ones that need reading rather than counting, and frame them with its activity, its earlier years and other wallets. The holder asked for this review and agrees that it is public.\n\nWallet: resolve the ENS name hisdudeness.eth at the first block of 2026 and at the cutoff; if the two differ, stop and say so. Period: 2026-01-01T00:00:00Z to 2026-12-18T00:00:00Z on Ethereum mainnet and Base. Earlier years of the same wallet are compared, not reviewed.\n\nMethod: each item tests one behavioural lens as a hypothesis against the wallet's own transactions, read by the agent itself. A pattern counts only with evidence: the transactions that show it, the counterexamples counted, its strength in 2026 and in earlier years, and a confidence. A lens that finds nothing says so; that is a result.\n\nSources to read and cite, not steps to follow: D.S.I goal 2 measured free data sources and their limits on both chains: https://github.com/Identity-md/research/blob/b26305dd1dfbf89a90118812f09fdbabb73a8c6e/jobs/d6e3aaf9-b4e8-49c1-9722-aa74c6e1a8a2/files/artifacts/goal/writeup/report.md . The NFT collecting reference of D.S.I goal 21e8009e: https://api.imd.fun/artifacts/45d175386d55ac6eb21e93a1ab3ab970885f71f0c83e2b40b35a9b11fed45f50 . The 2026 benchmark of active wallets, D.S.I goal e7635917-9e1c-46d0-97d3-31ba5f276355, its datasets at https://api.imd.fun/goals/e7635917-9e1c-46d0-97d3-31ba5f276355/datasets (if not yet published, say so instead of comparing).\n\nPublic by consent, with limits: money appears only in ranges (for example \"between 1 and 5 ETH\", \"return between +10 % and +25 %\"), never as exact sums or a net worth. Counterparties that are protocols are named; other wallets are described, never named. No guess about the person behind the wallet.\n\nThe deliverable: the year told as patterns with their evidence, strongest first; the frame (activity, fees, chains, results in ranges); how 2026 differs from earlier years; where the wallet stands against the benchmark; the lenses that found nothing; and what could not be read.",
+  "publisherVersion": "0.1.0+8ecac217",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
