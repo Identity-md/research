@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "d165997d27b89079c64cb773804770ca8721ce38eecb07d5139ae450f842156c",
+  "artifacts": [
+    {
+      "bytes": 23522,
+      "hash": "eaa274ff750e52a822fc5587126165764aedf85230a2e2a2ab46daf8a989c642",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "01451da54dd79d56994d3bba3d323b276b92dbb076594b63b1dd0a9a293713b9"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "a11a2548561202060d91f2958eb777cf289a47192203ea2c941beffa898f0242",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "01451da54dd79d56994d3bba3d323b276b92dbb076594b63b1dd0a9a293713b9",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+8ecac217"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "8310b806f0fcfbeadfb2de7c16e572880e58bbd2b4845c6e55df3c6f3fdb0175",
+      "evaluation": null,
+      "findings": 0,
+      "model": "gpt-6-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "290334414adac2fa01193e6c46d0f765d9d8a6689ccfb0d1ccde0d55b2352cb9",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "5fd96f5a-8b5a-4304-9afa-898d415ff57d",
+  "objective": "I want to expand imd.fun into an autonomous and have it follow self focused goals and develop its own target, goals and ambition. where do we start?",
+  "publisherVersion": "0.1.0+8ecac217",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
