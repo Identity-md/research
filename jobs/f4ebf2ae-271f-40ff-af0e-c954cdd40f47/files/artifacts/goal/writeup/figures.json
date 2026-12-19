@@ -1,0 +1,43 @@
+{
+  "figures": [
+    {
+      "dataset": "items",
+      "rows": 1269
+    },
+    {
+      "dataset": "items",
+      "column": "minted",
+      "total": "80537"
+    },
+    {
+      "dataset": "items",
+      "column": "chosen_bought",
+      "total": "713599888"
+    },
+    {
+      "dataset": "items",
+      "column": "sweeps_offers",
+      "total": "554356736"
+    },
+    {
+      "dataset": "items",
+      "column": "received",
+      "total": "915951159"
+    },
+    {
+      "dataset": "items",
+      "column": "sold",
+      "total": "2061"
+    },
+    {
+      "dataset": "items",
+      "column": "kept",
+      "total": "8984301"
+    },
+    {
+      "dataset": "items",
+      "column": "paid_eth",
+      "total": "535.653992100036306792"
+    }
+  ]
+}

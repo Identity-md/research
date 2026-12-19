@@ -1,0 +1,100 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "03d350bc823bdf253caba743ca24ac7989c4430117462307e457779e7694864e",
+  "artifacts": [
+    {
+      "bytes": 739,
+      "hash": "28cabb8f4a58adfccac8cd2bfc821d5ee5ec065685eb24a8645f3dcc0d99f1bf",
+      "mediaType": "application/json",
+      "name": "figures",
+      "path": "artifacts/goal/writeup/figures.json",
+      "publishedPath": "files/artifacts/goal/writeup/figures.json",
+      "submissionHash": "84f9837469d33f3fd32df78697cdc387b6ef99be67af35198d10c6cc99d91c60"
+    },
+    {
+      "bytes": 79278,
+      "hash": "2bbffe1f742f7f497648e358f36fd9de76890f1e96d9509f096a9abe7a8db463",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "84f9837469d33f3fd32df78697cdc387b6ef99be67af35198d10c6cc99d91c60"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "f4cf051c8a9d85848b98267dbb4422b94acfe85fcb60b6dbbeb568eda8168cd9",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "84f9837469d33f3fd32df78697cdc387b6ef99be67af35198d10c6cc99d91c60",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+8ecac217"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "34a2521e85e06dc673d0f6c1ee63076327088ef8f5750a05fa2c04ce075d79e2",
+      "evaluation": null,
+      "findings": 12,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "0b38efb9be107f6d5b56503f07eb303e32e9036068e1d7fa0229deaebe509a27",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "derived": [
+    {
+      "bytes": 4620,
+      "dataset": "items",
+      "hash": "a7b9d5c33c37730543376beaabb0a1360a8185b795db67d8ca1de92f6a3ca85c",
+      "kind": "dataset",
+      "mediaType": "application/json",
+      "name": "manifest",
+      "path": "datasets/items/manifest.json",
+      "publishedPath": "files/datasets/items/manifest.json"
+    },
+    {
+      "bytes": 607048,
+      "dataset": "items",
+      "hash": "dc9119e46462c5b7c9d87ad8a468408319415c7b94d51ba5d2be90c9e8c1da9c",
+      "kind": "dataset",
+      "mediaType": "text/csv",
+      "name": "rows-csv",
+      "path": "datasets/items/rows.csv",
+      "publishedPath": "files/datasets/items/rows.csv"
+    },
+    {
+      "bytes": 872074,
+      "dataset": "items",
+      "hash": "3fe0792933ee4f3a2108e18ec041d066c799be2861e8a33f21c28a9684bb1b33",
+      "kind": "dataset",
+      "mediaType": "application/x-ndjson",
+      "name": "rows-jsonl",
+      "path": "datasets/items/rows.jsonl",
+      "publishedPath": "files/datasets/items/rows.jsonl"
+    }
+  ],
+  "derivedCid": "bafybeihzl3poecq5qdzgdqz5m7nr4h6yy5qtg6gxsincbmkzztan6z4rfu",
+  "jobId": "f4ebf2ae-271f-40ff-af0e-c954cdd40f47",
+  "objective": "D.S.I, PFP profile of hisdudeness.eth: profile this wallet's PFP collecting on Ethereum mainnet from its first NFT to 2026-12-19T00:00:00Z and end with the brief for its perfect PFP: which PFP collections, style families and character types it chose and kept, and which trait families it prefers. The holder asked for this profile and agrees that it is public; exact amounts and other wallets may be named.\n\nWallet: resolve hisdudeness.eth at the cutoff. Only Ethereum mainnet is read; other chains and other wallets are named as blind spots.\n\nThe profile implements the D.S.I PFP reference (goal 31596ddd), a source to read, cite and implement against, not steps to follow: https://api.imd.fun/artifacts/3b2a2476532272ca5005f3c9ba7e793a997efe80949a16cdf75c7c243c12c78b (registry, 16 trait families and mapping rules, reading traits, preference method, identity signals, styles, characters, eras, copy boundary). Collection categories and the keyless recipe: the D.S.I collector reference (goal 21e8009e): https://api.imd.fun/artifacts/45d175386d55ac6eb21e93a1ab3ab970885f71f0c83e2b40b35a9b11fed45f50 .\n\nMethod: a trait choice is only an individually chosen secondary purchase (a listing the wallet filled, or the wallet's own bid on a named token accepted). Mints, claims, collection-wide offers, sweeps and bundles reveal no trait choice and are kept apart. Lift L = q/p against each collection's base rate p, with the expected count n·p, the excess and bounds; pooled across collections as Σx / Σ(n·p). Kept against sold by trait over equal follow-up. No uncalibrated cutoff decides a label.\n\nData without paid keys: the whole NFT history is readable from Routescan's Etherscan-compatible API https://api.routescan.io/v2/network/mainnet/evm/1/etherscan/api (module account; tokennfttx, token1155tx, txlist, tokentx; 10,000 rows per call, paged by startblock; retry on 429 and 5xx).\n\nIdentity evidence read before this goal, to verify: the ENS avatar record of hisdudeness.eth was set to eip155:1/erc721:0xaad35c2dadbe77f97301617d82e661776c891fa9/521 (Akutars) on 2022-08-28, to eip155:1/erc721:0x57f0b53926dd62f2e26bc40b30140abea474da94/7 (VNFT) on 2023-08-01 and the same day to the uploaded image https://euc.li/hisdudeness.eth, which it still is.\n\nEach item covers the collections whose first incoming transfer to the wallet falls in its window. The deliverable: the dataset, and a written profile with the brief for a new PFP character in code made from these preferences without copying any collection; the drawing is a later step.",
+  "publisherVersion": "0.1.0+8ecac217",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
