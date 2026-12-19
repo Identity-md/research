@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "bad941c93c46e6b9dbd93900cf927e3cd6dde548b28f4c42478ce05f98696ed5",
+  "artifacts": [
+    {
+      "bytes": 59925,
+      "hash": "29f24c7adeaa94a852cbd8e450f48421680cb4bbbb191508a05b18a98978b022",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "7814f89f1e5c764afe5d41293a4fc50cc8a26ad9c74693338dc1573fb7552e30"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "5739ce0d803a43cdf1c1f07f89068041652b5527d38c46f74bacb730a95973e7",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-opus-5-5",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "7814f89f1e5c764afe5d41293a4fc50cc8a26ad9c74693338dc1573fb7552e30",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+8ecac217"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "313844d2b9a5b66c1250699a4c40016870d69a1cd2979f8ac36a18c325795bc0",
+      "evaluation": null,
+      "findings": 24,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "347f67dba6ec695b14dc955f2ddd315544dc2f380b1ac92b4a029ec458449532",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "f02aab8c-3fa9-47fb-9d65-a858c2588806",
+  "objective": "D.S.I, art profile of nfthek.eth: profile the art and cultural taste shown by the NFTs of nfthek.eth on Ethereum mainnet, from its first NFT to 2026-12-19T00:00:00Z: which works, scenes, artists, platforms, collecting modes and movements it holds or held, how they were made, and what they look like, measured. No artwork is made in this goal; it ends with the evidence record a later piece would be briefed from. The holder asked for this profile and agrees that it is public; exact amounts may be stated.\n\nnfthek.eth is the holder's vault wallet for art NFTs: most of its works were moved there from the same holder's wallet hisdudeness.eth. Treat a move from hisdudeness.eth as the holder's choice to vault a work as art (safekeeping can also drive it), and trace each moved work back to how hisdudeness.eth acquired it (own mint, listing purchase, accepted offer, received). Art that hisdudeness.eth acquired and never moved is the comparison set for that choice. No other wallet is linked.\n\nMethod: the D.S.I art taste reference (goal 955653bb) is a source to read, cite and implement against, not steps to follow: https://api.imd.fun/artifacts/e08dd29cbc983d8a1e69247295ab62cbe59ace00a1b84afd2ed25bdf82ffd8ee . Its classification and visual-eligibility rules (only revealed picks vote on looks), media and render protocol, visual recipe A–L at 512 px with its settings stated, plain-word levels A–D, attribution columns and evidence levels, collecting modes, lift on long-form features, movements, and its copy boundary. Category tree, trait schema and registry: the D.S.I collector reference (goal 21e8009e): https://api.imd.fun/artifacts/45d175386d55ac6eb21e93a1ab3ab970885f71f0c83e2b40b35a9b11fed45f50 . No uncalibrated cutoff decides a label.\n\nData without paid keys: Routescan's Etherscan-compatible API https://api.routescan.io/v2/network/mainnet/evm/1/etherscan/api (tokennfttx, token1155tx, txlist, tokentx; contractaddress narrows to one contract; at most 10,000 rows per call, so restart at the last block; retry on 429 and 5xx). Keep distinct-token counts and ERC-1155 quantities in separate fields.\n\nEach item covers either the collections whose first arrival at nfthek.eth falls in its window, or one lane across the whole vault. The deliverable: a written art profile with per-collection tables, the vault against what stayed in the hub, measured looks with settings, attribution at stated evidence levels, and the profile-to-brief evidence record.",
+  "publisherVersion": "0.1.0+8ecac217",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
