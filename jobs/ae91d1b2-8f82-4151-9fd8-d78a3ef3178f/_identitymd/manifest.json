@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "2c08225593a4568cf9a83c3c9a6e53ce4842262263d1ede18cf4cbab11fa5961",
+  "artifacts": [
+    {
+      "bytes": 79437,
+      "hash": "4047f065c05b1dd1aea4e98387462988206319d0222b49c2c8b05c366226db63",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "3a435b2d04c90a50f996c7d2a66b975814cdb0d25c38d0d48aedd6608a39954c"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "f42f27bce9bb7fc5251ad781c221ee157406ba6f3ed5767a0fd8420eec11c54a",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "3a435b2d04c90a50f996c7d2a66b975814cdb0d25c38d0d48aedd6608a39954c",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+8ecac217"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "75bef36d3764a9399bc8b2cdb975c6642d3293d9193c392eb127636a891dbd48",
+      "evaluation": null,
+      "findings": 7,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "95da7f52be15aad5b922062f9bf33bfc208adde20062f284b159b7c78ea74bb9",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "ae91d1b2-8f82-4151-9fd8-d78a3ef3178f",
+  "objective": "D.S.I, PFP profile of hisdudeness.eth and 4 more wallets of the same holder: profile the PFP collecting of these Ethereum wallets as one collector, from the first NFT to 2026-12-19T00:00:00Z, and end with the brief for that collector's new PFP. The holder asked for this profile, declares these wallets as theirs, and agrees that it is public; exact amounts and these wallets may be named.\n\nWallets: hisdudeness.eth, nfthek.eth, cryptofrogs.eth, pawai.eth, 0x0D272A15684329D2a812e4A66C6E86a8Fcd2D005. Resolve each ENS name at the cutoff. A transfer between two of these wallets is a move inside the collection, never an acquisition or a sale; an NFT is acquired when it first enters any of them from outside and leaves when it exits all of them. Only Ethereum mainnet is read; other chains and other wallets are named as blind spots.\n\nMethod: the D.S.I PFP reference (goal 31596ddd) is a source to read, cite and implement against, not steps to follow: https://api.imd.fun/artifacts/3b2a2476532272ca5005f3c9ba7e793a997efe80949a16cdf75c7c243c12c78b . A trait choice is only an individually chosen secondary purchase (a listing filled, or the holder's own bid on a named token accepted); mints, claims, collection-wide offers, sweeps and bundles reveal no trait choice and are kept apart. Lift L = q/p against each collection's base rate, with the expected count n·p, the excess and bounds; pooled across collections as Σx / Σ(n·p). Kept against sold by trait over equal follow-up. No uncalibrated cutoff decides a label. Collection categories and the keyless recipe: the D.S.I collector reference (goal 21e8009e): https://api.imd.fun/artifacts/45d175386d55ac6eb21e93a1ab3ab970885f71f0c83e2b40b35a9b11fed45f50 .\n\nData without paid keys: Routescan's Etherscan-compatible API https://api.routescan.io/v2/network/mainnet/evm/1/etherscan/api (tokennfttx, token1155tx, txlist, tokentx; at most 10,000 rows per call, so restart at the last block; retry on 429 and 5xx). Count distinct tokens and ERC-1155 quantities separately.\n\nPlanning: size each wallet's history first, then split the work into items small enough to finish, by wallet and time span at about 40 collections each; give every collection with an acquisition exactly one item, and rerun items that fail or come back incomplete before the write-up.\n\nThe deliverable: the profile (chosen against received, collections, styles and characters, trait families with lifts and bounds, kept against sold, identity signals including ENS avatar records, eras, coverage) and a section headed exactly \"Brief for the new PFP\": the character, one value per trait family with the measurement behind it, drawing notes and the copy boundary.",
+  "publisherVersion": "0.1.0+8ecac217",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
