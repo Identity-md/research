@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "3db84323b30517ed02139e5f25c88ff0d88dfcf2c319508ea4d3264cef21aa77",
+  "artifacts": [
+    {
+      "bytes": 19509,
+      "hash": "b8bb80065d5885d29957419bd35e433bd603019a216a15597558691004add552",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "babc14b67105177935dd1ebb44c0333a5c25cf69be0af90bab942c9aedb24a8e"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "43eaeedfc1287bf117b41b839bcb80bcc54ead052d1dc533fd7d76422daeaedd",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "babc14b67105177935dd1ebb44c0333a5c25cf69be0af90bab942c9aedb24a8e",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+8ecac217"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "c4f696e22e7a36f7235c9baaeaec7a27f0a1cc13d82b8d61e1e9f7b019d5015b",
+      "evaluation": null,
+      "findings": 3,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "42075bcfa707045d84ce0813b32cda7d1a2d1a4ed0cdb7707f5c2421f71b4737",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "de868cfb-49a7-443f-85ec-709339628e05",
+  "objective": "Publish an existing static site. Website only: do not change the app's code, design or behaviour.\n\nSource: https://github.com/identity-md-launches/goal-3809-build-modelhub-web-static-ipfs-deployabl at commit 4056e5b3723b90ff039aa8acbc111d35b8505c88 (main). It is modelhub-web: Vite + React, hash routing, relative paths, no backend, read-only on Ethereum Sepolia. It is already tested and verified at this commit.\n\nBuild exactly like this, with Node 22:\n  node scripts/restore.mjs\n  npm run build\n  node release/verify.mjs\nLeave all VITE_ variables unset: the defaults in src/settings.ts are the tested ones (RPC https://ethereum-sepolia-rpc.publicnode.com, IPFS gateway https://gateway.pinata.cloud/ipfs/). verify.mjs must print \"OK: dist/ matches release/manifest.json\". Stop and report if it does not.\n\nPublish the dist/ directory unchanged (index.html + assets/, no rebuild, no minify, no injected scripts or analytics):\n1. Pin dist/ to IPFS as a UNIXFS directory, CIDv1. Expected CID (from release/manifest.json): bafybeih2up7nbko4fpad6ffaixzua76mvivjk34fjskaa5blwgcoxcfckq. Report the CID you get; if it differs, say why.\n2. Host it on an imd.site subdomain, e.g. modelhub.imd.site.\n\nCheck after publishing, and report what you saw:\n- the site opens through the imd.site URL and through an IPFS gateway URL with the CID (under a subpath);\n- #/ lists models from Sepolia;\n- #/model/0x60b4db8204edba600219df0d07243a9edca6b897717d8c58a498263a15c878ee shows the model card, and its Files tab shows \"Manifest verified\";\n- no errors in the browser console.\n\nDeliver: the imd.site URL, the CID, a gateway link, and screenshots of those pages at 1280px and 390px.\n\nSite name: modelhub",
+  "publisherVersion": "0.1.0+8ecac217",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
