@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "1b17eeebdc5837d717a1572241638f8e7ce80db49369f4c0f5703d076ffa63fa",
+  "artifacts": [
+    {
+      "bytes": 159946,
+      "hash": "3b2a2476532272ca5005f3c9ba7e793a997efe80949a16cdf75c7c243c12c78b",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "93fe2fca564c451f16ca89bf8b92e794ae4b04a7c6ac34ed97f92301e8f3cf46"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "cf6f08a25e9881614df6221a6206ee4397e336b72a65b39fb9c3fe6549ebc829",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "93fe2fca564c451f16ca89bf8b92e794ae4b04a7c6ac34ed97f92301e8f3cf46",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+8ecac217"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "4da6f731051938240155da31c387e18f90ff6acc9847fadfbeda1451d44b0ea5",
+      "evaluation": null,
+      "findings": 17,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "41bbe44b71ef9e1ce4fabb320b17ca7479d732ecd6d12a35aed66ed1ef8dd940",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "31596ddd-8de6-41e3-8087-971f969ef59b",
+  "objective": "D.S.I, PFP taste reference: build a reference that later agents use when they read one Ethereum wallet's PFP collecting, with its holder's consent: which PFP collections, styles and characters it is drawn to, and which traits it prefers, and how a new PFP character matched to that taste can be made without copying any collection.\n\nScope: Ethereum mainnet, 2017 to December 2026. Art collecting is covered elsewhere: the D.S.I collector reference (goal 21e8009e) is a source to read, cite and build on, not steps to follow, for its category tree, contract registry and keyless recipe: https://api.imd.fun/artifacts/45d175386d55ac6eb21e93a1ab3ab970885f71f0c83e2b40b35a9b11fed45f50 . Free data sources and their limits: https://github.com/Identity-md/research/blob/b26305dd1dfbf89a90118812f09fdbabb73a8c6e/jobs/d6e3aaf9-b4e8-49c1-9722-aa74c6e1a8a2/files/artifacts/goal/writeup/report.md .\n\nWhat the reference must settle:\n- the PFP collections that matter, each with contract, supply, year, style, trait types and license, checked onchain;\n- one taxonomy of trait families across collections (for example headwear, eyes, mouth, skin or species, clothing, accessory, background, special), with rules that map each collection's trait names onto it;\n- how to measure a wallet's trait preference: traits of tokens bought on the secondary market are chosen, traits of minted tokens are mostly chance; preference as over-representation against each collection's base rate; holding and selling by trait; identity signals such as an ENS avatar record that points to an NFT;\n- what research says about rarity against looks;\n- PFP style families, character types and culture eras;\n- licenses, CC0, and where using a trait family ends and copying a collection begins;\n- how PFP characters are made (layered traits, pixel art, onchain SVG) and how a new one can be written in code;\n- whether currently listed PFPs matching a taste can be found without paid keys.\n\nThresholds and base rates come from published sources or from measurements on public collections, each with its source; where they cannot be had, say so. Examples use public collections and institutional or DAO wallets; no private individual's wallet is analysed or named. Every contract address is checked onchain (code at the address), with the link.\n\nThe deliverable: a collection registry, the trait-family taxonomy with its mapping rules, the preference method with its formulas, style and character families, culture eras, the copy boundary, generation methods, market-matching feasibility, and what nobody could verify.",
+  "publisherVersion": "0.1.0+8ecac217",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
