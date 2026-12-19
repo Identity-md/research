@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "49dc5a5bf6bed933d64f6b31ce73f96d737c95ccfcbe4f5c4dbc68c0b9d18a76",
+  "artifacts": [
+    {
+      "bytes": 33470,
+      "hash": "ca5aeb3be0dcc676c6c9ef07807341a22e576cc4a22c99563357e6e40224b8d5",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "60dcaeef483a0dbcbf7c4778c86b81f76eb228e696ea404c5bd50dc7b5df687e"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "2a2bbe7421f10a578041681394ec3014e4b3417706bff23d0daf76f162905496",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "60dcaeef483a0dbcbf7c4778c86b81f76eb228e696ea404c5bd50dc7b5df687e",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+8ecac217"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "a8006a8757108cd3647216ebd86c2090b0bc72181e8c1b87351e2c9dcc0b7c75",
+      "evaluation": null,
+      "findings": 1,
+      "model": "claude-fable-5-2",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "bb644029643ded169c73710fe24057598104cbac10b022943034a484b133f1c7",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "d8424b59-62e4-42fd-bdb0-9f144efa016a",
+  "objective": "Build modelhub-archiver: a Python 3.11 service that mirrors popular open models from Hugging Face into the non-KYC model hub on autopilot, using modelhub-cli for every step.\n\nCLI: pip install \"git+https://github.com/khaed1/claude@52fa7147737b82518e279953b16fff5dee46dcd4#subdirectory=modelhub-cli\". Call it as a subprocess and parse its JSON stdout. Don't fork or reimplement it.\n\nReferences (same commit):\n- CLI docs: https://github.com/khaed1/claude/tree/52fa7147737b82518e279953b16fff5dee46dcd4/modelhub-cli/docs\n- Full manual run on SmolLM2-135M (commands, CIDs, txs, timings): https://github.com/khaed1/claude/blob/52fa7147737b82518e279953b16fff5dee46dcd4/imd/hf-archive/README.md\n\nPipeline per model, each stage recorded so a crash resumes where it stopped:\n1. Discover: HF /api/models sorted by downloads (config: limit, pipeline tags, min downloads, max bytes per repo).\n2. hf import preview, then --download (licence allowlist and HF hash checks happen there; a refusal is logged and skipped, never overridden).\n3. torrent create --write-manifest (trackers from config); copy the .torrent to a watch folder for an external seeding client.\n4. filecoin upload --send --parallel 4 --https-mirrors --write-manifest; --fund only within budget.\n5. pin: build the bundle with pin --bundle-out, upload it (Kubo via pin --provider ipfs, or Pinata pinFileToIPFS with cidVersion 1), and refuse unless the returned CID equals the CLI's.\n6. Registry on Sepolia: read repoIdOf(slug) and headOf with web3 and the CLI's pinned ABI (modelhub_cli/abis); repo create --relation BASE if absent, then commit push with the head as parent.\n\nRules:\n- Slugs stay archive/<owner>/<name> as the CLI makes them.\n- A new HF commit on an archived repo becomes a new registry commit; an unchanged one is skipped.\n- A denylist file (repo ids) is honoured before any download, and takedowns stop re-archiving.\n- No keys anywhere: Sepolia and Filecoin signing go through wallet RPC URLs (--rpc-url), like the CLI.\n- Budgets in config: USDFC per month, ETH gas per day, bytes per day, disk high-water mark. The run stops cleanly when one is reached.\n- Default is dry-run (plan only); spending needs --send.\n- Local files are kept while seeding is configured, else deleted after a verified upload.\n\nState: SQLite with one row per (repo, HF commit) holding the stage, sizes, infoHash, PieceCIDs, bundle CID, tx hashes, costs and the last error. Commands: run, status, retry <repo>, report (JSON).\n\nDeliver:\n- typed code (mypy --strict);\n- pytest with fakes for HF, the CLI and chains (no network), covering resume after each stage, budget stops, denylist, CID mismatch and new-revision commits;\n- a README runbook;\n- a systemd timer and a Dockerfile;\n- an e2e script for Calibration and Sepolia with 2 small models (under 1 GB) that the requester runs with their own wallet RPCs, printing tx hashes, CIDs and timings.\n\nOut of scope: a BitTorrent client, frontend changes, contract changes, mainnet.",
+  "publisherVersion": "0.1.0+8ecac217",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
