@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "0756558af13463fa3234353cd647f2c2c42e0e0f09b82de9436e1d7eae46c6c4",
+  "artifacts": [
+    {
+      "bytes": 63968,
+      "hash": "335bc7748251c4557d0e3d01521ffba6a8412ff6412ad5748d6c0cf82ec1aa75",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "685f39f5260f6bbd893c0773b30488593f4c9102c95994e67b2d3ecf9f8ba879"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "0eca5d6d7ad6ddb47e81e2e533a069b9ec3a436b27ba5c360a4dda3013256c32",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-fable-5-2",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "685f39f5260f6bbd893c0773b30488593f4c9102c95994e67b2d3ecf9f8ba879",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+23681d0c"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "970da38f1d564250f87c22c648c051558ffcf5ea71902aa5a0a8c81cc30194db",
+      "evaluation": null,
+      "findings": 1,
+      "model": "claude-fable-5-2",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "3d894f64570530173ac75a8879301064eb39f23747f65ed2162765a760c65b8e",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "e08f78fc-5b48-4d4e-a99f-39ac958ee13c",
+  "objective": "Research a self-hosted AI-assisted studio for an original Turkish sci-fi comedy series on YouTube. Deliver one detailed Turkish engineering report with reproducible commands. Research only. No deployment, server access, extra jobs, purchases or publishing.\n\nTarget Ubuntu 24.04 x86_64 VPS, 4 AMD EPYC vCPU, 15 GiB RAM, 116 GiB free disk, no visible GPU, FFmpeg and Docker present. Other services share the host. Plan for 3 threads and 8 GiB initially. After downloads, all production must run locally without paid APIs, credits, cloud GPUs or online inference.\n\nGoal: polished stylized cinematic 3D with expressive recurring characters, real skeletal motion, facial acting, contact with props, depth, lighting and camera cuts. Exclude slideshows, still-image warping and stick figures. Study Rick and Morty only for general pacing, absurd science and escalating consequences. Create original characters, voices, plots and sets. Use only owned or licensed training data.\n\nCompare and rank:\n1. Blender headless Cycles CPU + Python, baked lighting, denoising, reusable rigs, actions, IK and sets versus local video generation. Identify GPU-only tools and realistic quality limits.\n2. Turkish TTS including Pocket TTS Turkish, Seslen and Piper. Compare emotional range, stability, latency, pronunciation and two distinct voices on identical Turkish lines. Compare Rhubarb phonetic with forced alignment for Turkish visemes mapped to Blender shape keys.\n3. Local script models, series bible, continuity checks, shot JSON, procedural blocking, gestures, gaze, camera, sound effects, music, loudness, subtitles and FFmpeg assembly. Compare retrieval vs fine-tuning. Identify necessary human work.\n\nVerify official repos, releases, model cards, CPU support, RAM, disk, dependencies, licenses and monetized YouTube rights for code, weights, voices, assets and audio separately. Cite direct links. Flag unknowns. Pick one compatible stack and a fallback.\n\nDesign a 20-second 720p24 pilot: two characters, one room, three shots, dialogue, a prop handoff and a visual punchline. Include an original script, shot JSON and benchmark commands for 24 representative frames and voice samples. Estimate 20s, 1min and 5min render budgets from stated assumptions. Separate measurements from estimates. Never invent tests.\n\nProvide pinned install steps, file layout, resource limits, resumable queue, rollback, offline smoke tests, quality checks and a phased plan to 1080p. End with a clear go/no-go for this VPS and optional use of an existing home GPU.",
+  "publisherVersion": "0.1.0+23681d0c",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
