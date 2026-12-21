@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "6f691fb8966aa06ad857efbd8d881022b1a7315e99535040b7c84c4e3e132b3d",
+  "artifacts": [
+    {
+      "bytes": 101521,
+      "hash": "55fe9e8022765bae965f70748c74fc587c1de8b473f032e0c61431f6e03245ca",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "b2749ca14c1baef6a1f8610ce4deff34746dbacb6b32ce0b62a08e4b27a1f25a"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "4ba44f3d5ab7b010895a775f74901bfc7f9cae8f3ed681e13f9731833d860428",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "b2749ca14c1baef6a1f8610ce4deff34746dbacb6b32ce0b62a08e4b27a1f25a",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+23681d0c"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "7c0191a32541eb746c94deddf06264811dcb25a6c776b6b15a4a6ef0ff78717d",
+      "evaluation": null,
+      "findings": 11,
+      "model": "claude-fable-5-2",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "5882953b92cbcb09073fa938cf7901e46d8e90bff57b442906137e19b44eccd0",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "4efee546-da64-4ad5-8910-edbf50e25e24",
+  "objective": "D.S.I, open LLMs in December 2026: an up-to-date, tested guide to the newest open-source and open-weight language models (text, code, reasoning, vision-language; embedding and speech models where relevant): which one to pick for which use, effort, cost and hardware when it runs locally.\n\nCover models released or updated in 2026; older ones only where still best in a niche. For each shortlisted model: maker, date, total and active parameters, context length, licence (open source or open weights, commercial limits), memory needed at 4, 8 and 16 bit, supported runtimes (llama.cpp, Ollama, LM Studio, MLX, vLLM, SGLang), and benchmark results from independent sources beside the maker's own, each dated, with contamination caveats.\n\nUse cases: coding and coding agents, tool calling and agents, reasoning and math, chat and writing, German and other European languages, long documents and RAG, vision, small on-device models, embeddings and rerankers, speech. Hardware tiers: CPU-only server with 8-16 GB RAM; PC with 32-64 GB RAM; Apple Silicon 16-128 GB; one consumer GPU with 8-32 GB VRAM; a 2-4 GPU workstation; 80 GB+ datacenter GPUs. Setup effort in three steps: one command (Ollama, LM Studio), an afternoon of tuning (llama.cpp, MLX), an operations job (vLLM or SGLang on several GPUs).\n\nThe reality check is the core, in three parts. Quality: one shared test set the lead fixes in round 1 (a few short tasks per use case, each with a scoring rule), run on every shortlisted model by at least two items through a hosted endpoint serving the same open weights (name the provider and the precision). Memory: computed from the published file sizes per quantisation plus the cache for a stated context, checked against independent reports. Speed: tokens per second for prompt and generation only from independent published measurements that state their hardware, conflicting figures side by side. Never guess a number; say what was blocked and why.\n\nCosts per tier: hardware price, power per million generated tokens, the cheapest hosted price for the same weights, and a closed frontier model as reference.\n\nUse the whole budget, 50 items in 5 rounds. Example plan: round 1 maps releases and leaderboards and fixes the shortlist and the test set; round 2 runs the test set on each shortlisted model; round 3 repeats the top models in a second, independent run, and items that did not test a model challenge its claims; round 4 ranks per use case and hardware tier and works out costs; round 5 fills the gaps.\n\nSources: model cards, papers, runtime docs, independent leaderboards and measured reports that state their hardware; each claim linked and dated.",
+  "publisherVersion": "0.1.0+23681d0c",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
