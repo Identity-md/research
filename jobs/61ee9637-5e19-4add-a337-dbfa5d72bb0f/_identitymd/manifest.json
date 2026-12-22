@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "8b2493fd97e2b16617e69678de5dde489915ec64aae01bf911aa89dc4511aa53",
+  "artifacts": [
+    {
+      "bytes": 63865,
+      "hash": "47f38103c3fd0093fb42d087fc61861f80b517ef0c155c69ec1574609845116f",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "38ae2ae600aaa66e6da5709bad06ff00fb6d1ffe00ceae7df8de058de80e5648"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "f42f27bce9bb7fc5251ad781c221ee157406ba6f3ed5767a0fd8420eec11c54a",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "38ae2ae600aaa66e6da5709bad06ff00fb6d1ffe00ceae7df8de058de80e5648",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+23681d0c"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "d021901979a789977c647737fea87afdf4ca7a1cf9c932febdc856559d77174a",
+      "evaluation": null,
+      "findings": 10,
+      "model": "claude-fable-5-2",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "e3787349e63c0fb244be8826fb71e862a90bc05aa1217b173db081b724987391",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "61ee9637-5e19-4add-a337-dbfa5d72bb0f",
+  "objective": "IMD PICKS — ULTIMATE SPORTS PREDICTION RESEARCH\n\nWebsite: https://imdpicks.com\n\nRESEARCH ONLY. Do not modify the live website, payments or reports.\n\nMISSION\n\nFind evidence-based methods to make IMD PICKS a world-leading AI sports prediction platform. Maximize prediction accuracy, reliability, customer satisfaction and long-term performance.\n\nRESEARCH OBJECTIVES\n\n1. ACCURACY: Study statistical models, Bayesian forecasting, machine learning, probability calibration, ensembles and AI reasoning. Identify proven improvements.\n\n2. MULTISPORT: Optimize UFC/MMA, NHL, NFL, NBA, soccer including MLS, tennis and all supported sports. Identify key predictive factors.\n\n3. BEST PICKS: Select the highest-probability outcome across relevant markets, not just moneylines. Compare totals, spreads, handicaps, props and sport-specific markets. Evaluate odds, risks and expected value.\n\n4. LIVE DATA: Find affordable sources for injuries, lineups, starting goalies, statistics, fatigue, weather, schedules, news and odds movements.\n\n5. LEARNING: Track predictions before events, compare actual outcomes and learn from mistakes without data leakage or overfitting.\n\n6. SWARM: Optimize prompts, independent agents, scenario analysis and statistical verification without excessive time or cost.\n\n7. REPORTS: Recommend attractive mobile reports with a prominent BEST PICK, BEST ALTERNATIVE, realistic probability, risk/tolerance percentage and short explanation.\n\n8. RELIABILITY: Prevent invalid reports, missing picks, calculation errors, incorrect events, payment failures and delivery problems. Recommend automated tests.\n\n9. EXPERIENCE: Improve Swarm Choose, event selection, multilingual support, simple crypto checkout and transparent performance tracking.\n\n10. INNOVATION: Compare leading prediction platforms and identify affordable competitive advantages.\n\nVALIDATION\n\nUse chronological out-of-sample testing. Compare hit rate, Brier score, calibration, ROI, execution time, cost and failure rates. Report sample sizes. Never invent results.\n\nDELIVERABLES\n\nA. Top 10 improvements ranked by impact, cost and risk.\nB. Best multisport forecasting architecture.\nC. Optimized Swarm prompt and prediction workflow.\nD. Data sources and continuous learning system.\nE. Report and customer experience improvements.\nF. Phased implementation roadmap and safety tests.\nG. Measurable success criteria.\n\nRULES\n\nUse credible sources. Separate evidence from hypotheses. Prioritize accuracy, affordability, security and stability. Never guarantee wins.\n\nPreserve all production functionality.\n\nGOAL\n\nDeliver a practical research-backed strategy to make IMD PICKS exceptionally accurate, reliable and trusted.",
+  "publisherVersion": "0.1.0+23681d0c",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
