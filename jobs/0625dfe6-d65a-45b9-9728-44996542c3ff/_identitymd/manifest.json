@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "071e2f7d2c545bec07e09af535ae0d1ada1bd9e148aaa868d2590c1cd77bd03b",
+  "artifacts": [
+    {
+      "bytes": 63943,
+      "hash": "ca9d6d2d40e58e35cf096c9de50e31302cc2489651e19d417fc17691e91a36d7",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "f6c0cb79e7e726cc8728304f181bca08d481dc832d2df9a9abe184410feed301"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "12fbd676b21225124c5208843b9edf7dc22f02becfa0a26d7b7b80570e7fc634",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "f6c0cb79e7e726cc8728304f181bca08d481dc832d2df9a9abe184410feed301",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+23681d0c"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "269d07167a05c2058ee08777dab51e85a0ca01bad82bf8d5e4974754a3cd4b1c",
+      "evaluation": null,
+      "findings": 11,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "435677482b70abdee6d59647b2fe9d33d48439683c360a14ed25f547525a8f7a",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "0625dfe6-d65a-45b9-9728-44996542c3ff",
+  "objective": "IMD PICKS: BETTER PREDICTIONS\nWebsite: https://imdpicks.com\nProject: https://github.com/AgentStewLC/launch-3500-imd-picks-complete\n\nImprove IMD PICKS' paid multisport forecasts through research on its public application code, sports evidence and published AI methods. Assess recent publicly documented Codex methods for better analysis and testing.\n\n1. Review the project's current prediction brief, market-selection logic and evaluation code. It already requests statistics, market analysis, scenario checks and critical review. Identify weaknesses and changes that could improve accuracy, calibration and market selection.\n\n2. Assess data quality: current form adjusted for opposition, injuries, expected/confirmed lineups, rest, travel, home/away, weather, tactical matchups and sport-specific factors. Require dated primary sources; separate confirmed facts, assumptions and missing information. Compare free sources and coverage limits.\n\n3. Compare the current approach with improved data, a shorter evidence-focused prompt, sport-specific statistical baselines, and relevant newer AI methods. Test one change at a time, then combinations. Cover all supported sports, prioritizing UFC, NHL, soccer, NFL, NBA and tennis. Compare winner, spreads/handicaps, totals and supported specialist markets. Separate most-likely outcomes from best value at the available odds.\n\n4. Design a reproducible benchmark on identical events, market candidates, lines, prices and information cutoffs. Freeze predictions before play. Record source timestamps, forecast versions and exact settlement rules. Separate chronological development, validation and untouched testing. Historical results may already be known to AI models: make a prospective trial on future games decisive. Use authorized existing/free data; label missing evidence and unrun tests.\n\n5. Define the main metric, meaningful improvement, required sample and stopping rule before testing. Compare with same-time bookmaker probabilities after removing margin. Report Brier score/log loss, calibration, win rate, coverage and hypothetical flat-stake returns, with uncertainty by sport/market. Account for correlated picks from one event. Include losses, failures and missing data. Never infer improvement from a few wins or agreement between AI reviewers.\n\n6. Preserve the client experience: one prominent best-supported pick, one supported alternative, probability, risk and two short explanatory sentences per event. Explain when no betting edge is demonstrated. Never fabricate evidence, odds or alternatives, inflate confidence or promise wins.\n\nDeliver a sourced report, comparison table, prioritized recommendations, reproducible test protocol and complete replacement prediction prompt within the project's limits. Estimate cost and delivery time for 1, 5 and 14 events. Preserve production, payments, reports and the 1/1.5/2 IMD tiers for 1-4/5-9/10-14 events. No deployment or additional purchases.",
+  "publisherVersion": "0.1.0+23681d0c",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
