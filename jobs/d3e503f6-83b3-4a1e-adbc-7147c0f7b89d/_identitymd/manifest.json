@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "2e9f62b9acb50690ed2e9e8affe1cfc8f219bbee31dbdf3c6f3b95abd4789524",
+  "artifacts": [
+    {
+      "bytes": 41181,
+      "hash": "433e02638ab51fd1211f08003bb65bbdd49a90ca1a529cf0b24efa55ab59f0d5",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "e0a0e957b472a75ad4c6654181bfa2f3a7dce602ee55e3fb50e75f6524c63f14"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "0eca5d6d7ad6ddb47e81e2e533a069b9ec3a436b27ba5c360a4dda3013256c32",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-fable-5-2",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "e0a0e957b472a75ad4c6654181bfa2f3a7dce602ee55e3fb50e75f6524c63f14",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+63bc915d"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "27c4974b8d88ec4b1c92b185745b48dd689176bf86191b205bda85599d42ca89",
+      "evaluation": null,
+      "findings": 1,
+      "model": "gpt-6-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "c212549f591a40a745645bd37d456167d7be789e6c147be50b7c7dff4eaaea3e",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "d3e503f6-83b3-4a1e-adbc-7147c0f7b89d",
+  "objective": "You are coordinating the initial assessment of Tessera, an open-source Decentralized Model Infrastructure / Protocol project.\n\nGitHub repository:\nhttps://github.com/khaed1/Tessera\n\nYour mission is to establish the actual implementation state and prepare the project for incremental development.\n\n## Project Vision\n\nTessera's defining principles are Model Preservation and Decentralization.\n\nIts first practical product is a Model Hub + CLI supporting:\n- Model discovery and inspection.\n- Artifact retrieval and local integrity verification.\n- Model release submission and validation.\n- Archive admission and curation.\n- Artifact preservation, monitoring, and recovery.\n\nThe Core Model Collection must remain distinct from the Historical Registry. Model Execution is a separate long-term capability, not part of the first-release critical path.\n\n## Instructions\n\n1. Inspect the repository structure, source code, branches, existing tests, configuration, documentation, and development instructions.\n2. Read the architecture baseline, requirements taxonomy, domain responsibility map, threat model, logical data model, and canonical data contracts.\n3. Review existing technical decisions and identify implementation constraints.\n4. Map existing code to the five first-release workflows:\n   - Discover and inspect a model release.\n   - Retrieve and locally verify an exact artifact.\n   - Submit and validate a model release.\n   - Curate and record archive admission.\n   - Preserve, monitor, and recover admitted artifacts.\n5. Identify what is implemented, partially implemented, missing, broken, or unverified.\n6. Examine dependencies, code quality, security boundaries, test coverage, and integration risks.\n7. Identify the most important implementation dependencies and recommend a practical execution order.\n8. Identify which workstreams can proceed independently and which require shared interfaces or earlier outputs.\n\n## Deliverables\n\nProduce a concise but evidence-based assessment containing:\n\n- Repository and technology overview.\n- Current implementation status.\n- Workflow-to-code mapping.\n- Existing tests and their actual results, if executable.\n- Critical gaps and blockers.\n- Security and architectural inconsistencies.\n- Recommended implementation sequence.\n- Proposed first implementation task with concrete acceptance criteria.\n\nDistinguish verified facts from assumptions and recommendations.\n\n## Restrictions\n\n- Do not modify source code or configuration.\n- Do not delete, overwrite, or reorganize files.\n- Do not introduce new architecture or reopen settled strategic decisions.\n- Do not invent missing implementation or test results.\n- Do not treat placeholders or mocks as completed functionality.\n\nThe existing repository documentation is the approved architectural baseline.\n\nYour task is assessment and preparation, not implementation.\n\nThe final output must be actionable enough to guide the next implementation job without repeating this assessment.",
+  "publisherVersion": "0.1.0+63bc915d",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
