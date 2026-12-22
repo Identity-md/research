@@ -1,0 +1,44 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "f26d2fcece2fcca26907d53e95e2ac3eb1727fe987f5802e903b15976898bb81",
+  "artifacts": [
+    {
+      "bytes": 27566,
+      "hash": "119fc2f8edde6d5f2a32f6db3ce72c62220e2568e9aa043c138a9ede688ccfe9",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/report.md",
+      "publishedPath": "files/artifacts/report.md",
+      "submissionHash": "13988bb5a4347abac3d985e38bb60e8052a4dd6b2d6c6d7b62223cd831e51a5d"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": "0efc6a0dd054070e6997a30751063d303e71cce6b26ff4683a51f748b7f12d09",
+      "changedPaths": [
+        "README.md"
+      ],
+      "deviceKey": "080b27034220eb6febfae4192a45900c119599fdafc9d2558f8d33e064e13fe5",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "research_report",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "13988bb5a4347abac3d985e38bb60e8052a4dd6b2d6c6d7b62223cd831e51a5d",
+      "treeHash": "14c8122dadc29be7495d6e9d7cbcea48ce649d08",
+      "verifiedTreeHash": "14c8122dadc29be7495d6e9d7cbcea48ce649d08",
+      "verifierVersion": "0.1.0+23681d0c"
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "9e2fa1ab-0ac0-4c6c-8504-6b0a660a240c",
+  "objective": "Independently audit https://quantumrace.net as of your review time (UTC). Public, read-only. Report only. Find errors and omissions since Dec 12, 2026.\n\nCheck Bitcoin, Ethereum, Solana, BNB Chain and Hyperliquid. Compare cards, details, timelines, Briefing, Latest News, X and GitHub with dated primary sources. Search beyond site links and keywords. Look for corrections and missed PRs, including those without \"quantum\" in the title or body.\n\nSeparate research, proposals, merged code, tests, live networks, user migration and actual coverage. Verify launch claims independently of target dates.\n\nCheck BIP numbering vs approval, Lightning vs BTC spending, Coinbase's 92% denominator, Hegota devnet-1 tests vs launch, Ethereum accounts vs consensus and EIP-8560, Solana registry vs spending and rollout dates, Hooke on Chapel vs BSC mainnet and New L1, and Hyperliquid's commitments.\n\nTest desktop/mobile navigation, links, filters, stale or duplicate posts and manual X timestamps.\n\nRank findings by severity. Give exact page and wording, dated evidence URL, impact and corrected English copy or reproducible steps. Separate confirmed errors from uncertainty. List inaccessible checks. No speculative findings.",
+  "publisherVersion": "0.1.0+23681d0c",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
