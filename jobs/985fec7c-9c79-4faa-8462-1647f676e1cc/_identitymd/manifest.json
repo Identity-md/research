@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "98840aeaa72423b9ecfb9c57d66f7ad7d3e1951e20e136b75e1f6697c070875b",
+  "artifacts": [
+    {
+      "bytes": 63701,
+      "hash": "efdb4651a2a45681035b477bbfca682b777ae857c288784439fea01f68ecb282",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "96657bda47bac1f0c3ae7deda9abdeec83697729ceb5e6e57462a3e44efbb9f9"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "43eaeedfc1287bf117b41b839bcb80bcc54ead052d1dc533fd7d76422daeaedd",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "96657bda47bac1f0c3ae7deda9abdeec83697729ceb5e6e57462a3e44efbb9f9",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+23681d0c"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "40b27a75f026cec9465402ac245284bd18e35a7ce6af76fbbf65680b603b1e4e",
+      "evaluation": null,
+      "findings": 1,
+      "model": "gpt-6-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "73ef44bd4ca1579fba0a1c4f51341f5b32311938890975829fc9858d1bb650a5",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "985fec7c-9c79-4faa-8462-1647f676e1cc",
+  "objective": "IMD PICKS — RESEARCH THE MOST ACCURATE SPORTS BETTING PROMPT\n\nWebsite: https://imdpicks.com\n\nRESEARCH ONLY. Do not modify the live website, payments, reports or launch additional paid jobs.\n\nMISSION\n\nDiscover and scientifically test the best IMD Swarm prompting strategy to maximize sports prediction accuracy and select the most probable successful bet for each event.\n\nPrioritize realistic win probability, calibrated confidence, risk and betting value. Never guarantee wins.\n\nRESEARCH\n\n1. Study proven sports forecasting methods, statistical models, bookmaker efficiency, probability calibration, ensemble predictions and historical errors.\n\n2. Cover NHL, UFC/MMA, soccer including MLS, NFL, NBA, tennis and all supported sports.\n\n3. Analyze injuries, lineups, starting goalies, player and team statistics, fatigue, form, opponent strength, travel, home advantage, weather and odds movements.\n\n4. Compare five approaches:\nA. Statistics-first analysis.\nB. Bookmaker probability baseline.\nC. Scenario-based forecasting.\nD. Independent expert agents with critical review.\nE. Optimized hybrid approach.\n\n5. Evaluate ALL relevant betting markets, not only moneylines: spreads, handicaps, totals, team totals, player props, UFC methods/rounds and tennis sets.\n\n6. Estimate true probabilities, remove bookmaker margins and distinguish the most likely outcome from the highest expected value.\n\n7. Backtest using only information available before each event. Prevent data leakage, overfitting and selection bias. Use chronological out-of-sample tests.\n\n8. Compare hit rate, Brier score, calibration, log loss, ROI when reliable odds exist, execution time and Swarm costs. Report sample sizes and uncertainty. Never fabricate results.\n\n9. Identify which factors improve accuracy for each sport. Test whether agent disagreement, confidence thresholds and scenario analysis improve results.\n\nDELIVERABLES\n\nA. Rank the tested strategies using verified evidence.\n\nB. Deliver ONE optimized, production-ready IMD PICKS Swarm prompt under 6,500 characters, supporting 1–14 events.\n\nC. For every event, output:\n- BEST PICK: most probable supported prediction.\n- BEST ALTERNATIVE: another strong betting market.\n- Realistic probability and uncertainty.\n- Verified odds and expected value when available.\n- Short Swarm explanation.\n- Risk/tolerance percentage.\n\nAlways provide a primary forecast, but clearly disclose unfavorable betting value and uncertainty.\n\nD. Provide sport-specific improvements, credible sources, measured results and recommendations.\n\nE. Design a safe A/B test against the current production prompt before deployment.\n\nRULES\n\nNever invent statistics, odds, probabilities, sources or results. Keep research efficient, reliable and focused.\n\nPreserve existing website functionality, payment systems and customer reports.\n\nGOAL\n\nIdentify the most accurate evidence-based Swarm prompt that improves prediction quality and risk management without compromising reliability.",
+  "publisherVersion": "0.1.0+23681d0c",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
