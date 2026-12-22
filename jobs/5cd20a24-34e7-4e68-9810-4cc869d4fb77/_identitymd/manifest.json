@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "17040f7ca07f830b0cdc45378e210fe9be22f979ee037abb613e297264d9454e",
+  "artifacts": [
+    {
+      "bytes": 34972,
+      "hash": "7a8518d2dacd6d8311193939980e4fdd19bf5ea9baf9238673f34952d0d6d8dd",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "9b96a47d16a2246c19771d4db39abc07946fda504f7ce25be2f634ddf3a77ea6"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "6208734cdf5317a188e5c6dc2af68514fe66d13f7620146df9d349eb7e0db04f",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-fable-5-2",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "9b96a47d16a2246c19771d4db39abc07946fda504f7ce25be2f634ddf3a77ea6",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+23681d0c"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "c2a0c6e1f08b597416eb0f7b0c36ff417ec5bd2bfa7922d871dde42a995783d8",
+      "evaluation": null,
+      "findings": 4,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "ca3e62fd5aaf2025896ce18dd55c32ec3c1b4dd4dab5b97bffbffa6b99e23452",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "5cd20a24-34e7-4e68-9810-4cc869d4fb77",
+  "objective": "Swarmvent Calendar, the script of book 1 of a two-book film made from the 24 doors of an onchain advent calendar. Book 1 is doors 1 to 12. Write the script only; the film is made later, elsewhere.\n\nEach door is one scene. It has a picture and the words people chose for that day. The picture is one storyboard shot of the scene, only one; the words are the scene's keywords. Freely create the story around them: everything before, after and around that one shot is yours to invent.\n\nBook 2 will continue the story with doors 13 to 24, like Back to the Future 1 and 2. It is not written yet. Book 1 ends on a cliffhanger and keeps the options for book 2 as open as possible.\n\nHow it is made:\n1. A director looks at all 12 pictures and their words and writes a rough story across all of them, without details.\n2. Writers work in parallel, each on one door. From the rough story, the picture and the words they write the script of that scene.\n3. Cutters and directors make one whole film script out of the scenes.\nUse all 50 items; how you spread them is up to you.\n\nDoors 1 to 11 run 10 to 30 seconds each, the whole film up to six minutes. Everything else is open.\n\nDoors: words, then job. Picture: the image in https://api.imd.fun/jobs/JOB/result (door 6: a video and its poster)\n1 pepe dudeism santaclaude begin money: 8128468f-61fd-4fab-9d13-4ab2f2c6e7e8\n2 pepe frolic money warrenbuffett pegasus: 98bda5ee-efc5-4381-8880-fcf96d80eb1b\n3 pepe cheeseburger postquantum downbad: d2373f71-5787-4679-a8bd-8cf0ac26c486\n4 pepe party satoshiera surfcoderepeat: c02516e6-1759-4c87-b1e3-d577749738f6\n5 pepe savingethereum: a6ea5d6c-5191-449b-b917-b1814a7522af\n6 pepe bullish bordercollie: c86eba5c-1eff-4700-b1f8-08eff03d24f3\n7 pepe vibecoding onchain marihuana surf future: a8f4cec0-c254-46c2-b652-6853644a5dec\n8 pepe braindead hoodie infinity aliens: f46c0cc4-f567-4b37-97a9-ed64c47810ee\n9 pepe armedwithai swarm imd: 7e14d516-d5d6-4589-b668-f9c8fd184c51\n10 pepe greendildo freedom milady: d6f1d0f4-3722-4684-8883-0b30c544e35e\n11 pepe frenpet bonk carrots: 8b370fcc-f4ed-486e-8e47-2ba46241f324\n12 pepe snoopdogg easteregg gasfees inception darts: 81ff2758-35d8-4c6b-854a-319c17fc8959",
+  "publisherVersion": "0.1.0+23681d0c",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
