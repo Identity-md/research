@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "3aa507d8745f13f172c21d0b18f82f49a417800d5f7170c8b9442196d16dc5f6",
+  "artifacts": [
+    {
+      "bytes": 61765,
+      "hash": "ed7bd35945f1443a418cd8f535583271b4ed2d2156761edd8b23279e1d2f1f25",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "3b455c5573ecd8d86886834bc28c3c13aa24a7f83999e7545f84ef3a3f118151"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "12fbd676b21225124c5208843b9edf7dc22f02becfa0a26d7b7b80570e7fc634",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "3b455c5573ecd8d86886834bc28c3c13aa24a7f83999e7545f84ef3a3f118151",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+23681d0c"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "7ce44d9c73b2e554e74b150e3463de4a73ea438a85aab8346952aee123a2a631",
+      "evaluation": null,
+      "findings": 0,
+      "model": "gpt-6-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "7233fdbe2efb0b6d5f1c3c59b96aa2dbbf8185c10eb7aa2d8d542e0dd7597878",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "bbb29f78-035c-479c-979e-507609dcacc3",
+  "objective": "Swarmvent Calendar, the script of book 1 of a two-book film made from the 24 doors of an onchain advent calendar. Book 1 is doors 1 to 12. Write the script only: no video, image, audio, site or contract.\n\nEvery door has a picture and the words people chose. The picture is the storyboard frame of that door's scene, the words are its keywords. Pepe the frog leads.\n\nBook 2 will come from doors 13 to 24 and is not written yet. Book 1 is a film of its own: its story closes, then door 12 opens a bigger question and the film stops there, on a cliffhanger. Leave book 2 as many ways to go on as possible: do not answer or explain the question, remove no figure, place or thing for good, set no deadline. Do not look up or use doors 13 to 24.\n\nPlan it like this:\n1. One director views all 12 pictures and writes the rough story: one thread from door 1 to 12, the cliffhanger, each door's part in two lines, no details.\n2. 24 scene writers at once, two per door working apart, get the rough story, the picture and the words. Each writes the full scene script.\n3. Two cutters and a second director read all scenes, choose or join one version per door and write notes: order, rhythm, repeats, gaps. Meanwhile six readers get the rough story and both door 12 scenes; each sketches a different book 2 in five lines. What blocks a sketch becomes a note. The sketches stay out of the script.\n4. Twelve writers finish one door each from the notes.\n5. With the items left, redo what failed, join the twelve scenes, read the whole and correct it. Use all 50 items.\n\nA scene script: 10 to 30 seconds per door as the story needs, the film up to six minutes; beat by beat, in one or more shots; first and last frame; every word as something seen; what moves and what stays; camera; sound; the hand-over to the next door. Describe what is really in the picture. Code will animate it, so keep to what that can do.\nReal people stay exactly as painted: no movement, voice, new words or acts. No known tunes or lyrics, nothing explicit, no advice to buy.\n\nDoors: words, then job. Picture: the image in https://api.imd.fun/jobs/JOB/result (door 6: a video and its poster)\n1 dudeism santaclaude begin money: 8128468f-61fd-4fab-9d13-4ab2f2c6e7e8\n2 frolic money warrenbuffett pegasus: 98bda5ee-efc5-4381-8880-fcf96d80eb1b\n3 cheeseburger postquantum downbad: d2373f71-5787-4679-a8bd-8cf0ac26c486\n4 party satoshiera surfcoderepeat: c02516e6-1759-4c87-b1e3-d577749738f6\n5 savingethereum: a6ea5d6c-5191-449b-b917-b1814a7522af\n6 bullish bordercollie: c86eba5c-1eff-4700-b1f8-08eff03d24f3\n7 vibecoding onchain marihuana surf future: a8f4cec0-c254-46c2-b652-6853644a5dec\n8 braindead hoodie infinity aliens: f46c0cc4-f567-4b37-97a9-ed64c47810ee\n9 armedwithai swarm imd: 7e14d516-d5d6-4589-b668-f9c8fd184c51\n10 greendildo freedom milady: d6f1d0f4-3722-4684-8883-0b30c544e35e\n11 frenpet bonk carrots: 8b370fcc-f4ed-486e-8e47-2ba46241f324\n12 snoopdogg easteregg gasfees inception darts: 81ff2758-35d8-4c6b-854a-319c17fc8959",
+  "publisherVersion": "0.1.0+23681d0c",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
