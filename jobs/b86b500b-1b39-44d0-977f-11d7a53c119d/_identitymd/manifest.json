@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "48b1bbe59e60441ac42735dd39f94aa96613afb34b07d8c66ff1d1a0e032ee0f",
+  "artifacts": [
+    {
+      "bytes": 40253,
+      "hash": "5306e7d0ef843e83b7a4769e96599fdd4b4eca44b07bc2ae9ed46346dcf277c2",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "bd71a27029e2d0251c41095ed9b17c18aa6cb4a94133bf9d2d4440bdcc827338"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "4ba44f3d5ab7b010895a775f74901bfc7f9cae8f3ed681e13f9731833d860428",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "bd71a27029e2d0251c41095ed9b17c18aa6cb4a94133bf9d2d4440bdcc827338",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+4ba4a39c"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "8a28a065f3378b87c5c5b8f550ca815e19bbe77b1435d0c086631dc487802cb9",
+      "evaluation": null,
+      "findings": 2,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "b61b4b4a27fb1da99ed905fd32ff6ebdeb11dd28491fbfa831d3aaacb0f55d8b",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "b86b500b-1b39-44d0-977f-11d7a53c119d",
+  "objective": "**Tessera Job 1 — Toolchain & Offline Verifier**\n\n**Repo:** https://github.com/khaed1/Tessera\n\n**Objective:** Implement a working, reproducible TypeScript + Node.js LTS foundation and offline artifact verifier. This is an execution task, not a planning task.\n\n**1. Preflight**\n- Inspect the latest repository state, default branch and commits.\n- Confirm access to the actual repository.\n- Create a feature branch; never modify `main`, force-push or overwrite work.\n- If access fails, stop and report it. Do not use a stale clone.\n\n**2. Implementation**\n- Pin Node.js LTS and dependencies; commit the lockfile.\n- Add install, build, type-check and test scripts.\n- Add CI running those checks.\n- Create versioned JSON Schemas for Artifact Reference and Verification Result.\n- Implement an offline verification function and `verify` CLI with human and JSON output.\n- Add fixtures for valid/invalid references, matching/modified/truncated files, unsupported algorithms and scope mismatches.\n- Use streaming with bounded memory.\n- Use scoped SHA-256 as a provisional baseline. Check compatibility with existing contracts and document the result-vocabulary mapping and technical choices.\n\n**3. Acceptance criteria**\n\nImplement and demonstrate AC-1–AC-13 from the initial assessment:\n\n1. Clean-checkout reproducibility and passing CI.\n2. Fully offline tests.\n3. Schema validation and rejection of malformed inputs.\n4. Match → exit 0.\n5. Modified bytes → mismatch, non-zero.\n6. Truncated input → partial, never match.\n7. Missing reference/unsupported algorithm → unverifiable, no fallback.\n8. Reject scope mismatches.\n9. Test artifact identity and byte equivalence.\n10. Human/JSON semantic parity.\n11. Only match exits 0; document exit codes.\n12. Demonstrate bounded-memory streaming.\n13. Document runtime, test runner, schema validator and result vocabulary.\n\n**4. Boundaries**\n\nUse the existing architecture baseline, canonical data contracts and requirements traceability documents as references. Do not redesign architecture or create another architecture pack.\n\nOut of scope: networking, Hub, APIs, databases, storage providers, signatures, authorization, intake, admission, Core Archive, preservation and model execution. No mock functionality presented as real.\n\n**5. Delivery**\n\nImplement code, schemas, fixtures, tests, docs and CI. Run actual checks. Provide feature branch, commit SHA, PR link if supported, and evidence mapped to all 13 criteria. Report failures and deviations honestly. Never claim unverified success.\n\n**Done:** All criteria pass on the feature branch and are reproducible from a clean checkout. Do not merge into `main`.",
+  "publisherVersion": "0.1.0+4ba4a39c",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
