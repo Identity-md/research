@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "157d536dadff565735935cc237f793242de21c131b9d87cd80485bb43fa1626e",
+  "artifacts": [
+    {
+      "bytes": 33575,
+      "hash": "4b283b42bfe4c7247d9948915f8b8c2837bbe64e5a5854a979d78760bf2b1ee9",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "e843cac8e46b3ea35117f95ec13a5087310c16f144003a3d0009734712911a38"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "468e82a89b9bfe188ef46b055e2ea554bde626cc162630c20effb0fcc7e13fed",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-fable-5-2",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "e843cac8e46b3ea35117f95ec13a5087310c16f144003a3d0009734712911a38",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+e4e4e3f8"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "79373c79d1351ebabba8ddfcb60704409e0a1ce0c096820a1d978dc8768a4835",
+      "evaluation": null,
+      "findings": 3,
+      "model": "claude-fable-5-2",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "f34e6ed444158b177c7e9ac3917a61f76132066b7592310a49046d05baa4fbdc",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "abbc8de8-652a-41bc-a2f8-02996eee7dcc",
+  "objective": "# Tessera Job 2 — Canonical Records & Shared Contracts\n\nImplement the canonical domain records and shared contracts for Tessera, building directly on the current `main` branch after the successful merge of Job 1.\n\nRepo: https://github.com/khaed1/Tessera\n\n## 1. Start with repository inspection\n- Inspect the current codebase, architecture documents, and Job 1 contracts.\n- Treat the merged implementation as the source of truth.\n- Identify existing types, schemas, naming conventions, and compatibility requirements.\n- Do not duplicate or unnecessarily redesign existing contracts.\n\n## 2. Define and implement canonical records\nEstablish the minimal canonical record types needed by subsequent implementation jobs, including:\n\n- Model identity and model record.\n- Artifact identity and artifact metadata.\n- Model version / revision identity.\n- Relationships between models, versions, and artifacts.\n- Source and provenance references where required by the architecture.\n- Stable identifiers and explicit versioning rules.\n\nKeep model identity distinct from artifact identity and file integrity verification. Reuse Job 1's Artifact Reference and Verification Result contracts where appropriate.\n\n## 3. Shared contracts\n- Define clear, versioned TypeScript interfaces/types and JSON Schemas.\n- Specify required versus optional fields, validation rules, and serialization behavior.\n- Define canonical identifier formats and normalization rules.\n- Establish explicit compatibility and schema-evolution rules.\n- Ensure invalid or ambiguous records are rejected rather than silently normalized.\n- Keep contracts independent of database, API framework, storage provider, or blockchain implementation.\n\n## 4. Tests and documentation\nAdd tests covering:\n- Valid and invalid records.\n- Identifier uniqueness and normalization.\n- Model/version/artifact relationships.\n- Schema validation and serialization round-trips.\n- Missing, malformed, and unsupported fields.\n- Backward compatibility with Job 1 contracts.\n\nDocument the canonical records, field semantics, identity rules, and compatibility policy concisely.\n\n## Boundaries\nDo NOT implement:\n- Database or persistence layer.\n- Authorization, permissions, or operation history.\n- Discovery, CLI inspect, intake, or admission workflows.\n- Storage providers, networking, or Hub integration.\n- Blockchain or smart contracts.\n\nThese belong to later jobs.\n\n## Delivery\n- Work on a dedicated feature branch based on current `main`.\n- Implement actual code, schemas, tests, and documentation.\n- Run all relevant tests, type checks, and build checks.\n- Report changed files, key design decisions, test results, and any unresolved issues.\n- Provide a reviewable commit/branch and delivery artifacts.\n- Do not merge into `main` without my explicit approval.\n\nKeep the implementation minimal but complete. Follow the existing architecture rather than creating another architecture document or expanding scope.",
+  "publisherVersion": "0.1.0+e4e4e3f8",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
