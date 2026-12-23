@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "c458332bd40ab03c41d74c863b961aba4358b02a130db42ded03e9e7ee91ec63",
+  "artifacts": [
+    {
+      "bytes": 44214,
+      "hash": "fd328315b4702f20980c9ff37451f1728a2c32728c54e8692fcfc40f239ee8c1",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "3b2ad0da9125ca31f943f09f624dfd7a792dd52e0e83394e6162702349dc0d41"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "0eca5d6d7ad6ddb47e81e2e533a069b9ec3a436b27ba5c360a4dda3013256c32",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-fable-5-2",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "3b2ad0da9125ca31f943f09f624dfd7a792dd52e0e83394e6162702349dc0d41",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+e4e4e3f8"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "d2d5a117dd72f6b494e7d6b85148b6761d36cc6060a026a69eb7e94c2411ddf1",
+      "evaluation": null,
+      "findings": 3,
+      "model": "claude-fable-5-2",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "696a19138882744516f3a1f432a505a0a45fa1ad4b30775f1eb2722a58ec483c",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "bfb715f8-d0a5-456a-901c-6d0af12f66c6",
+  "objective": "Build the Personal Superposition Token per the full specification at https://pds.ein.place/drop/launch-20261223/pst-spec.md — read it first, every requirement is there.\n\nSummary: ERC-721 \"place\" collection, 3000 pre-minted at deploy, Sepolia chainId 11155111. Treasury 0x4e0fA57Bde726079356537E2F34d671E9F41ADbc. 2% royalty via ERC-2981 to the treasury, no fee on transfers. Merkle claim; leaf = keccak256(abi.encodePacked(address)), sorted pairs; reference github.com/identity-md-launches/launch-419-allowlist-claim-small-value-free. Test allowlist: 0x4e0fA57Bde726079356537E2F34d671E9F41ADbc. Self-contained claim site showing the SHA-256 receipt of each place it displays.\n\nDeliver: tests (valid/invalid/replay claim, exact 2% royalty, no transfer fee, ids 1..3000), the Sepolia deploy receipt, the tree generator, the site, a README for mainnet.",
+  "publisherVersion": "0.1.0+e4e4e3f8",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
