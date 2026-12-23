@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "d10c7392a860bb2409c2b874ff4621b1fadecb4a15c91be2f4d226bd7371129c",
+  "artifacts": [
+    {
+      "bytes": 9598,
+      "hash": "af36acd672ff24d584c58dd406db0878c31fbac6aaa126f982c00467de75f08a",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "6196e2553228ae3a40c7382e9db8c0caac24b5ecc902c5612b67fe93afb6e617"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "a11a2548561202060d91f2958eb777cf289a47192203ea2c941beffa898f0242",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "6196e2553228ae3a40c7382e9db8c0caac24b5ecc902c5612b67fe93afb6e617",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+e4e4e3f8"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "e54711bd1fbb0d029b51ef943f05b95b516f6cd07f207912a0415f7282d8f8af",
+      "evaluation": null,
+      "findings": 1,
+      "model": "gpt-6-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "ee77537a06b1f240dc89c9f23d4cc679e94be4a0574ea67d9d885b22d540bb77",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "88572ca8-8997-4ced-a47f-2183a62a6e3c",
+  "objective": "# Tessera Job 2 R3 — Cross-Record Validation Hardening\n\nRepo: https://github.com/khaed1/Tessera\nBase: branch `feature/job2-r2-corrections` @ `e78a901004b14c17735dd1d5e505d7451b4ef8af` (parent: Job 2 `ad597a2`, then `main` `2e87b436`). Confirm the SHA first.\nCode is the source of truth; `docs/architecture/` is background. If they disagree, follow the code and report it.\n\nDo not rewrite contracts or expand scope. Fix these gaps from the R2 report:\n\n1. Change replacement consistency (`validateRecordSet`):\n   - The replacement revision must have the same record kind as the target.\n   - For correction, clarification and reassessment it must also have the same canonical subject.\n   - Supersession may name a different subject of the same kind (e.g. a duplicate identity superseded by the correct one, per C §5.11). Document this rule.\n   - Tests: wrong kind, wrong subject per action, valid same-subject and valid cross-subject supersession.\n2. Transformation occurrence consistency:\n   - Every referenced Occurrence revision must pin an artifact identity and revision that match an input or output the Transformation declares. Reject mismatched or unrelated ones.\n   - Explicitly unresolved inputs stay unresolved: an occurrence must not resolve them or invent an identity. Define and document what is allowed.\n   - Tests: valid input/output, mismatched artifact, mismatched revision, unrelated occurrence, unresolved input.\n3. Lineage cycles: typed model/version lineage only rejects direct self-parenting. Add cycle detection across lineage assertions using the same per-source, disputed-excluded, current-head policy as `derivation.ts`. Test single-source cycles (reject) and pooled or disputed cycles (preserve).\n4. Move `fixtures/canonical/completeness-assessment/invalid/partially-assessed-without-gap.json` to a name that matches its behavior; keep its tests.\n\nRequirements: keep all R2 behavior and the existing 686 tests; justify any changed test. No schema or identity changes unless strictly needed. Update validators, tests and `docs/contracts/records.md` concisely.\n\nOut of scope: new record families, workflows, persistence, API, network, Hub, blockchain, architecture docs.\n\nDelivery (deliver files only):\n- Deliver one new commit whose parent is `e78a901`.\n- Include an independent review of the final code against items 1–4, with its findings.\n- Deliver a self-contained Git bundle, patch and SHA256SUMS.\n- Short report: changed files, each item and its tests, exact `TESSERA_STRICT_RUNTIME=1 npm run check` results, review findings, limits.\n- Do not claim hosted CI success. Do not push, open a PR or merge on `khaed1/Tessera`; the owner imports the bundle.",
+  "publisherVersion": "0.1.0+e4e4e3f8",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
