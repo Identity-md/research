@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "050950d15e85673449650b777353573d70bba882acb1ccffb81696848d5d08ed",
+  "artifacts": [
+    {
+      "bytes": 44119,
+      "hash": "1cd870035fb21d9274318f7a158533c9e4b22d14cc17c8a90f34fcff8f00a331",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "863dec86ee96c01ac6436b2c64b8d2310c60ccf9255852a4222a335a04b95b1d"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "43eaeedfc1287bf117b41b839bcb80bcc54ead052d1dc533fd7d76422daeaedd",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "863dec86ee96c01ac6436b2c64b8d2310c60ccf9255852a4222a335a04b95b1d",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+e4e4e3f8"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "080780b6898c22410cdd53034758fe8e4588bd6890b84700c41f367327f0fcb2",
+      "evaluation": null,
+      "findings": 4,
+      "model": "gpt-6-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "2b97c8c6780c2aeb276dc485d8ad80f30c9ee19b1d4aad423808d341f1cc7cf3",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "8e3f00a6-bc1f-4bf7-90f7-79c64d4d1f42",
+  "objective": "Build and deploy the Personal Superposition Token (P$T) — a \"place\" collection — plus its claim site.\n\nSPEC (read first; source of truth): https://pds.ein.place/drop/launch-20261223/pst-spec.md\nContext and rules: https://pds.ein.place/drop/launch-20261223/\n\nBUILD:\n1. ERC-721 collection, 3000 pre-mined places. Metadata per place: name, tile, words, $PLACE=1.\n2. Merkle-claim allowlist, leaf scheme = single-hashed packed 20-byte address, sorted pairs (ref: github.com/identity-md-launches/launch-419-allowlist-claim-small-value-free). No admin, no upgrade path.\n3. 2% transfer tithe payable to the treasury address (supplied at deploy); no tithe on initial claim.\n4. Claim site: connect wallet -> verify merkle proof -> claim -> display the claimed place's metadata and return the content hash of what it displays.\n5. ERC-4906 metadata update events; ERC-2981 royalty 200 bps to the treasury.\n\nACCEPTANCE: tests for claim (valid/invalid/replay), exact 2% tithe, royalty; testnet deploy first (Sepolia 11155111); no admin/upgrade/proxy; the deployer wallet and treasury address supplied by the requester, never invented; a deployment receipt (addresses + tx hashes) for every chain.\n\nRULES: no third-party systems; publish the merkle root and the tree generator; the tests' output in the delivery.\n\nCollection symbol: PLACE",
+  "publisherVersion": "0.1.0+e4e4e3f8",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
