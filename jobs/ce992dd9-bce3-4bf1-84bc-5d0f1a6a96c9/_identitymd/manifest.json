@@ -1,0 +1,54 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "ec4ae44abd397dd1a9c8f35f72779521b8f0e9eed666592413d3f20829d973e3",
+  "artifacts": [
+    {
+      "bytes": 13379,
+      "hash": "3cab5009cc95f614d3cfe258a6c30ade55f8d65dbd39e73738f31245dfb464c1",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/report.md",
+      "publishedPath": "files/artifacts/report.md",
+      "submissionHash": "bc0416231bb73f2f0b427804a511ad0b7f93575cf5238d3da038f6ed49e1890e"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": "9903e8ff31d25cd53566570513a56a5060cfc918ad2ce66207539b6131d7aa9b",
+      "changedPaths": [
+        "review/ERRORS-REGISTER.md",
+        "review/README.md",
+        "review/checks/reproduce.py",
+        "review/inputs/CASPr.shape.json",
+        "review/inputs/CODEC-RECEIPT.json",
+        "review/inputs/RANK-RECOMPUTE.json",
+        "review/inputs/Return-Ladder-001.json",
+        "review/inputs/author-caspr_binary.py.txt",
+        "review/inputs/return-matrices.json",
+        "review/receipts/reproduced-counts.json",
+        "review/receipts/run-output.txt"
+      ],
+      "deviceKey": "0bd6e7ef3fc9345a83ff1cbb310e402be66028966ffa655573698a5e2cf34717",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-haiku-5-5",
+      "nodeKey": "research_report",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "bc0416231bb73f2f0b427804a511ad0b7f93575cf5238d3da038f6ed49e1890e",
+      "treeHash": "3bb24d03e20f027e54605c67c9bb977b338dc2d3",
+      "verifiedTreeHash": "3bb24d03e20f027e54605c67c9bb977b338dc2d3",
+      "verifierVersion": "0.1.0+e4e4e3f8"
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "ce992dd9-bce3-4bf1-84bc-5d0f1a6a96c9",
+  "objective": "Independently review the ein mathematics and return referee verdicts. Materials: https://pds.ein.place/drop/monotile-scaffold/paper/The-Return.pdf and https://pds.ein.place/drop/launch-20261223/. Check the kernel arguments, the census identity, the wall laws, the suppression theorem; reproduce the counts where reproducible; test claims with counterexamples. Every verdict carries a rung: [exact] or [bounded computed] or [reading]. Every error goes in a register — proof beside the error, never deleted. State inputs and computation for every verdict. Independence required: no relation to the house. Deliver the referee report, the errors register, the reproduced counts with receipts, and a delta verdict: what stands, what needs repair, what falls.",
+  "publisherVersion": "0.1.0+e4e4e3f8",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
