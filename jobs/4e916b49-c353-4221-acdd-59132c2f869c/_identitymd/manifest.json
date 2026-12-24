@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "30e6d1b639b3d46673434cea23509aad5ff71c19a47999886a36b50b80123670",
+  "artifacts": [
+    {
+      "bytes": 19748,
+      "hash": "6df5e08f3002afed67c536e52457e32167dc887299b8142385534efce06d5cbe",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "ca79597378c34a17846fcf20a002a0ef2d8990cbca8cdf0b024a2728bd92141c"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "0eca5d6d7ad6ddb47e81e2e533a069b9ec3a436b27ba5c360a4dda3013256c32",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-fable-5-2",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "ca79597378c34a17846fcf20a002a0ef2d8990cbca8cdf0b024a2728bd92141c",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+e4e4e3f8"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "1f805d33d69c340e932c676368423c4ba8825910d39eb41fe72909413c31961d",
+      "evaluation": null,
+      "findings": 2,
+      "model": "gpt-6-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "1e191e31c0bb6230082856b715a4866f7100282b7d7b49451d9b50ec80eb47f0",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "4e916b49-c353-4221-acdd-59132c2f869c",
+  "objective": "# Tessera Job 2 R4 — Bounded Lineage Validation\n\nRepo: https://github.com/khaed1/Tessera\nBase: branch `feature/job2-r3-hardening` @ `6c15f1dc58863a3d0f23cb5351c3655adc7ab255` (parent: R2 `e78a901`). Confirm the SHA first.\nCode is the source of truth; `docs/architecture/` is background. Do not rewrite contracts or expand Job 2 scope.\n\nProblem (from the R3 review): lineage validation in `src/contracts/canonical/lineage.ts` has no resource bound.\n- A 95-record case (a chain of 12 diamonds closed by a two-edge cycle) took about 14.4 seconds, mostly in `cycleThrough` building the explanation.\n- Interlocked changing-child forks can make the acyclic-choice search exponential (`records.md` 260–263).\n\nRequired: a deterministic, documented validation-work budget, or an equally effective bounded algorithm, for lineage and, if it shares the search, derivation.\n\n1. Count the budget in work steps, never in wall-clock time, so the same input gives the same verdict on every machine and node.\n2. Never accept a set because the budget ran out.\n3. When exceeded, return one explicit, stable issue code (for example `validation-budget-exceeded`), distinct from `derivation-cycle` and other rule errors, so callers can tell \"too costly to decide\" from \"invalid\".\n4. Within budget, keep R3's accept/reject verdicts unchanged.\n5. Keep unrelated forks fast, and bound the explanation step too, not only the search.\n6. Document the default limit, whether callers may change it, and what callers should do on exceeded (reject untrusted input; do not treat it as proof of a cycle).\n7. Regression tests: the reported 95-record case, increasing interlocked forks, 256 unrelated forks, budget exhaustion, and verdict parity with R3 on sets that finish within budget.\n\nKeep all R3 behavior and the existing 756 tests; justify any changed test. No schema or identity changes.\n\nOut of scope: persistence, API, workflows, Hub, network, blockchain, architecture docs.\n\nDelivery (deliver files only):\n- Deliver one new commit whose parent is `6c15f1d`.\n- Include an independent review of the final code against items 1–7, with its findings.\n- Deliver a self-contained Git bundle, patch and SHA256SUMS.\n- Short report: changed files, the budget chosen and why, timings for the regression cases, exact `TESSERA_STRICT_RUNTIME=1 npm run check` results, review findings, limits.\n- Do not claim hosted CI success. Do not push, open a PR or merge on `khaed1/Tessera`; the owner imports the bundle.",
+  "publisherVersion": "0.1.0+e4e4e3f8",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
