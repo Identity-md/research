@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "8dea9dd33b1e314c0d54d1ab78968a2e12500e4585d16747a72b86808d54fcf9",
+  "artifacts": [
+    {
+      "bytes": 48086,
+      "hash": "b822151edc2bfd827f662c41f73c717020eeddf9f274b1ca85d177a73c2e3307",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "558d8549b9ea7453ee12ea020478b9cc23aab9e83c80e47f6d7230f9dd7af5bd"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "0eca5d6d7ad6ddb47e81e2e533a069b9ec3a436b27ba5c360a4dda3013256c32",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-fable-5-2",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "558d8549b9ea7453ee12ea020478b9cc23aab9e83c80e47f6d7230f9dd7af5bd",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+f9b7634b"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "d0cae3c2b90f3949dbae902bf2c6a0c573b642f3b88cde3da6e548d6a446a569",
+      "evaluation": null,
+      "findings": 6,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "9ad9f85e0eb43aff8abc6dddb0c0ed50ac3097b8e752e72532afa8ed12838100",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "a743268d-f0f7-4a4b-be2d-2eecca2875d9",
+  "objective": "# Tessera Job 2 R5 — Close Budget Review Findings\n\nRepo: https://github.com/khaed1/Tessera\nBase: branch `feature/job2-r4-bounded-lineage` @ `727cfa9f8dcdfe867a2a42dcb6cf98b2f423d98f` (parent: R3 `6c15f1d`). Confirm the SHA first.\nCode is the source of truth. Do not rewrite the lineage or derivation algorithms or expand Job 2 scope.\n\nFix the open findings from the R4 review (`delivery/REVIEW.md` of goal-3863):\n\n1. F1, uncounted grouping work: SCC projection, `groupOf` walks and union-find in `lineage.ts` (about lines 127–156) must spend from the same step budget. Use union by rank or size. Add a test where grouping work alone exhausts the budget and the set is rejected, never accepted.\n2. F2, explanation bound: commit the `shortcut95` reconstruction as a fixture and test that it exhausts the budget inside `cycleThrough` with `validation-budget-exceeded`.\n3. F3: document that `{ workLimit: undefined }` equals omitting the option and selects the default.\n4. Mixed-set test: derivation finds a cycle, then lineage exhausts the budget. The result keeps the budget issue and unrelated findings, and drops the incomplete `derivation-cycle`.\n5. Order independence: the verdict, issue codes and step count must not depend on the order of records in the input. Validate in one canonical order (for example by `revisionId`) while issue paths still point to the caller's indexes. Test with shuffled copies of the budget and parity fixtures.\n\nConstraints:\n- Keep R4 behavior and all 765 tests; justify any changed test.\n- Fail closed: exhaustion never accepts.\n- Keep the default at 10,000,000 unless a shown correctness issue requires otherwise; never raise it to hide a regression.\n- Report how F1 and item 5 move step counts for the R4 regression cases.\n\nOut of scope: persistence, API, workflows, Hub, network, blockchain, schema or identity changes, architecture docs.\n\nDelivery (deliver files only):\n- Deliver one new commit whose parent is `727cfa9`.\n- Include an independent review of the final code against items 1–5, with its findings.\n- Deliver a self-contained Git bundle, patch and SHA256SUMS.\n- Short report: changed files, step counts and timings before and after, exact `TESSERA_STRICT_RUNTIME=1 npm run check` results, review findings, limits.\n- Do not claim hosted CI success. Do not push, open a PR or merge on `khaed1/Tessera`; the owner imports the bundle.",
+  "publisherVersion": "0.1.0+bca1bfbf",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
