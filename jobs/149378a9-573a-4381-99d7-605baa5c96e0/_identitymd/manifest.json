@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "6d1b7354e7b6dff707aa755870cab75a3deb5ff9a6b4794c72a1f9a460cfbd12",
+  "artifacts": [
+    {
+      "bytes": 33920,
+      "hash": "348b91ed753dfb99fce5cc5d09c0e70a665bd25751d969e899f055c8130a3a81",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "63c1f8a7e116a42ebf3f6820977fd91dc4bbe25fa6a24f2b51b5dbd44b9bc180"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "0eca5d6d7ad6ddb47e81e2e533a069b9ec3a436b27ba5c360a4dda3013256c32",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-fable-5-2",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "63c1f8a7e116a42ebf3f6820977fd91dc4bbe25fa6a24f2b51b5dbd44b9bc180",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+f9b7634b"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "bfdff1f539aaa982de2cc384732f1e75f34e1d7f54c171d2fc075b898fca3de4",
+      "evaluation": null,
+      "findings": 7,
+      "model": "claude-fable-5-2",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "1d29b5b7cd0b06a95c2ca983d84743919a964d5441af4ac24b4cffebdd8667f4",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "149378a9-573a-4381-99d7-605baa5c96e0",
+  "objective": "# Tessera Job 3 — Persistence, Authorization, Operation History\n\nRepo: https://github.com/khaed1/Tessera\nBase: `main` @ `f330093cca937d8226359698998638a7eddebdf9` (Job 1 + Job 2 R2–R5). Confirm the SHA first.\nCode is the source of truth; `docs/architecture/` is background. Implement, do not stop at a design.\n\nScope (step 3 of the plan; baseline §17.8, hard gate 6):\n1. Persistence: a storage port for canonical records and history, with a PostgreSQL adapter (R §13.2). Atomic writes, consistent reads, defined concurrency, migrations. Tests run offline from `vendor/npm` using an embedded PostgreSQL-compatible engine, or explain an equivalent. Keep business rules out of database-only logic (no triggers or stored procedures), so the store stays replaceable (R:360, B:1556).\n2. Durable operations: caller-supplied operation reference; same reference and request returns the stored result, a different request under it is a conflict. Expected-revision preconditions reject stale writes. Keep pending, partial, conflict, timeout, denied, unavailable and failed distinct.\n3. Authorization at the domain boundary: every write takes an explicit actor and scoped capability; deny by default; unauthorized or failed writes leave no partial state. No login, sessions or identity provider yet.\n4. Operation history: append-only event per state change (operation reference, actor, type, target, time, outcome, evidence reference). Survives failures and restarts. No secrets or needless sensitive copies.\n5. Canonical JSON (RFC 8785) for request comparison and exports, with Unicode and number edge cases tested.\n6. Portable export/import of all records and history as JCS JSON Lines with a SHA-256 manifest; import into an empty store reproduces it exactly; reading an export needs no PostgreSQL.\n7. Resource limits: configurable, documented and boundary-tested limits on request size, record count per operation and stored record size, checked before unbounded work (Job 2's sort is not step-counted). Model/file intake limits belong to a later job.\n\nConstraints: no new architecture docs; keep Job 1 and Job 2 behavior and all 797 tests; justify new dependencies; no blockchain, token or external services; no discovery, intake, admission or storage-network work.\n\nAcceptance: records and history survive restarts; atomicity, recovery and concurrency tested; every write authorized; replay and conflict tested; export round-trips byte for byte; limits tested at their boundaries.\n\nDelivery (deliver files only):\n- One new commit whose parent is `f330093`.\n- An independent review of the final code against items 1–7, with findings.\n- A self-contained Git bundle, patch and SHA256SUMS.\n- Short report: commit and tree IDs, changed files, choices (engine, migrations, capability shape, limits), exact `TESSERA_STRICT_RUNTIME=1 npm run check` results, review findings, limits.\n- Do not claim hosted CI success. Do not push, open a PR or merge on `khaed1/Tessera`; the owner imports the bundle.",
+  "publisherVersion": "0.1.0+bca1bfbf",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
