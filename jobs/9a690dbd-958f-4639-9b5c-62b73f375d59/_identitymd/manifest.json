@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "8211db9c9c1f6fafe544bd43d9d037d15ebfa2681ff5edf8ddd8a11ae0484ddd",
+  "artifacts": [
+    {
+      "bytes": 53811,
+      "hash": "274a00a0bd7e3e92baa815524151ed64a8d2ffe41d684889a963844bf2986947",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "9ae7f2aed1b3255f236c373203da74d05564bb798b9fa3de5d81964b033bdb45"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "6208734cdf5317a188e5c6dc2af68514fe66d13f7620146df9d349eb7e0db04f",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-fable-5-2",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "9ae7f2aed1b3255f236c373203da74d05564bb798b9fa3de5d81964b033bdb45",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+f9b7634b"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "d7e6877fd9e388bba6b27edab2ac756657c847f34bcbc0a3ecaf208a54f76377",
+      "evaluation": null,
+      "findings": 7,
+      "model": "claude-fable-5-2",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "f7e4ad84ba1a710883ffa8f39280f1440ee827d8dba6b50bf3b1973b212f351f",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "9a690dbd-958f-4639-9b5c-62b73f375d59",
+  "objective": "Conduct an independent scientific study to improve sports prediction accuracy for https://imdpicks.com/. Focus initially on NHL, NBA, NFL and MLB, with recommendations applicable to UFC, football, tennis and other sports.\n\nCompare statistical forecasting methods, Elo ratings, sport-specific models, injury and lineup adjustments, recent form, opponent strength, rest, travel, home advantage, bookmaker consensus, Kalshi and Polymarket historical market data.\n\nUse at least 100 completed historical events where verifiable pre-event observations and official outcomes are available. Compare identical events, outcomes and timestamps. Prevent hindsight bias, data leakage, selection bias and overfitting. Do not reconstruct missing forecasts. Compare original IMD predictions only when independently verified pre-event records are available; otherwise clearly state the limitation.\n\nEvaluate Brier score, log loss, calibration, sample size, coverage and uncertainty. Separate training and chronological holdout samples. Assess which signals provide genuine incremental predictive value beyond market consensus. Document missing data and inconsistent settlement rules.\n\nInvestigate how to select the strongest primary prediction and one alternative across relevant markets, including moneyline, totals and spreads, without inflating confidence or claiming guaranteed returns. Explain how uncertainty should be communicated to users.\n\nDeliver: methodology, verified sources, reproducible dataset or dataset references, benchmark results by sport, limitations, proposed model weights, calibration strategy, and a practical implementation roadmap for IMD PICKS. Distinguish verified findings from hypotheses. Do not place bets, execute transactions, request credentials, access private customer reports, or modify the website. If evidence is insufficient, report that honestly rather than inventing results.",
+  "publisherVersion": "0.1.0+bca1bfbf",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
