@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "5a4dd002168f8abaa0b6f143a6f3bec34404447a1b9e33ef87f245252f72f229",
+  "artifacts": [
+    {
+      "bytes": 29404,
+      "hash": "11a57b19440b4aa92dbfa043eaa440b3da52113274b0b0d2cc05af8985ab4527",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "4fa4687c3512fe8f2d23f77fa1892f99188694f4a1900fd2372f6e0fc261e5b3"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "0eca5d6d7ad6ddb47e81e2e533a069b9ec3a436b27ba5c360a4dda3013256c32",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-fable-5-2",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "4fa4687c3512fe8f2d23f77fa1892f99188694f4a1900fd2372f6e0fc261e5b3",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+0f3d0864"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "7f1dec5ffcbde1d88ca607ac38ef7545b0eda84f10878188e9ed8c9138392f4c",
+      "evaluation": null,
+      "findings": 8,
+      "model": "claude-fable-5-2",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "accb430f0cc32d3487e58bdeb1e81b87eda0373447d780baa84bd6e652b77541",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "a9f6f500-8a4f-4aed-8a91-cc60cac49029",
+  "objective": "IMD PICKS — VISUAL REDESIGN ONLY\nWebsite: https://imdpicks.com/\nRepository: AgentStewLC/launch-3500-imd-picks-complete\n\nGOAL\nRedesign the entire existing IMD PICKS website visually. Change ONLY appearance. Make it modern, colorful, premium, polished and professionally art-directed—not like a generic AI template. Every page must be beautiful, consistent and easy to understand.\n\nBRAND\nSports and IMD PICKS remain the focus. Do NOT make Pepe the main mascot. Keep IMD Swarm/Pepe origins only as subtle secondary details or Easter eggs. Blend premium sports-media design with restrained futuristic AI/Swarm visuals.\n\nREDESIGN ALL EXISTING PAGES\n- Homepage: cinematic sports photography, strong typography, balanced colors and clear navigation.\n- Every supported sport (NHL, NBA, NFL, UFC, boxing, soccer, tennis, etc.): relevant imagery, existing authentic logos and distinct visual atmosphere.\n- Sports pages, calendars, event lists, selection builder and Swarm research screens.\n- Customer dashboards, account pages, history, menus, headers and footers.\n- Reports: colorful sport-specific cards; BEST PICK immediately stands out; alternative, probability, confidence, risk/tolerance, odds and explanation are clearly separated and easy to scan. Make reports beautiful, readable, printable and shareable.\n\nDESIGN QUALITY\nUse excellent spacing, typography, hierarchy, color palettes, authentic imagery, subtle transitions and tasteful animations. Avoid clutter, childish graphics, excessive gradients, repetitive layouts and fake-looking AI imagery. Optimize desktop/mobile, accessibility and loading speed.\n\nSTRICT SCOPE — VISUAL ONLY\nDo NOT change or refactor business logic, backend, APIs, database, data providers, schedules, sports coverage, Swarm/research/prediction algorithms, report generation/schema/content, routes/URLs, authentication, customer data, payments, wallets, tokens, pricing, checkout or integrations. Do not change how any feature works. Never replace real data or logos with mockups. Avoid unnecessary dependencies.\n\nIMPLEMENTATION & SAFETY\nInspect the code first. Work on a separate branch and isolated preview. Limit changes to styles/CSS, themes, visual components and image assets. Preserve all component contracts, props, state, event handlers, data bindings and existing behavior. Regression-test navigation, sports pages, event selection, Swarm research, report viewing and checkout (no transactions). Test desktop/mobile and performance.\n\nDELIVERY\nProvide preview URL, branch/commit, screenshots and a concise change/test summary. Do NOT merge or deploy to production. Wait for explicit approval.\n\nSUCCESS: IMD PICKS should look like a premium international sports analytics brand. Only how it LOOKS may change; everything it DOES must remain exactly the same.",
+  "publisherVersion": "0.1.0+0f3d0864",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
