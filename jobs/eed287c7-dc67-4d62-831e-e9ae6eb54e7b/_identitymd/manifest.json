@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "a987d97570da037e4418f2b0b032d2c0c945d075afcd85cbacb67b86f0be5591",
+  "artifacts": [
+    {
+      "bytes": 63703,
+      "hash": "87fc9e171b4036e4c051604306f8d39577ff380dd99ff1189fc42bd43a1fde34",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "938899b8a1212e169d8512f4211d4bc557181da30023c02f651de2e482efa01c"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "468e82a89b9bfe188ef46b055e2ea554bde626cc162630c20effb0fcc7e13fed",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-fable-5-2",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "938899b8a1212e169d8512f4211d4bc557181da30023c02f651de2e482efa01c",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+0f3d0864"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "484ad28edc4bdd21e838e62af2f71765f1e268c2882be2fe618efcfb2fc27f58",
+      "evaluation": null,
+      "findings": 3,
+      "model": "claude-fable-5-2",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "c625627fa333e67b7f3cec0c88a42be1594f668c9a9acd288f7e11a7b0acfb45",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "eed287c7-dc67-4d62-831e-e9ae6eb54e7b",
+  "objective": "Build and test on Sepolia (chainId 11155111) the reference Solidity contracts for Proof House Drop 002 Custom Submission #0: 'What World — The Perfect Sphere of the Trinity' (360 pieces).\n\nSPEC & ARTWORK REFERENCE: https://pds.ein.place/drop/what-world-002/ (publish first) and https://github.com/mylesdaughtry/proof-house-contracts (ArtHouse.sol + ArtifactsPiece.sol).\n\nBINDING SPLIT INVARIANTS (exact integer bps, sum = 10,000, pull-withdrawal fallback, zero admin after deploy):\n1. Primary Mint (10,000 bps): 500 bps Proof House Ops, 500 bps IMD Buyback & Burn, 200 bps Artist Tithe, 3,500 bps Minting Broker (1,500 bps ArtHouse broker ledger + 2,000 bps direct originalBroker boost; if broker == address(0), 1,500 bps burns IMD and 2,000 bps goes to project treasury), 5,300 bps What World Open Infrastructure Revenue.\n2. Immutable Grandfather Record: mint writes originalBroker[pieceId] once forever.\n3. Secondary Resale Escrow (10,000 bps): 9,000 bps Seller, 250 bps Active Resale Broker (buyer's broker), 200 bps Artist Tithe, 550 bps Grandfather Broker (paid automatically to originalBroker[pieceId] on every resale). Zero tax on non-sale transfers.\n4. On-chain SVG storage via SSTORE2 (deterministic 360-meridian plate renderer, zero scripts, zero external refs). Sepolia test treasury: 0x4e0fA57Bde726079356537E2F34d671E9F41ADbc.\n\nDELIVERABLES: Solidity contracts, Foundry fuzz tests proving 10,000 bps conservation & dust-free accounting across mint/self-broker/no-broker/resale paths, gas report, and static Sepolia viewer.\n\nMint price: 0.12 ETH (Sepolia testnet)\nWho can mint: anyone, optionally naming an originalBroker address at mint, up to 360 supply\nCollection symbol: WWD2",
+  "publisherVersion": "0.1.0+0f3d0864",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
