@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "56b49a3851ce9b360b65186b147b544b4e720084064ac0949f0abed05ddd8c78",
+  "artifacts": [
+    {
+      "bytes": 63803,
+      "hash": "bc23d50e8de95ff1eb2b361b81d72b17801c4edf06e59f9f8d1fa619509ee2dd",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "0a91ffdd3dbd942e986488e46486864c848a2d3c23f5bf31430af1c3bccc4fef"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "2a2bbe7421f10a578041681394ec3014e4b3417706bff23d0daf76f162905496",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "0a91ffdd3dbd942e986488e46486864c848a2d3c23f5bf31430af1c3bccc4fef",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+0f3d0864"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "30739b66307c87c9369738211a40f21534a7bd99a47578b7ab8fe9113a17443f",
+      "evaluation": null,
+      "findings": 9,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "00194db133369ef3247bc49b064e418cefe9fbc0de94af8a06452ef5c4a81be4",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "34015262-2240-4a22-8dbe-7385ff210fac",
+  "objective": "Research how to improve IMD PICKS / IMD Swarm prediction accuracy across EVERY supported sport. Goal: CUSTOM analysis for each event, not generic templates or identical pick logic.\n\nReview prior IMD PICKS research, reports, errors, data and Swarm workflow. Rank root causes and improvements by impact, reliability, cost and speed.\n\nFor each event, use verified, current information: team/player strength, recent form adjusted for opponent quality, matchup/style, home/away or surface, injuries and confirmed lineups, fatigue/travel/schedule, tactics, weather when relevant, motivation, news, odds and line movement. Adapt factors and weights to the sport, league, event and market. Never force irrelevant factors or use one model for every sport.\n\nCompare appropriate markets, not just moneyline: winner, spread/handicap, totals, player/team props and sport-specific markets. Choose the strongest evidence-based, risk-adjusted pick. Explain briefly why it beats alternatives. Give one best alternative when supported. Never invent odds, stats, injuries or sources. Flag missing/conflicting data and lower confidence.\n\nFor every event provide: (1) one clear primary pick, (2) best alternative, (3) estimated probability and calibrated confidence, (4) risk/tolerance percentage and key risks, (5) concise evidence-based explanation, (6) verified odds/value only when available, and (7) sources and data timestamp. Distinguish model probability from bookmaker implied probability. Avoid false precision and overconfidence. Always provide the best defensible forecast; when evidence is weak, state low confidence and why instead of inventing certainty or leaving the customer without a prognosis.\n\nTest improvements using chronological train/test splits and out-of-sample results. Prevent data leakage, hindsight bias, duplicate events and cherry-picking. Track accuracy, calibration, Brier score/log loss, ROI and closing-line value when reliable odds exist. Compare with the current Swarm baseline and market benchmarks. Show sample sizes and uncertainty; claim improvement only when proven.\n\nPropose a lightweight learning loop: save predictions before kickoff, verify official results, classify errors, detect recurring weaknesses, recalibrate by sport/market, then test changes in shadow mode. Keep audit logs and rollback capability. Prefer small, testable improvements; do not slow down or block Swarm.\n\nDeliver prior-research findings, ranked root causes, the event-specific framework, sport-by-sport rules, validation results, implementation steps and measurable success criteria. Keep it fast, robust and affordable.\n\nResearch and recommend only. Do NOT change the live imdpicks.com site, customer reports, payments/pricing, production models or schedules; do not launch paid jobs, deploy changes or affect live operations without separate approval. Priority: better, honest, explainable predictions for every event while IMD PICKS remains fully functional.",
+  "publisherVersion": "0.1.0+0f3d0864",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
