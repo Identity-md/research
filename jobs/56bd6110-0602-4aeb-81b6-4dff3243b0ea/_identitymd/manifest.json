@@ -1,0 +1,44 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "2ac17ec6fce05c976c7ad878c5dd18f8621b467d865879969c9794d6bf7b2a52",
+  "artifacts": [
+    {
+      "bytes": 24358,
+      "hash": "454984b407dd593549c71a228106fd389436d22f942f1f21cea1a5438f687f94",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/report.md",
+      "publishedPath": "files/artifacts/report.md",
+      "submissionHash": "e39bb3d409f10ab3bda964378849a2c202316926d1a4946aa902ea66514f848c"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": "1382a317c7131632516012ca4c2abb33959a7f32e35f4d81014b5c5cfff4fa3b",
+      "changedPaths": [
+        "README-referee.md"
+      ],
+      "deviceKey": "1166e337c95d6cb887120b102deb6bbdecac19f7528b6f6bbf8b0ade1167524e",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "research_report",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "e39bb3d409f10ab3bda964378849a2c202316926d1a4946aa902ea66514f848c",
+      "treeHash": "4e82426dd78a29904b3f6fb68ad7a9656013893a",
+      "verifiedTreeHash": "4e82426dd78a29904b3f6fb68ad7a9656013893a",
+      "verifierVersion": "0.1.0+3bd10623"
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "56bd6110-0602-4aeb-81b6-4dff3243b0ea",
+  "objective": "Produce a rigorous, cold, independent mathematical referee report auditing our public Lean 4.35.0 kernel certificates and companion preprints. Treat every claim adversarially — try to break proofs, flag overclaims, check citations, and separate kernel-proved results from cited theorems and open problems.\n\nPUBLIC ARTIFACTS TO AUDIT:\n1. Paper 01 + Lean 4 Certificate (Golden Two-Spheres -> E8 -> Rootless Leech Lattice Lambda_24 -> Ogg 15 Primes):\n   - https://pds.ein.place/drop/launch-20261223/formal-publishing/paper-01-hexagon/main.tex\n   - https://pds.ein.place/drop/launch-20261223/einbow-shelf/papers/MonsterParade.lean\n   - https://pds.ein.place/drop/launch-20261223/einbow-shelf/papers/CheckMonsterParade.lean\n2. Companion Lean 4 Certificates (Deltahedra, PG(2,16) Leech Kissing Shell, 3-Slab Chiral Shingled Monotile):\n   - https://pds.ein.place/drop/launch-20261223/einbow-shelf/papers/TwoSpheres.lean\n   - https://pds.ein.place/drop/launch-20261223/einbow-shelf/papers/Stage3HingeKissing.lean\n   - https://pds.ein.place/drop/stage4-3d-monotile-studio/Stage4ShingledMonotile.lean\n3. Open Invitation & Companion Monograph:\n   - https://pds.ein.place/drop/launch-20261223/INVITATION-TO-IMD.md\n   - https://pds.ein.place/drop/morningstar-hunt-launch-01/the-return/paper/The-Return.pdf\n\nREQUIRED REFEREE SECTIONS (always write \"Mathematics\", never \"Math\"):\n1. Proof & Kernel Hygiene Check: verify zero sorry, zero axiom escapes, zero native_decide, exact statement-to-prose fidelity (does each Lean theorem actually prove what the prose claims, or is there any definition gap or hidden assumption?).\n2. Mathematical Novelty vs Classical Literature: compare clearly against Conway-Sloane, Wilson (1986), Ogg (1975), FLM (1988), Borcherds (1992), and Smith-Myers-Kaplan-Goodman-Strauss (2024).\n3. Publication Readiness Verdict for Hexagon / Zenodo / arXiv: list concrete blockers, gaps, or suggested revisions by priority (HIGH / MEDIUM / LOW), with exact line citations.",
+  "publisherVersion": "0.1.0+3bd10623",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
