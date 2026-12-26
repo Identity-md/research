@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "0a31bea5ef7b70f65f3212c38dbf2024d7476e309bbf046db2d6cde6f852092a",
+  "artifacts": [
+    {
+      "bytes": 13180,
+      "hash": "eb77f0e3c2fe1c8d313eec4d89b34eb3452ed584a36235e39bddd7d61fd05a72",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "c39461bc18a00b7493c2fb2f1b8c9a58cde0e458cfe54c6c9122351943d99d56"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "2a2bbe7421f10a578041681394ec3014e4b3417706bff23d0daf76f162905496",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "c39461bc18a00b7493c2fb2f1b8c9a58cde0e458cfe54c6c9122351943d99d56",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+0f3d0864"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "1091c186c92b376fe8e7c9664a19eb0e7999a991559d29e48d84742811d7788c",
+      "evaluation": null,
+      "findings": 2,
+      "model": "gpt-6-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "667ee3ad4f2c6aa2f7a37d3e52125a484099d84b48eb88c9af566916a37673fe",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "879fffa1-351a-4510-bd1d-2db04211b981",
+  "objective": "# Tessera Job 4 R2 — Targeted corrections\n\nRepo: https://github.com/khaed1/Tessera\nBase: frozen Job 4 commit `4e5fe678f63626b99fc10d405aeb4aab93f8c8ca` (tree `447d2c2`), sole parent `main` @ `6edf375`. Take it from `identity-md-launches/goal-3897-tessera-job-4` @ `36ddf7f`, `delivery/job4-final/tessera-job4.bundle`. Confirm the SHAs first.\nRead the Job 4 report and both reviews there. Do not redesign or expand scope. Fix only these:\n\n1. M-1, bounded inbound discovery on PostgreSQL. Rows examined must not grow with unrelated records. Back it with a target-keyed index path, deterministic order and cursor pagination; success must not rely on hand-tuned statistics or planner hints. Live tests with realistic data and clustered inbound targets at 5,000 and 10,000 records, first and continuation pages, comparing `EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON)` before and after to show the index path and bounded work.\n2. M-2, environment isolation. `inspect --postgres` uses only `TESSERA_PG_URL`: no silent fallback to `PGPORT`, `PGHOST`, `PGUSER`, `PGDATABASE`, `PGPASSWORD` or any other `PG*` variable, whether or not the URL sets that part; no delay or undocumented exit code. Test values that conflict with the URL, parts the URL omits, and malformed `PGPORT`.\n3. M-3, archive size. Enforce the 256 MiB limit while reading, so a file that grows or is replaced after the check cannot bypass it. Keep the error handling and document the per-call replay cost.\n4. L-7, CLI text output also escapes U+200E, U+200F, U+061C, zero-width characters and U+FEFF. Display only: stored names, JSON output and search are unchanged. Test with Arabic names.\n5. The strict-check failure in `test/pg-client-socket.test.mjs` (also on the base) is a test bug, not a sandbox limit: a long TMPDIR pushes the Unix socket path past 107 bytes, listen() fails unhandled and Node aborts. Fix only that: build the socket directory under TMPDIR if the full path fits in 100 bytes, else under /tmp, and reject listen errors. No change to `pg-client` or the test's checks; document the cause in the report.\n\nConstraints: no change to canonical semantics, authorization, `verify` or other features; no new dependency; keep all 1230 tests. Run `npm run test:postgres` on PostgreSQL 16, 17 and 18 (embedded-postgres builds are fine), results per version.\n\nDelivery (deliver files only):\n- One new commit whose parent is `4e5fe67`, message without attribution trailers.\n- Freeze it, then build the bundle, patch and SHA256SUMS at once and attach them.\n- An independent review of the frozen commit by a reviewer who wrote none of it, against points 1–5, findings by severity.\n- Short report: commit and tree IDs, changed files, the M-1 plans before and after, `TESSERA_STRICT_RUNTIME=1 npm run check` (must exit 0) and `npm run test:postgres` results per server version, review findings, limits.\n- Do not claim hosted CI success.",
+  "publisherVersion": "0.1.0+3bd10623",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
