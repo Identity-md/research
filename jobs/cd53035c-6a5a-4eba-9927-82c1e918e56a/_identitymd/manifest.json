@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "c3a33c89a2f483c50a813e934299894c4240b1be3776318dcc418c1791bea794",
+  "artifacts": [
+    {
+      "bytes": 63449,
+      "hash": "6024be59a324e2335039da291dad163bdcc6c36d0bcfd71a60e4fe792aa97a8b",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "5dd043c0836c3eacd8800ad41931a9a207e6ff04d1b035860898abb9c6a3db7e"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "4ba44f3d5ab7b010895a775f74901bfc7f9cae8f3ed681e13f9731833d860428",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "5dd043c0836c3eacd8800ad41931a9a207e6ff04d1b035860898abb9c6a3db7e",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+3bd10623"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "bfffb5246a55ee5df152280f80c250e8f206816317071e69ec4340b0966b7edd",
+      "evaluation": null,
+      "findings": 2,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "1228fa02d238c9199fca17734f7d2e7d0d87c89079f68489127871e3446e41b9",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "cd53035c-6a5a-4eba-9927-82c1e918e56a",
+  "objective": "Build and deploy on Sepolia (chainId 11155111 only; mainnet later on explicit order) the Personal Superposition Token (P$T) ERC-721 collection and static claim site.\n\nSOURCE OF TRUTH: https://pds.ein.place/drop/launch-20261223/pst-spec.md and https://pds.ein.place/drop/launch-20261223/ — read first.\n\nBINDING PARAMETERS (never invent or substitute):\n- Sepolia treasury & ERC-2981 royalty receiver (public immutable): 0x4e0fA57Bde726079356537E2F34d671E9F41ADbc\n- Sepolia test allowlist root (public immutable, singleton leaf keccak256(abi.encodePacked(0x4e0fA57Bde726079356537E2F34d671E9F41ADbc))): 0x2d28386345be0603e2ca44176202d283b31533202b8070b80db670540dea8bb8\n- Supply: 28 genesis tokens (5 aperiodic pieces + 23 eintile words), minted on claim in order (\"one available place, not a pre-reserved tile\"), each with metadata carrying name, tile, words, and flat $PLACE = 1 (untied from any launchpad token).\n- Security & royalty rules: ERC-721 + ERC-4906 + ERC-2981 returning (treasury, salePrice / 50) (2% voluntary marketplace royalty, overflow-safe at uint256.max, ZERO fee/tax on plain transfers, zero royalty on initial claim). Use mapping(address => bool) public claimed (never raw sstore(caller(),1)), checks-effects-interactions before _safeMint, msg.sender == recipient, zero admin/owner/proxy/pause.\n- Adapt packed 20-byte sorted-pair leaf logic from https://github.com/identity-md-launches/launch-419-allowlist-claim-small-value-free and 721/4906/2981 shape from launch-3253.\n\nDELIVERABLES: Foundry contracts + tests (singleton + multi-leaf sorted-pair proofs, replay/rejecting-receiver rollback, salePrice=uint256.max royalty, zero transfer tax), Sepolia deploy receipt (address + tx), and static IPFS claim page.\n\nMint price: Mint price: 0 (free Merkle allowlist claim) · Who can mint: allowlisted addresses via Merkle proof, 1 per address\nCollection symbol: PST\nLimit per wallet: 1",
+  "publisherVersion": "0.1.0+3bd10623",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
