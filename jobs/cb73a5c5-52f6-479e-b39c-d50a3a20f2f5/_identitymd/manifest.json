@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "ccea15f3951881bae0ffe30f93458867962c51a5e0f95bd87547cc845ccd3af9",
+  "artifacts": [
+    {
+      "bytes": 29330,
+      "hash": "f1e1de22275bba13c81177a81a69ee3e540008aa6b3c10eabb1938bc6c01d48c",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "405d1e3e00b37c258572e95a3043da3045ee0b43499338f6e30e47a786798ba8"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "4ba44f3d5ab7b010895a775f74901bfc7f9cae8f3ed681e13f9731833d860428",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "405d1e3e00b37c258572e95a3043da3045ee0b43499338f6e30e47a786798ba8",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+05345a19"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "aeca54a62e4f602eaa979ce4c7f737de0898b5535ee83d58fee1075184f7cc37",
+      "evaluation": null,
+      "findings": 0,
+      "model": "gpt-6-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "67c8f0a1f3a60e9262a02191e3072d6550f8416e7ca3a65c7c37dd6f6d43a78f",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "cb73a5c5-52f6-479e-b39c-d50a3a20f2f5",
+  "objective": "Build, test (Foundry unit + fuzz + invariant tests), independently review, and deploy on SEPOLIA (chainId: 11155111) our public 12,000-supply CASPr Collectable and Team-Badge ERC-721 contracts for standard EVM EOA wallets (GuildCaspr12K.sol — contracts only, zero ERC-20, zero liquidity pool, zero pooled ETH, zero Safe/upgrade proxy, zero admin backdoor).\n\nPublic spec: https://pds.ein.place/drop/launch-20261223/game-board-scoring-hook-spec.md\nExact 9-face CASPr shape coordinates (MUST be exact, never approximated): https://pds.ein.place/drop/monotile-scaffold/assets/CASPr.shape.json\n\nBINDING SEPOLIA (chainId: 11155111) PARAMETERS (never invent or alter):\n- Token name: CASPr Guild Badges | Token symbol: CASPR (ASCII only) | Total supply: 12000 (0 ETH free mint; 4 cohorts x 3,000 cap each: 0=IMD_EXCLUSIVE fixed 2% / 200 bps self-diluting weight bucket; 1=PROOF_HOUSE; 2=GAME_LEADERS gated by scoreboardHook; 3=ATPROTO_BRIDGE with bindAtDid).\n- Constructor wiring in Sepolia deploy script: deploy SepoliaMockScoreboardHook in the same script and pass it as immutable scoreboardHook, plus immutable authority 0x293a101C65A367263141E0F354f1c6fCD190CEf3 (no EVM Safe).\n- ERC-721 + ERC-4906 + ERC-5192: exact 9 single CASPr hexagons (Gamma, Delta, Theta, Lambda, Xi, Pi, Sigma, Phi, Psi) SVG tokenURI (< 16.77M gas) from CASPr.shape.json integer vertices.\n- LockState: UNLOCKED by default (tradable, 0 weight); opt-in lockAsBadge() -> HOLDER_BADGE (ERC-5192, activates bucket weight, FREE unlock anytime via unlockFromBadge()); optional lockToExternalBadge(tokenId, anchor) via IExternalBadgeAnchor.canUnlock().\n- Social recovery: setGuardians(address[3]) + 2-of-3 quorum + 2 days timelock + monotonic epoch preserving lock state.\n- Required read-only getters: COHORT_CAP, IMD_BUCKET_BPS, CORE_BUCKET_BPS, cohortMinted, cohortLockedCount, cohortOf, casprFaceOf (0..8), lockStateOf, locked, activeWeightWad, atDidOf, tileLabelOf, stackedAvatarHash.",
+  "publisherVersion": "0.1.0+05345a19",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
