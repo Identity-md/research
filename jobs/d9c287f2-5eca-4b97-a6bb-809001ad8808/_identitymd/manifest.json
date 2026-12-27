@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "ca28e28a28f4ff682621954741eba7a2c6fe3dd9171bce226cfaee483e5c8743",
+  "artifacts": [
+    {
+      "bytes": 63072,
+      "hash": "76fc54d15868befae7ea9a9ea3790bf51051031600824f073567b3c1865f3bab",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "0e0d1113d6dbf35c48d38445ce13c4a24d1bd54879110ca9f8953cc4330b1feb"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "4ba44f3d5ab7b010895a775f74901bfc7f9cae8f3ed681e13f9731833d860428",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "0e0d1113d6dbf35c48d38445ce13c4a24d1bd54879110ca9f8953cc4330b1feb",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+05345a19"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "9abb45864e8fdce1265358106a7423d2998828fcb54a2bb5f8ff4e3dbf5404c3",
+      "evaluation": null,
+      "findings": 10,
+      "model": "claude-fable-5-2",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "cd0fa78f083009444013e9281886d09e79a3e193e9deb67eeeea576b00ab65e7",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "d9c287f2-5eca-4b97-a6bb-809001ad8808",
+  "objective": "Mission: find the proven recipe for a Hollywood-grade AI film in Higgsfield Happy Wan + Blender. You are a research swarm; cite public, dated sources. It must hold over ~36 min and hundreds of shots: consistent characters (face, hair, build, costume); exact movement (the written blocking, lifelike, nothing invented); a stable world (rooms, props, light, screen direction; invisible joins); a storyline that plays as cinema, not a clip chain.\n\nPipeline: parts ≤44 s (ref-video cap 45 s), ~80 words/min, a cut per ~3.5 s, connector clips at place/time changes, narrator, no subtitles. Blender simple-shape layout first; its clips are references. Happy Wan (WAN-family) reference mode: prose prompt (cap 25,000 chars) + ~5 key pictures + head-and-neck face refs; duration set in UI, never in prompt; tests at 480p; music in post.\n\nKnown (overturn only with evidence): (1) Happy Wan copies a reference video's cuts, stiff poses, textures, light and sound; send layout clips silent (marker colors leak). (2) Fully pre-cut reference video = dead film; the model needs freedom. (3) Best control: two 5-10 s Blender clips fix start + end, middle free; prompt = story + camera character, no shot lists or seconds. (4) One realistic pencil drawing per shot (from real stills) is copied nearly literally - strongest movement lever; a side swap needs its own drawing. (5) Small gestures kill the mood; big actions only. (6) Audio references accepted, untested. (7) Filters reject violence words; phrase around them.\n\nLanes (+1 adversarial reviewer): P1 Character identity, <1 error per 20 shots: ref-image count/crops/angles, per-film vs per-scene sets, phrasing binding name-face-costume, seed policy; Higgsfield's consistency features today (Soul-type ID, start/end-frame) and the WAN ecosystem (Phantom subject refs, VACE, LoRAs). P2 Exact movement: rank two-anchor clips, per-shot drawings, full greybox video, pose/depth conditioning if reachable, and hybrids by precision x liveliness x cost; say when each wins. P3 World + seams: what pins a set (room plates, look-card text, same key pictures)? Automated continuity QA; best within-scene seam (end state = next start). P4 Storyline: map the 8-sequence feature structure and scene want/obstacle/turn onto our grid; why AI films feel like clip chains, with fixes; mine >10-min AI-film postmortems and classical previz.\n\nStandards: today's Higgsfield docs/changelog (date claims), WAN community practice, classical craft; prefer <6 months. Grade rules: A = cheaply verifiable, B = independent reports, C = untested (never a rule).\n\nDeliver one report: (1) the recipe: numbered rules per stage (script, layout/drawings, refs, prompt, generation, QA, repair), graded + sourced; (2) per-shot asset checklist; (3) ≤12 cheap 480p A/B tests with decision rules; (4) risks at 300 shots + fallbacks; (5) top 10 things we didn't know. A rule that can't survive 300 shots isn't a rule; where sources clash, design the test that settles it.",
+  "publisherVersion": "0.1.0+05345a19",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
