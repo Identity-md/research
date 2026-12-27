@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "6a045f863b1eb65f21f2dbae984eb78cf60310f89b484b9831863a895492dd4f",
+  "artifacts": [
+    {
+      "bytes": 41240,
+      "hash": "ea520b8e514b338336b52f6877e6c5c86049eb842b0e4a9e053f8257c8d97ef5",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "a41268165b4a009536b7dbb74e826d966fb9623820b69c73b4aecbf8ef7c8a45"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "0eca5d6d7ad6ddb47e81e2e533a069b9ec3a436b27ba5c360a4dda3013256c32",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-fable-5-2",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "a41268165b4a009536b7dbb74e826d966fb9623820b69c73b4aecbf8ef7c8a45",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+3bd10623"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "4fa6ac0d62fd2e018cbd4054ec26a36fdd6f8b13aab4ece5d4417b5cde7a0d72",
+      "evaluation": null,
+      "findings": 10,
+      "model": "gpt-6.2-sol",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "d0e0cffa925989f2a43cab9b9946c958f49a85edbace1cfa89495d4581ee6f37",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "7cbfa7c9-fa06-4d23-b6b7-397606c24e7a",
+  "objective": "# Tessera Job 5 — Intake + Validation\n\nRepo: https://github.com/khaed1/Tessera · Base: `main` @ `86e7ba12c6bd4057a53b194c7a877e80388a013b` (tree `87f89ed`). Confirm both SHAs first.\nCode is the source of truth; reuse Jobs 1–3. Implement, not a design. Goal: bounded, isolated intake of a model package to a persisted disposition; nothing executed or admitted.\n\n1. Input: a directory or tar/zip (gzip allowed). Reject early on sizes, file and small-file counts, metadata size, compression ratio, nesting depth, path length, absolute or `..` paths, links, special files, names colliding after NFC. No external programs.\n2. Never load or run content. Read safetensors/GGUF headers by declared length, validated and capped; scan pickle files by opcode, never unpickling, and record imports as a Finding (not a safety claim). SHA-256 per file via Job 1 in an `intake-observed` manifest.\n3. Isolation: a technology-neutral interface with one implementation: inspection runs in a separate short-lived Node process using its permission flags, with read-only access to the input alone, nothing passed down from the parent, budgets, always cleaned up. Results record the profile (`process`). No containers or microVMs.\n4. Disposition: a Job 2 intake disposition with Findings and manifest, via Job 3 durable operations, under a new deny-by-default intake capability. Never set archive class or custody.\n5. Sealed queue: embargoed Findings go to a sealed area off the public store: no read API, never in discovery, `inspect`, export or archives. A release capability publishes it on or after its date as a normal record; its history names when it was sealed.\n6. Large models: stream, hashing incrementally with a bounded heap; no full copies or extraction. Budgets scale with bytes under hard caps (time, inactivity, heap, concurrency); default caps must fit the default sizes. Default size limits are at least 1 TiB per file and 4 TiB per package. Asynchronous; per-file progress in operation status. A file changing mid-intake is rejected. Resume reuses a result only if hash, scanner version and policy match.\n\nLimits configurable, defaults justified, boundary-tested. Keep all 1247 tests and public APIs; justify new dependencies; no storage, admission, retrieval, Hub/API, blockchain.\n\nTests: hostile fixtures (bombs, traversal, links, colliding names, oversized headers, malicious pickle), replay and conflict, both adapters, `npm run test:postgres` on PostgreSQL 16, 17, 18, no sealed leak. Sparse files prove heap use stays flat as size grows.\n\nDelivery (deliver files only):\n- One commit, parent `86e7ba1`, no attribution trailers. Freeze it, then build and attach bundle, patch, SHA256SUMS.\n- Independent review by a non-author, findings by severity.\n- Report: IDs, changed files, defaults and their rationale, design limitations, `TESSERA_STRICT_RUNTIME=1 npm run check`, live results per version, review findings. No hosted CI claims.",
+  "publisherVersion": "0.1.0+3bd10623",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
