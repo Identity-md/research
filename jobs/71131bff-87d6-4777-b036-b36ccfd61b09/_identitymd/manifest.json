@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "11ac08227cf95825c0c888ae5c947e84adc8d31aabb54ad817175f983b266b78",
+  "artifacts": [
+    {
+      "bytes": 28140,
+      "hash": "8ececf2e361438510007d4a40640ba8b804a933a967cc76128f23f339d47ace9",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "db5bb872bde082ecdc947acdb919cd81c1387dce0f3eb052afc63df954ce6948"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "a11a2548561202060d91f2958eb777cf289a47192203ea2c941beffa898f0242",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "db5bb872bde082ecdc947acdb919cd81c1387dce0f3eb052afc63df954ce6948",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+05345a19"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "699fb03b7f482edbb7317374b1077beb3cf2e71f423f60e9ea332cee92b0d450",
+      "evaluation": null,
+      "findings": 4,
+      "model": "gpt-6-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "ac5b944ca6925415158c3c60ff524c13613f3081d0ee850afe5899489ee0a186",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "71131bff-87d6-4777-b036-b36ccfd61b09",
+  "objective": "Tessera Job 6 — Archive Admission\n\nRepo: khaed1/Tessera · Base: main 041155b02966ef9fd45548c729a893211d680340 (tree 35bcdf9966b84b0db7e899870f8592387299f377). Confirm both SHAs first.\n\nCode is the source of truth; spec: Contract 3 §28–43, docs/architecture/canonical-data-contracts-*.md. Implement, not a design.\n\n1. Each collection: own curators, versioned Admission Policy (data, no criteria in code). New capabilities admission.submit, admission.decide, access.determine: deny by default, none implies another. A grant covers only its collection; for Tessera Core, decide and determine are held only by Tessera's designated authority. No global curator.\n2. Core needs an intake disposition verified by readParts or a public read, never raw store.read. Registry needs none and claims no files.\n3. Every outcome appends an Admission Decision (authority, policy version, rationale, evidence, uncertainty); archive records only from:\n- core: Core record pinning the intake and manifest entries;\n- registry: Registry record, no files;\n- both: linked Core and Registry records, separate scopes;\n- partial: Core record listing included and excluded entries, by policy clause only;\n- deferred: none; open, conditions stated;\n- declined: none; may be reconsidered;\n- withdrawn: none, by submitter;\n- superseded: per new outcome, citing the prior one.\nNo bare accepted/approved/rejected.\n4. Access Determination (D-08, §37–38), by an access.determine holder: allowed, restricted, denied or unknown for public download of a scope, with basis. It grants no redistribution, mirroring, modification or execution right. Code judges no licence; a bare evidence link is no permission. A later one changes current access, not past decisions.\n5. Core gates, refused by default: no allowed determination for the exact scope (use deferred, declined or registry); any incomplete-coverage Finding; missing entries (except partial). Incomplete coverage passes only by explicit policy clause and stays incomplete. Security Findings do not block; the decision cites each; security or privacy limits go through D-08.\n6. Core records the public-download consequence, no second approval. Admission creates no rights, implies no safety or preservation, hides no intake record.\n7. Sealed or restricted Findings never reach public records or search.\n8. One store transaction per decision and operation reference; retries replay; concurrent decisions: one wins, rest conflict.\n\nOut: storage, replication, retrieval (Jobs 7–8), voting, tokens, scoring.\n\nTests: §41 cases, each outcome and gate, discovery and inspect, two collections, unauthorized or stale moves, retries, concurrency, leaks, mid-write failure, PostgreSQL 16/17/18. Old tests change only for bugs.\n\nDelivery: deliver files only. One commit, parent 041155b, no attribution trailers. Freeze it, then build and attach bundle, patch, SHA256SUMS. Independent review of the final commit by a non-author, findings by severity. Report. No hosted CI claims.",
+  "publisherVersion": "0.1.0+05345a19",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
