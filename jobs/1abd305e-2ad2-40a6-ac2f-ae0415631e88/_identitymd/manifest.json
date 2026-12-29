@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "a51ca47f25181b8ccc203081ed79bfe32c4058ae93fafe8e8c6c47cc2b3df072",
+  "artifacts": [
+    {
+      "bytes": 63900,
+      "hash": "4c305038ab976405c64c5b8994d52d5a1865b59f395bdbfea9644f465089d763",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "cea6da4bcf0a9025d0eb43b16f1fa61f4decf16dbb56c8604933f9c388c5447a"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "8cb9deeead5ce5710693b057dbc8baad8d87157716ee3fe80337f500ed4f4c56",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "cea6da4bcf0a9025d0eb43b16f1fa61f4decf16dbb56c8604933f9c388c5447a",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+b3e6a2e4"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "a6d6df9f16a146516b3ae4de470c5dc42a48c1e8c6f32736805964f2ccad6360",
+      "evaluation": null,
+      "findings": 2,
+      "model": "gpt-6-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "e17b37ff54f8bac9aab26266ca662f95b0d479d541356ced09d004d49c01012f",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "1abd305e-2ad2-40a6-ac2f-ae0415631e88",
+  "objective": "Tessera Job 6.2 — independent final review of archive admission\n\nRepo: github.com/khaed1/Tessera · Base: main 041155b02966ef9fd45548c729a893211d680340. Candidate: commit 1bf63b588d883a14a4b1ca1bceada47b9910ff75, tree f18cdfc2c1963a8e68cc539d51619dc8a66cf0c1, parent 041155b, not on GitHub. Fetch the bundle, patch and SHA256SUMS from github.com/khaed1/claude, branch claude/kind-shannon-ipnors, folder imd/verification/job6-1/round4/release/. Confirm both SHAs first: checksums, bundle verify, fetch gives that commit and tree, the patch on 041155b gives the same tree.\n\nCode is the source of truth. This is a review, not an implementation: change no source code.\n\nScope: the whole admission domain on this commit, not only the latest repairs. Read Contract 3 (docs/architecture/canonical-data-contracts-and-domain-interface-specifications.md, §28–43) in full and check the code against it. Earlier rulings and findings are in khaed1/claude HANDOFF.md (Job 6 and 6.1 rows, intake trust rules) and imd/verification/job6-1/ (REVIEW.md, round2/, round3/ with probes).\n\nCheck in particular:\n1. Recusal: barred from submit, reassess, review, assess, recording recusals, decide and held handling; one direct hop only (same model, same exact description, same pinned intake, or at least half the recused package bytes shared by distinct content hash and size). Judge two open limits: a candidate's own revisions widening its relations, and generic descriptions relating unrelated candidates. Say whether each is a real defect or an acceptable bounded limit.\n2. Sealed data never public: sealed gaps invisible before release and shown after; held submissions give one uniform reply with no oracle by code, status, views, retries or timing.\n3. Authority: Tessera Core decide and determine only by Tessera's designated authority; no grant bypass; time fields bound to the operation clock; restore replays the same rules.\n4. Cost: the content overlap check and the full ledger rescans (F9, N4); report figures you obtain and whether the cost is acceptable now.\n5. Anything else that breaks the Contract.\n\nAccepted limits, not to be counted unless worse than documented: F9/N4 linear cost, F11/F12 literal-text limits, F13/N7 unauthenticated restore and held state lost on restore, N6 human publication policy.\n\nDelivery: deliver files only. A report with a verdict (RELEASE or HOLD; HOLD only for an unresolved High or Medium), a status table for earlier findings, and every new finding with severity, file:line and a reproducible probe script with its output. Attach the probes. Done means the report and probes are delivered. No hosted CI claims.",
+  "publisherVersion": "0.1.0+b3e6a2e4",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
