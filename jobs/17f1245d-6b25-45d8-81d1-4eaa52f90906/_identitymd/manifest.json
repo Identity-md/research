@@ -1,0 +1,42 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "add94f6d4f965ab12f6817fb9c1ab52cad9959cba58cf3ea7adbd51f7a83defd",
+  "artifacts": [
+    {
+      "bytes": 39764,
+      "hash": "6fd2f57d238e609de76a8237fdc5f089137af3557a1e678e2773c927df406f5a",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/report-v2.md",
+      "publishedPath": "files/artifacts/report-v2.md",
+      "submissionHash": "2470d932648e5981e64872cd33e1a684b4c275046077151d57280ff035d829b1"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "410d15d57eeec44045e2d71267b0176e08efa4c49808e8d821ec3c2846ba9ae0",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6-luna",
+      "nodeKey": "research_report",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "2470d932648e5981e64872cd33e1a684b4c275046077151d57280ff035d829b1",
+      "treeHash": "8a86234a705f08242f6def4f7d1e13a5ad511445",
+      "verifiedTreeHash": "8a86234a705f08242f6def4f7d1e13a5ad511445",
+      "verifierVersion": "0.1.0+b3e6a2e4"
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "17f1245d-6b25-45d8-81d1-4eaa52f90906",
+  "objective": "Deep sourced report: how should a lootable in-game gold token be designed so playing is the main way to get it, demand grows with the player base, and price holds up long-term and rises as players grow, without a pump and dump? Cite every claim, separate facts from estimates, invent no figures.\nGAME: Browser MMO copying Ultima Online Publish 15/16. Gold is a 1B fixed-supply ERC-20 on Elysium (Kinetiq's EVM chain on Hyperliquid). Custodial vault plus server ledger; carried gold is lootable on death. Earned by kills, crafting and trade against a daily gold budget. Sinks: house upkeep, repairs, vendor fees, NFT mint burns. No presale, no investors, 15% founder share vested. Single shard, about 600 daily players at launch.\nSECTIONS:\n1. Earn-only and restricted-buy launches. Study FWA (fwa.fun: buys blocked via Uniswap v4 hook for 15 days, emissions only to users) and Papertrade (PAPER minted only from losses, non-transferable, staked for USDC). Plus Hyperliquid HYPE, Runescape bonds, EVE PLEX, Albion gold, Pixels, Axie SLP, Big Time, Off The Grid. Results: price, holders, retention, backlash.\n2. Mechanism menu with pros, cons and numbers: buy-locked launch window, hook-gated buys, sell taxes or fees, buybacks funded by game revenue, burn-on-use, soulbound earned gold that unlocks over time, staking for revenue share, deposit caps, withdrawal holds.\n3. Demand drivers: what makes players need gold in game (housing, crafting, repairs, PvP risk) so buying pressure scales with players, not speculation. Model demand per daily player.\n4. Value flywheel: game revenue sources (fees, mint burns, rentals) feeding buybacks or burns; what treasury and liquidity depth keep price stable; when emissions must drop.\n5. Failure modes: death spirals, farmer dumping, mercenary players, bots farming earn-only tokens, frozen exits (Papertrade backlash).\n6. Growth: in cases where token market cap rose with the player base, what drove it (new content, seasons, new sinks, emission cuts, buybacks)? Give the levers and timing we should plan for as we add regions.\nDELIVERABLE: Executive summary; the 6 sections; comparison table of 10+ projects (mechanism, outcome, lesson); a recommended launch sequence for our gold with numbers (lock window length, fees, burn rates, buyback share, emission schedule); top-10 risk table with mitigations; linked sources.\nPERIOD: 2017 to Dec 2026, weighting 2024-2026. Prefer primary sources (docs, contracts, Dune, DefiLlama). Mark forum claims anecdotal.",
+  "publisherVersion": "0.1.0+b3e6a2e4",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
