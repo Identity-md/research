@@ -1,0 +1,44 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "19717ff6ea19884ec3fb06cf3c8419f94570be655a6b3658939e08f90af868ee",
+  "artifacts": [
+    {
+      "bytes": 75230,
+      "hash": "37112bca7f3f2f9939b32d688f55d4c1561e67d72554ed34d04a6e586a4176c4",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/report.md",
+      "publishedPath": "files/artifacts/report.md",
+      "submissionHash": "4bf211f6e8431ddea990c9b28af234d46210cea5a2541a290b202cc5704e14ef"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": "4a6d9146037269ee75e265bfa2b5b44df901d9e0b5e4ebd96ac2e054ab5d7470",
+      "changedPaths": [
+        "README.md"
+      ],
+      "deviceKey": "40b27a75f026cec9465402ac245284bd18e35a7ce6af76fbbf65680b603b1e4e",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6-sol",
+      "nodeKey": "research_report",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "4bf211f6e8431ddea990c9b28af234d46210cea5a2541a290b202cc5704e14ef",
+      "treeHash": "8a86234a705f08242f6def4f7d1e13a5ad511445",
+      "verifiedTreeHash": "8a86234a705f08242f6def4f7d1e13a5ad511445",
+      "verifierVersion": "0.1.0+b3e6a2e4"
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "023c082a-26b9-488a-ba43-7a77220eefc0",
+  "objective": "Deep sourced report to de-risk a browser onchain sandbox MMO. Cite every claim, separate facts from estimates, invent no figures.\nGAME: Iso 2D MMO copying Ultima Online Publish 15/16 (2002) rules: skill-based, full-loot PvP, PvE dungeons and bosses, crafting as top gear source, gear decay, murder counts, guilds and wars, scarce housing that collapses after about 3 days without a visit. One shard, 512x512 map, about 150 online and 600 daily at launch. Gold is a 1B fixed-supply ERC-20. Custodial: wallet linked by signature, tokens deposited to a vault, server ledger in game. Carried gold is lootable on death, bank and house gold is safe. Withdrawals use server-signed vouchers, relayer gas, holds and caps. Gold per kill auto-adjusts to a daily budget. Rare items mint as NFTs, locked in the vault while in game, ownership follows looting. Chain: Elysium (Kinetiq, on Hyperliquid) vs Base.\nSECTIONS:\n1. Precedents: UO and Outlands, EVE, Albion, Tibia, RuneScape, Axie, DeFi Kingdoms, Pixels, Big Time, Star Atlas, Off The Grid, Dark Forest, Sandbox, Decentraland. What worked, what failed, token price, DAU, retention. Top 5 lessons.\n2. Token economy: faucet/sink ratios that held, dynamic drops, burns, effects of opening withdrawals, in-game vs market price, gold sellers, treasury and liquidity. Concrete numbers.\n3. Bots: scale and damage in UO, RuneScape, Albion and crypto games; what detection worked and its player cost; a layered plan for real-money loot.\n4. Security: historic dupes, Ronin-style custody hacks, voucher replay, ledger-chain drift, admin keys, relayer abuse, death/loot/withdraw races. Best practices (reconciliation, proof of reserves, caps, multisig, audits, monitoring). Rank risks.\n5. Real-money full-loot PvP: newcomer retention, how UO, EVE and Albion balanced risk, safe zones, insurance, stopping newbie farming.\n6. Legal and platforms (not advice): securities, gambling, money transmission, KYC/AML for a custodial vault in US, EU, UK, Asia; Apple, Google, Steam, Epic NFT policies; IP exposure of copying UO mechanics, names and creatures with original art (Tetris v. Xio, Spry Fox v. 6waves, EA vs free shards).\n7. Chain: Elysium vs Base on fees, finality, sequencer risk and downtime, real liquidity, embedded wallets, bridges, listings, young-chain risk. Pick one.\n8. Housing and NFTs: decay models, failed NFT land lessons, plots on- or off-chain, whether items should be NFTs, avoiding bubbles.\n9. Go to market: UO/Outlands audience vs crypto gamers, beta with test currency, token launch timing that avoids pump and dump.\nDELIVERABLE: Executive summary; the 9 sections; top-20 risk table (likelihood, impact, mitigation); prioritized numeric recommendations (sink/faucet target, withdrawal caps and holds, anti-bot layers, chain pick); linked sources.\nPERIOD: 1997 to Dec 2026, weighting the last 3 years. Prefer primary sources (dev posts, court filings, regulators, audits, DefiLlama, Dune). Mark forum claims anecdotal.",
+  "publisherVersion": "0.1.0+b3e6a2e4",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
