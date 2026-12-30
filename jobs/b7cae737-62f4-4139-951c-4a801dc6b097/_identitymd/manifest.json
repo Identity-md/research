@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "479969b2b783035e2c54bedf4fb51a175fa2a1178d573b1533ac7fe3db630576",
+  "artifacts": [
+    {
+      "bytes": 63809,
+      "hash": "78a4299442f60823d2017d893825ca78e2b58a7956a0e2682b151d302a3a23f3",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "6d4229e39154e99172aa0f3454dc15548de087339ab0aff20a28606b5ff08fe6"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "3311c48cd0280ed46316b4819e6983269b5000760c81621af0e5a350d2c46156",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "6d4229e39154e99172aa0f3454dc15548de087339ab0aff20a28606b5ff08fe6",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+b3e6a2e4"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "9b84a1e2e2a9ac5e82efb5d3dc67f4a80ce29618332b26ae8b21a63873db0051",
+      "evaluation": null,
+      "findings": 1,
+      "model": "gpt-6-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "a4425542bf62b5321196e8d88773cf30ecc9bd01dc60993e8ff9e739e358341a",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "b7cae737-62f4-4139-951c-4a801dc6b097",
+  "objective": "Conduct a brutally honest strategic, technical and commercial audit of https://imdpicks.com.\n\nAct as a team of sports prediction scientists, AI engineers, UX/UI designers, growth experts, Web3 specialists and successful startup founders.\n\nMISSION: Make IMD PICKS a world-class AI sports prediction platform, maximizing adoption, retention, prediction quality, customer satisfaction and sustainable revenue.\n\nInspect the live website, mobile and desktop experience, accessible reports and user journey. Verify existing features before recommending changes. Separate evidence from assumptions.\n\n1. PRODUCT & COMPETITION\nBenchmark against Action Network, OddsJam, Outlier, Dimers and leading AI prediction platforms. Identify weaknesses, missing features, competitive advantages and unique opportunities using IMD Swarm.\n\n2. PREDICTION QUALITY\nRecommend scientific improvements across all sports and markets: data reliability, injuries, lineups, odds movement, advanced statistics, contextual analysis, simulations, bias detection, agent consensus, probability calibration, historical learning and out-of-sample validation. Improve the Automatic Learning Engine safely.\n\n3. DESIGN & EXPERIENCE\nAudit branding, visual identity, navigation, mobile usability, accessibility, sports imagery, event discovery, selection builder, trust and report readability. Propose exceptional immersive sports branding preserving IMD identity.\n\n4. PERFORMANCE & RELIABILITY\nInvestigate speed, schedule availability, APIs, caching, scalability, research delays, checkout friction, report delivery and recovery. Prioritize affordable Cloudflare Free solutions.\n\n5. GROWTH & ACQUISITION\nExplain why visitors might hesitate to use or pay for IMD PICKS. Develop actionable strategies for SEO, organic traffic, X, Reddit, TikTok, YouTube, sports communities, partnerships, referrals, shareable reports, free daily picks, public performance tracking and viral features. Include concrete campaigns.\n\n6. MONETIZATION & RETENTION\nEvaluate pricing (1 IMD for 1-4 events, 1.5 for 5-9, 2 for 10-14), simplified crypto onboarding for mainstream sports fans, subscriptions, loyalty, personalization, repeat usage and sustainable IMD utility. Address responsible gambling and regulatory risks.\n\nDELIVERABLES:\n- Evidence-based scorecard /100 by category.\n- Top 25 improvements ranked by impact, cost, effort and risk.\n- Concrete feature specifications and visual concepts.\n- 7/30/60/90-day execution roadmap.\n- Growth experiments with measurable KPIs.\n- Innovative ideas competitors have overlooked.\n- Ready-to-use implementation prompts for subsequent IMD Swarm Goals.\n\nPrioritize measurable results, low costs and existing functionality. Challenge every assumption. Cite sources. No fabricated metrics or guaranteed profits. Research only. Do not modify the website, execute payments or place bets.",
+  "publisherVersion": "0.1.0+b3e6a2e4",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
