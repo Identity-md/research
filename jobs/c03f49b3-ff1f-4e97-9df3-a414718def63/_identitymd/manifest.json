@@ -1,0 +1,65 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "d14fc04bc36a4fab5f371d118336382c6ecdda5d1ea46418fbeb6118d0dc1ffa",
+  "artifacts": [
+    {
+      "bytes": 26516,
+      "hash": "cee4eee242f7f3220cd18ee08ecf40df07781c83d4dc1e9a3cb3c4e6460b9997",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/report.md",
+      "publishedPath": "files/artifacts/report.md",
+      "submissionHash": "19fd63496a9394055c451ca62a42191308d82a420b06f4415c5654498baed633"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": "020fa323eb12448f2c9c4fff599e162bf2a31e1eb6d2f522e48e723a89cd1100",
+      "changedPaths": [
+        "imdpicks-research/README.md",
+        "imdpicks-research/backtest/backtest.mjs",
+        "imdpicks-research/backtest/fetch.mjs",
+        "imdpicks-research/backtest/results/SUMMARY.md",
+        "imdpicks-research/backtest/results/h1.json",
+        "imdpicks-research/backtest/results/h30.json",
+        "imdpicks-research/backtest/results/h365.json",
+        "imdpicks-research/backtest/results/h7.json",
+        "imdpicks-research/backtest/results/h90.json",
+        "imdpicks-research/backtest/results/shift10/h1.json",
+        "imdpicks-research/backtest/results/shift10/h30.json",
+        "imdpicks-research/backtest/results/shift10/h365.json",
+        "imdpicks-research/backtest/results/shift10/h7.json",
+        "imdpicks-research/backtest/results/shift10/h90.json",
+        "imdpicks-research/backtest/summary.mjs",
+        "imdpicks-research/backtest/universe.mjs",
+        "imdpicks-research/prompt/PROMPT.md",
+        "imdpicks-research/prompt/build.mjs",
+        "imdpicks-research/prompt/lint-report.mjs",
+        "imdpicks-research/prompt/render.mjs",
+        "imdpicks-research/prompt/request.example.json",
+        "imdpicks-research/test/prompt.test.mjs"
+      ],
+      "deviceKey": "42a6bb6aa496cd6be4bac6470f3e7e15e137fc3141691ed48d3d79b65938b04c",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-opus-5-6",
+      "nodeKey": "research_report",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "19fd63496a9394055c451ca62a42191308d82a420b06f4415c5654498baed633",
+      "treeHash": "f6443fbca00c36d90d230e12087ffbd3e533a8de",
+      "verifiedTreeHash": "f6443fbca00c36d90d230e12087ffbd3e533a8de",
+      "verifierVersion": "0.1.0+b3e6a2e4"
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "c03f49b3-ff1f-4e97-9df3-a414718def63",
+  "objective": "Research how to make https://imdpicks.com one of the most accurate and reliable stock prediction platforms using collective IMD Swarm intelligence.\n\nDesign the strongest evidence-based production prompt for 1–3 customer-selected stocks, with forecast horizons of 1, 7, 30, 90 or 365 days. Give every selection equal research depth. Research only. No deployment, trading, paid jobs or automatic learning.\n\nInvestigate professional institutional investment research, quantitative forecasting, fundamental analysis, technical analysis and behavioral finance.\n\n1. COMPANY AND FUNDAMENTAL INTELLIGENCE\nInvestigate revenue, earnings, EPS, margins, free cash flow, debt, cash reserves, valuation, profitability, guidance, growth, dilution, insider transactions, institutional ownership and competitive advantages.\n\nResearch management credibility, execution history, major customers, contracts, government awards, acquisitions, strategic partnerships, patents, innovation, product launches and international expansion.\n\nVerify partnerships with counterparties. Distinguish announcements, pilot projects, signed agreements, commercial deployment and actual revenue impact.\n\n2. MARKET AND CATALYST INTELLIGENCE\nInvestigate price trends, volume, momentum, volatility, liquidity, support/resistance, options positioning, short interest, analyst revisions, sector performance and market sentiment.\n\nResearch breaking news, upcoming earnings, regulatory decisions, lawsuits, geopolitical developments, interest rates, inflation, legislation, tariffs and scheduled catalysts within the selected horizon.\n\nDetermine what information is already priced in. Investigate overlooked opportunities and hidden risks. Adapt analysis to IPOs, small caps, growth companies, mature businesses and each industry.\n\n3. INDEPENDENT CRITICAL REVIEW\nChallenge bullish and bearish arguments. Investigate contradictory evidence, missing developments, unreliable sources and confirmation bias. Compare bear, base and bull scenarios. Explain what would invalidate the prediction.\n\nUse dated primary sources, official filings and independent corroboration. Never fabricate financial data or probabilities.\n\nEvaluate forecasting methods using strictly historical information available before each prediction. Measure directional accuracy, calibration, benchmark-relative returns and uncertainty across industries and horizons.\n\nDeliver a complete optimized three-stage production prompt requiring for every stock:\n- One best BUY, HOLD or SELL research verdict.\n- Expected direction and justified confidence.\n- Current price and timestamp.\n- Key financial numbers.\n- Major news and partnerships.\n- Upcoming catalysts and dates.\n- Upside potential and downside risks.\n- Clear explanation and reversal conditions.\n- Verified sources.\n\nPreserve existing FIN/2 schema, languages, one job, 1 IMD price and maximum 3 stocks. Maximum serialized request 6999 characters, each stage 3000.\n\nProvide evidence-based recommendations, validation tests and the final copy-ready prompt. No guaranteed returns.",
+  "publisherVersion": "0.1.0+b3e6a2e4",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
