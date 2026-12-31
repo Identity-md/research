@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "d46788d7da71aa171f9fa40f8b259b94e28255624bf73bb47cb788654af3cdc7",
+  "artifacts": [
+    {
+      "bytes": 63863,
+      "hash": "827bd11795993be6e596b7d7b23bc83eae9b3828a4eccfc51875a508f4af589b",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "f6d8fa3ea47cd093520330078210f2cf4471cf613ef40e0e934f14b02aa59b5c"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "1ccda5cdb3f24f3ea2b4c4c9621a1c3adeed0eeda26c1c026eb8a599d6d17a7b",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "f6d8fa3ea47cd093520330078210f2cf4471cf613ef40e0e934f14b02aa59b5c",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+b3e6a2e4"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "bfffb5246a55ee5df152280f80c250e8f206816317071e69ec4340b0966b7edd",
+      "evaluation": null,
+      "findings": 8,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "bdd49a948501d5d8a6ad85781ea05e4b8a66ea0abb194ab9b7f60a69445f7d37",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "08a357f4-3e5a-455b-b4bd-234b35a6ef95",
+  "objective": "Design the most accurate, reliable and scientifically defensible prediction system possible for IMDPICKS.com using IMD Swarm collective intelligence.\n\nWebsite: https://imdpicks.com\nPreview: https://629513a4.launch-3500-imd-picks-complete.pages.dev/discover/\nRepository: https://github.com/AgentStewLC/launch-3500-imd-picks-complete\n\nRESEARCH ONLY.\n\nOur ambition is to outperform individual humans, single AI models and conventional prediction services through specialized multi-agent research. Investigate how to achieve and objectively demonstrate this.\n\nDevelop THREE separate production-ready research prompts.\n\n1. SPORTS BETTING\nSupport every sport and betting market. Investigate advanced statistics, injuries, lineups, player condition, tactical matchups, motivation, fatigue, travel, weather, historical performance, market movement, bookmaker margins, contextual information and overlooked competitive advantages.\n\nCompare eligible betting markets, including alternatives beyond moneyline. Identify highest win probability and best expected value separately. Deliver ranked primary predictions, alternatives, probabilities, explanations and risks.\n\n2. CRYPTOCURRENCIES\nInvestigate technical and fundamental analysis, blockchain activity, whale movements, liquidity, tokenomics, unlocks, adoption, development, market cycles, derivatives, sentiment, narratives, macroeconomics, regulation and catalysts.\n\nDevelop additional methodologies for established memecoins and legitimate emerging projects. Detect manipulation, unreliable information and insufficient trading history.\n\n3. STOCKS\nInvestigate financial statements, earnings, valuation, management, competitive advantages, institutional activity, insider transactions, sector performance, economic conditions, technical indicators, upcoming catalysts and downside risks.\n\nCrypto and stocks must support 24h, 7d, 30d, 90d and 1-year forecasts, with bullish, bearish and base scenarios.\n\nFOR ALL THREE:\nResearch optimal Swarm agent specialization, independent investigation, adversarial debate, counterarguments, source verification, consensus, uncertainty calibration and final critical review.\n\nInvestigate techniques from professional quantitative analysts, forecasting tournaments, superforecasting and academic research.\n\nPrevent hallucinations, stale data, false precision, confirmation bias and hindsight leakage.\n\nDeliver:\n- Three complete optimized copy-ready prompts.\n- Recommended agent workflow.\n- Category-specific professional report structures.\n- Reliable free data sources and commercial restrictions.\n- Objective testing against single AI and market benchmarks.\n- Accuracy, profitability, calibration, delivery time and cost evaluation.\n- Evidence-based recommendations.\n\nRespect IMD payload limits. Sports supports 1–14 events. Crypto and stocks support 1–3 selections for 1 IMD. One research job per order. No mixed categories.\n\nPrioritize genuine predictive performance over impressive wording. Never fabricate results",
+  "publisherVersion": "0.1.0+b3e6a2e4",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
