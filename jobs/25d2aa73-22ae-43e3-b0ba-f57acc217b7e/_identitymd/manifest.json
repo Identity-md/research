@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "37fcae04fae00ea60b6728486046c0681ae7bf5bad3054269f0245a220ed8847",
+  "artifacts": [
+    {
+      "bytes": 63824,
+      "hash": "bf829a27623377bb0944fd347859935eb144210b557401686927222e5f6d7a7d",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "ad043c145b003fdb91fe40014f5151267bd88660e0815e3f79bea569c294cd34"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "d6981b1e15db2f76bba57735684a954105fbe66fdbb9801a77e6891a4a7fcb50",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.1-sol",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "ad043c145b003fdb91fe40014f5151267bd88660e0815e3f79bea569c294cd34",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+b3e6a2e4"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "fe571b682252b60575a9e20d9cd2487a763fcaff6b24dd34cbcf03cff7ac0f1f",
+      "evaluation": null,
+      "findings": 13,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "21673e967f19e12d0ce76c0168f4208d4f004600f98cdd5b564f38758c2afd27",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "25d2aa73-22ae-43e3-b0ba-f57acc217b7e",
+  "objective": "Perform a fourth independent audit of https://quantumrace.net.\n\nPrevious audit cutoff: 22 December 2026, 11:21 UTC.\nReview period: from that cutoff through the present.\nCurrent published version: 78.\n\nFirst, independently verify whether the findings from your previous\naudit have been correctly resolved and identify any regressions.\n\nThen audit the entire public website, covering all five networks:\nBitcoin, Ethereum, Solana, BNB Chain and Hyperliquid.\n\nFocus on:\n\n1. Editorial accuracy and completeness.\n2. Missing developments and outdated claims.\n3. Chain cards, timelines and migration targets.\n4. X Feed relevance, omissions, duplication and attribution.\n5. Briefing and Latest News accuracy and consistency.\n6. GitHub tracker coverage, query validity and missing repositories.\n7. Broken links, incorrect dates and unsupported claims.\n8. Desktop and mobile usability.\n\nPay particular attention to:\n\n- Bitcoin's revised Waystone proposal and its implications for\n  actual post-quantum protection.\n- Ethereum's separation of validator registration, wallet migration\n  and consensus transition, including Hegotá, Heze, Bogotá and Izar.\n- Solana's experimental networks and mainnet targets.\n- BNB Chain's 2027 roadmap and Hooke activation window.\n- Hyperliquid's SLH-DSA testnet support and conflicting documentation\n  regarding HyperEVM coverage.\n\nIndependently research primary sources. Do not assume that the\nwebsite's existing interpretation is correct.\n\nDistinguish research, proposals, merged code, test releases,\nverified network launches, mainnet activation and actual user\nprotection.\n\nFor every finding provide:\n- Severity.\n- Exact affected page or component.\n- Current claim or observed behavior.\n- Primary evidence with direct URLs and dates.\n- Recommended correction.\n- Confidence level.\n\nSeparate confirmed errors from missing information, unresolved\nuncertainties and optional improvements.\n\nReport the observation timestamp, research coverage, limitations\nand total swarm cost.\n\nRead-only audit. Do not modify the website.",
+  "publisherVersion": "0.1.0+b3e6a2e4",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
