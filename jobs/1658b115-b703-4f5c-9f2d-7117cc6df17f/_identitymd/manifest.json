@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "1c70cf211d1494327accd5585044cdc85903113e5c26f49fde094a28037f8027",
+  "artifacts": [
+    {
+      "bytes": 63753,
+      "hash": "bf5e141e615b7848ebfb349424a9417b90961e688e673f3935076a3998f894ab",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "474813d58b93a4124578ed3b0946058f7135c430416ea959156be160fb776d3d"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "2fe9efd0790ef9c3323e4e47b30b504ff55bde22a27d795a26ed932f20804cf0",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "474813d58b93a4124578ed3b0946058f7135c430416ea959156be160fb776d3d",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+b3e6a2e4"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "d56f7fb66c54e2aceb1da962b627ff23aca39ebf2e95ae798d6b6f0288ad35b5",
+      "evaluation": null,
+      "findings": 11,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "5b22055b45a8d6c5ec35e2a23558de5c8ade1e5c54a5005bea8c49b2dda9cffc",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "1658b115-b703-4f5c-9f2d-7117cc6df17f",
+  "objective": "Conduct a comprehensive feasibility, architecture, financial, technical and commercial research study to expand https://imdpicks.com into a premium AI-powered intelligence platform covering SPORTS, CRYPTO and STOCKS using IMD Swarm.\n\nExisting repository:\nhttps://github.com/AgentStewLC/launch-3500-imd-picks-complete\n\nVISION: One website, three specialized intelligence engines, one payment ecosystem. Preserve IMD PICKS branding and \"Beyond the Odds\" identity.\n\n1. ARCHITECTURE\nInspect the existing website and available source code. Design isolated Sports, Crypto and Stocks modules with lazy loading, shared navigation, independent research engines and separate learning systems. Preserve existing sports functionality, reports, calendars, payments and performance.\n\n2. PRICING AND COSTS\nMaintain existing pricing across all sectors:\n1 IMD = 1-4 assets\n1.5 IMD = 5-9 assets\n2 IMD = 10-14 assets\nSupport mixed crypto/stock portfolios.\nEvaluate actual Swarm costs, research quality, payload limits and profitability. Target zero additional monthly subscriptions, Cloudflare Free and customer-funded research. Verify feasibility honestly.\n\n3. CRYPTO INTELLIGENCE\nSupport token names, symbols and contract addresses across major chains. Research technical indicators, liquidity, volume, whale activity, holder concentration, tokenomics, unlocks, catalysts, sentiment, fundamentals and project risks.\n\n4. STOCK INTELLIGENCE\nSupport company names and tickers. Analyze financial statements, earnings, valuation, growth, debt, institutional activity, competitive position, technical indicators, news and macroeconomic conditions.\n\n5. PREMIUM REPORTS\nDesign professional, colorful, mobile-friendly downloadable reports. Include current verified prices with timestamps, bullish/base/bearish scenarios, probability estimates, price ranges, support/resistance, catalysts, risks, confidence, concise Swarm reasoning and asset rankings. Timeframes: 24h, 7d, 30d, 90d and 1 year. Never fabricate data or guarantee returns.\n\n6. DATA AND LEARNING\nIdentify reliable free data sources explicitly permitting commercial use. Verify licensing, quotas and limitations. Design independent automatic learning systems comparing immutable forecasts against actual outcomes, chronological validation, calibration and benchmark performance.\n\n7. DESIGN AND GROWTH\nPropose immersive premium visual identities: green sports, orange crypto, blue stocks. Simplify mainstream onboarding. Evaluate SEO, acquisition, retention, differentiation and IMD ecosystem utility. Address financial regulations, privacy and consumer protection.\n\nDELIVER:\nFeasibility score, verified sources, cost breakdown, architecture, UX concepts, specialized research prompts, phased roadmap, risks, testing strategy and ready-to-use IMD Swarm implementation Goals.\n\nResearch only. No deployment, website modifications, purchases, transactions or trading.",
+  "publisherVersion": "0.1.0+b3e6a2e4",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
