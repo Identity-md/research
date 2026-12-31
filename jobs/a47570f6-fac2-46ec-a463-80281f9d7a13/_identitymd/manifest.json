@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "8256f65d02dacd474d6d99387ea2a659a98765a7318b04bd5671e0a720f8bc6c",
+  "artifacts": [
+    {
+      "bytes": 60432,
+      "hash": "529d67e7013b9bbb1028bc36936071e369e9f6b07e55453643c2d832ce1a110d",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "adc7e78c44f48df1bfe176df66cd8b0fa77c83dee79c1fc238634dd289748694"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "4f4ebfd6e8f5410861a0e13fa11bbd7d2c082f29e076013228f645a087941aa6",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-fable-5-2",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "adc7e78c44f48df1bfe176df66cd8b0fa77c83dee79c1fc238634dd289748694",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+b3e6a2e4"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "4be5e039e1c77ce358ac6b7ed4b03ff07ea50c2b32ff05c54fd37f39d3e5d000",
+      "evaluation": null,
+      "findings": 3,
+      "model": "claude-fable-5-2",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "3e1a69fb6e87e4765135bc110fdf71004a0b4e2a973cf0082d647c9e67a93f91",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "a47570f6-fac2-46ec-a463-80281f9d7a13",
+  "objective": "Tessera Job 6.4 — admission re-review\n\nRepo: github.com/khaed1/Tessera · Base: main 041155b02966ef9fd45548c729a893211d680340. Candidate: commit f5574c7795c591e91ea7c056d277b71c5127e7d8, tree 861a9e30d71af9288dcd5063763c2949ae0beebc, parent 041155b, not on GitHub. Bundle, patch, SHA256SUMS: github.com/khaed1/claude, branch claude/kind-shannon-ipnors, folder imd/verification/job6-1/round6/release/. First confirm checksums, bundle verify, fetch gives that commit and tree, patch on 041155b gives it too.\n\nCode is the source of truth. Review only: change no source code.\n\nScope: the whole admission domain on this commit. Check the code against Contract 3 (docs/architecture/canonical-data-contracts-and-domain-interface-specifications.md, §28–43), read in full. Previous review: khaed1/claude imd/verification/job6-3/ (imd-report.md, imd-probes/). Earlier rulings: HANDOFF.md (Job 6, 6.1 rows), imd/verification/.\n\nCheck in particular:\n1. Every Job 6.3 finding: POL-1, RL-3-R (with its R2/R3 forms), COLL-1, RMA, RP-1 to RP-6, CF-1, and the export Info note. Re-run your probes; say for each fixed, partly fixed or open, with evidence. Confirm Job 6.2 fixes still hold.\n2. Whether the fixes broke anything: recusal (one direct hop, original source only), sealed data, uniform held replies, Core authority, times bound to the operation clock, restore applying the live rules.\n3. Judge these choices, each as a real defect or an acceptable bounded limit:\n   a. Replacement is resolved per original recusal. Designations that cannot see each other: one on the target wins, else the latest. An entry matching no original's conflict text serves all that actor's reaching originals.\n   b. A bad policy row blocks every earlier policy started by its commit time; an earlier policy starting later takes effect at its time; unknown commit time blocks all. A legacy decision that used the blocked fallback keeps that store's export refused.\n   c. COLL-1: another actor's request on an occupied held reference is kept as its own entry, shown to curators under a separate held reference; the first published takes the shared reference.\n   d. Registry outcomes need an identifiable assessment basis; older stores or archives with bare Registry decisions no longer export or restore.\n   e. Sealed Findings are not archived, so that part of RP-3 is checked on live writes only.\n4. Anything else that breaks the Contract.\n\nAccepted limits, not to be counted unless worse than documented: F9/N4 linear cost, F11/F12 literal-text limits, F13/N7 unauthenticated restore, held state lost on restore, N6 human publication policy, RL-1 and RL-2, refusing unsupported date forms. CC-8 (asOf as history) is deferred by the owner: do not count it.\n\nDelivery: files only. A report with a verdict (RELEASE or HOLD; HOLD only for an unresolved High or Medium), a status table for every earlier finding; each new finding with severity, file:line and a reproducible probe with output. Attach the probes. No hosted CI claims.",
+  "publisherVersion": "0.1.0+b3e6a2e4",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
