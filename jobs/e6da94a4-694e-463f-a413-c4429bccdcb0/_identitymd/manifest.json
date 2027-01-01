@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "bfdf2a49ee86014109b3b00c73567393f7dbeb819e5252730c581ea00f0610e7",
+  "artifacts": [
+    {
+      "bytes": 198962,
+      "hash": "943a8d86a14e53c98fa8f542a2bd2c7817e93caf55a9b4d6aa73c71dc6ad7f5f",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "61e992016eb4d673c828dc411d29a47f54f04efb4f8b00a1c5bfd700a347db14"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "9ea940b94f2f7e923d0cc50e726f8c5042488978a11d09e479625ae4b2c59392",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "61e992016eb4d673c828dc411d29a47f54f04efb4f8b00a1c5bfd700a347db14",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+b3e6a2e4"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "68fd8dd6450ac70c17815a4b8406630872b015196d49e05b17fe03c8fb319fe6",
+      "evaluation": null,
+      "findings": 12,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "65acf7bfded5c5339afd5bf8e8011a49b54f12fb1473aeda60d2248d0da2dce5",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "e6da94a4-694e-463f-a413-c4429bccdcb0",
+  "objective": "Research only. Do not open any other job: no contract, token, site, image or deployment. Desk research on public sources.\n\nFind open source crypto projects STARTED on or after 2 November 2026 with a new mechanism, a serious fork with real changes, or a new standard. Five checked projects beat thirty unchecked ones; an empty area is a good answer. There are 50 areas, one agent for each, at most 6 projects an area.\n\nLook beyond GitHub: GitLab, npm, crates.io, newly verified contracts, ethereum/ERCs pull requests, forums, grant and hackathon winners. Read the main contract, circuit or module and check that it does what the README says.\n\nLeave out established platforms, coins traded over two weeks, memecoins, launchpad copies, API wrappers, dashboards, bots, templates, untested hackathon repos, and these we have: nametag, feereflex, plimsoll, asyncswap, pact-liquidity, QTimelineHook, belldex, vise, oddva, probe, agentescrow, mad-bounty, ratify, sapper, Orvyn, exactzk, amortia, holdfast, aztec-8004, flyai-sdk, vdi_aztec, ezkl-erc-zkml, orbinum, ome, toll-launch-check.\n\nResult: one table, a row per project: link, name, area, what is new, closest earlier project, start date and its source, stage, chain, contract address (only if the project names it, with the source, else none), proof it is real, tests seen, biggest doubt, confidence (confirmed, inferred, unknown). Above it the 15 strongest in two plain sentences each. Facts about projects only, nothing about private persons, no accusations.",
+  "publisherVersion": "0.1.0+b3e6a2e4",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
