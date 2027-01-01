@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "4ad3d6e0e4c12ad63acbb61d50754ee86923c333e8790972c7da8b8ad530b631",
+  "artifacts": [
+    {
+      "bytes": 63951,
+      "hash": "32c84ef7c4787f6e8513ad4d74c40c517b141ab5e464df9f702859a5c592aa92",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "34d8c460415b98526e405ca69bd82511cdfb3bab828824def58fce81724c073a"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "80750826af198795f9ee25f8125abfe06e99cd435f361327c94c94d273af5ff3",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "34d8c460415b98526e405ca69bd82511cdfb3bab828824def58fce81724c073a",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+b3e6a2e4"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "2a2bbe7421f10a578041681394ec3014e4b3417706bff23d0daf76f162905496",
+      "evaluation": null,
+      "findings": 2,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "7e32448d8c64f5b8cafced93fdbac232c35bccce62517c23832946a0d3659e14",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "354b0aa4-9695-4216-a563-de2640d4a9ff",
+  "objective": "Research how to make https://imdpicks.com the most accurate, reliable and scientifically rigorous multi-sport prediction platform powered by IMD Swarm.\n\nFind the strongest evidence-based forecasting methods for EVERY supported sport and betting market. Research only. No deployment, wagers, paid jobs or automatic learning.\n\nDesign a production-ready three-stage Swarm prompt that maximizes predictive accuracy, identifies overlooked opportunities and reduces common forecasting mistakes.\n\n1. SPORTS INTELLIGENCE\nInvestigate professional forecasting models, statistical methods, historical performance, opponent-adjusted form, injuries, psychology, motivation, fatigue, travel, coaching, tactics, roster changes, weather, breaking news and hidden contextual factors.\n\nDevelop specialized research protocols for:\nUFC/boxing: styles, grappling, durability, weight cuts, layoffs, preparation.\nNHL: goalies, expected goals, special teams, schedule fatigue.\nNBA: rotations, injuries, minutes, pace, efficiency.\nSoccer: starting XI, xG, tactics, rotation, competition stakes.\nNFL: quarterbacks, trenches, defensive matchups, weather.\nMLB: pitching, bullpen workload, batting splits, park factors.\nTennis: surface, fatigue, injuries, matchups.\nEvery other supported sport requires equivalent specialized analysis.\n\n2. MARKET INTELLIGENCE\nDetermine how to compare moneylines, handicaps, totals, props, methods of victory and alternative markets. Verify current prices, settlement rules, bookmaker margins and line movements. Separate highest probability from best expected value. Never invent odds.\n\n3. ADVERSARIAL REVIEW\nDesign a reviewer that challenges both analyses, investigates contradictory evidence, missed news and alternative scenarios. Recheck decisive information before submission. Identify what could cause each prediction to fail.\n\nCompare current and proposed approaches using identical historical events with strictly pre-event information or prospective testing. Prevent hindsight bias and data leakage. Measure accuracy by sport, market and odds range, Brier score, calibration, ROI, sample size and uncertainty. Never fabricate performance results.\n\nDeliver:\n- Complete optimized production prompt.\n- Specialized instructions for every sport.\n- Best primary prediction and distinct alternative per event.\n- Explainable probabilities, confidence, risks and ranked selections.\n- Methods to reduce hallucinations and overconfidence.\n- Evidence-based improvements ranked by impact.\n- Reliable sources and validation plan.\n\nPreserve one Swarm job, 1–14 events, existing languages, prices, report compatibility and three research stages. Maximum serialized request 6999 characters, each stage 3000 characters. Test maximum-size selections.\n\nNo guarantees. Prioritize measurable forecasting quality.",
+  "publisherVersion": "0.1.0+b3e6a2e4",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
