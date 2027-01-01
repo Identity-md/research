@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "d2da9d65aac443481069114b12eeca30286a5c70b64ecd600f7973b5af86ec95",
+  "artifacts": [
+    {
+      "bytes": 68481,
+      "hash": "4803817c30005646915c073ea55c61ba2faeb40695d8a2d6ebad01aaa806c945",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "4b89e2e2034389bb945b8bcbbc92d20415f3c3ab3c9e9acde2a34792a774eef9"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "999ecc6df0e22460194fec917cf45a1d1b7571714a039597a384b615093b26f0",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "claude-opus-5-5",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "claude",
+      "submissionHash": "4b89e2e2034389bb945b8bcbbc92d20415f3c3ab3c9e9acde2a34792a774eef9",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+b3e6a2e4"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "771f83f312eace2159619ee0f6c3f0d175abe54bebbbab70aad0d963ceb34bf8",
+      "evaluation": null,
+      "findings": 4,
+      "model": "claude-fable-5-2",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "claude",
+      "submissionHash": "d484a7fe9ea36028e15fc0ef42a610234e23aff7650cc52e5c76fa71b254254a",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "647c7c11-c86b-446b-ae10-691fcfc1616f",
+  "objective": "Find what is still wrong with Low Tide before real money goes in. It is a set of Solidity contracts for Ink (chain 57073), not deployed yet, public at https://github.com/garageswarm/siphons at commit 0d3b0fb73bbc59558d8e32c36fb37db210cf9ab4, folder low-tide (0.8.26, tests in low-tide/test). People feed SIPHON to a creature. At a level (151 for the first coin) one transaction burns a fifth and launches its coin on Hookit, paired with a tokenised stock, and the rest goes back. 1.1% of all trades comes back and pays feeders and authors in HKT over ten days and burns SIPHON. low-tide/README.md says how it works and lists what must always hold. A first audit by four specialists found one high, one medium and six low, all fixed at this commit, see audits/README.md. Only the contracts in low-tide/src count. Do not report style, gas savings, missing comments, or that Hookit and the stock issuers have to be trusted, unless it costs people money in a way that the code could prevent. Every finding needs exact lines, the steps with numbers, who loses what, and a Foundry test that shows it, or the words not proven. Mark every statement as confirmed, inferred or unknown. No finding is a good answer if it says what was tried.",
+  "publisherVersion": "0.1.0+b3e6a2e4",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
