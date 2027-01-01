@@ -1,0 +1,58 @@
+{
+  "acceptanceNote": "Accepted artifacts and recorded evaluations. Publication is not independent verification of research claims.",
+  "artifactSetHash": "1627be66513ca62470908676927ecde722e52ea4121c1c5c7aa7a74c9e6ddb00",
+  "artifacts": [
+    {
+      "bytes": 54615,
+      "hash": "9ad8688baae347f5a427d22beed95cec580b9a0c719131f18d553ee2fdd3f6d4",
+      "mediaType": "text/markdown",
+      "name": "report",
+      "path": "artifacts/goal/writeup/report.md",
+      "publishedPath": "files/artifacts/goal/writeup/report.md",
+      "submissionHash": "e89b4fedd904b0dc85e4284d729dd30c475d675104b73902c76906d8bd7d0c35"
+    }
+  ],
+  "contributions": [
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "2ad55d105b02faa21e6ef045e012106ecc50b2d824336f0d6e58b94ddb2ac3f9",
+      "evaluation": "structural",
+      "findings": 0,
+      "model": "gpt-6-astra",
+      "nodeKey": "writeup",
+      "profile": "none",
+      "role": "implement",
+      "runtime": "codex",
+      "submissionHash": "e89b4fedd904b0dc85e4284d729dd30c475d675104b73902c76906d8bd7d0c35",
+      "treeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifiedTreeHash": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "verifierVersion": "0.1.0+b3e6a2e4"
+    },
+    {
+      "bundleHash": null,
+      "changedPaths": [],
+      "deviceKey": "a11a2548561202060d91f2958eb777cf289a47192203ea2c941beffa898f0242",
+      "evaluation": null,
+      "findings": 3,
+      "model": "gpt-6.3-astra",
+      "nodeKey": "judge",
+      "profile": null,
+      "role": "review",
+      "runtime": "codex",
+      "submissionHash": "9c9b6047836a4e936983542e352c7a115365040a1ac8b42f96999d3f8abfadc3",
+      "treeHash": null,
+      "verifiedTreeHash": null,
+      "verifierVersion": null
+    }
+  ],
+  "controlPlane": "https://api.imd.fun",
+  "jobId": "40e10a56-db98-4f23-b617-1752931e61e2",
+  "objective": "Research how to make https://imdpicks.com a leading cryptocurrency prediction platform using IMD Swarm intelligence.\n\nDesign the strongest evidence-based production prompt for 1–3 cryptocurrencies covering 1, 7, 30, 90 and 365-day horizons. Give every asset equal research depth. Research only. No deployment or automatic learning.\n\n1. FUNDAMENTAL INTELLIGENCE\nInvestigate token utility, circulating and maximum supply, burns, locked tokens, vesting, unlocks, inflation, treasury, market cap, FDV, revenue, fees, adoption, network activity, developers and competitive advantages.\n\nInvestigate founders, CEO, team credibility, investors, institutional adoption, government involvement, banking relationships, partnerships, integrations, patents, roadmap and execution.\n\nVerify partnerships with counterparties. Determine whether adoption creates actual token demand, purchases, staking or locking. Separate company success from token value.\n\n2. NEWS AND SOCIAL INTELLIGENCE\nInvestigate all major recent and historical developments still relevant. Search official CEO and founder social media, X, interviews, podcasts, announcements, public Telegram, Discord, Reddit, GitHub and community discussions.\n\nIdentify upcoming announcements, conferences, regulations, legislation, listings, ETF decisions, launches, upgrades and scheduled catalysts within the forecast horizon.\n\nVerify dates and original sources. Detect fake partnerships, paid promotion, bots, manipulation, recycled news and rumors.\n\n3. MARKET AND RISK INTELLIGENCE\nAnalyze technical trends, momentum, volume, volatility, liquidity, order books, whale movements, exchange flows, holder concentration, funding rates, open interest, liquidations, Bitcoin dominance, macroeconomics and market cycles.\n\nInvestigate exploits, audits, regulatory exposure, insider selling, dilution and delisting risks. Adapt methods to Bitcoin, infrastructure, DeFi, AI, RWA, emerging projects and major memecoins.\n\n4. CRITICAL REVIEW\nChallenge bullish and bearish arguments. Search for overlooked evidence. Determine what is priced in. Compare bear, base and bull scenarios. Separate short-term sentiment from long-term fundamentals.\n\nDeliver an optimized three-stage production prompt requiring per asset:\n- BUY, HOLD or SELL verdict.\n- Direction and justified confidence.\n- Current price and key metrics.\n- Major news, partnerships and dated catalysts.\n- Upside, downside and reversal conditions.\n- Simple explanation and verified sources.\n\nResearch accuracy, calibration and historical validation without hindsight bias.\n\nPreserve FIN/2 schema, languages, one job, 1 IMD for up to 3 assets, maximum 6999 serialized characters and 3000 per stage.\n\nDeliver the final copy-ready prompt. Never fabricate evidence or guarantee returns.",
+  "publisherVersion": "0.1.0+b3e6a2e4",
+  "schemaVersion": "identitymd-research-publication-v1",
+  "source": {
+    "baseCommit": "0243d7da4a4337ae8b16bcdf15bb4ead736fd68f",
+    "repoUrl": "https://workspace.identitymd.invalid/empty"
+  }
+}
